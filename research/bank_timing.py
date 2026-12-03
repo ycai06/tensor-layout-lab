@@ -14,7 +14,7 @@ from research.cute_swizzle import PIN
 
 def experiment(cutlass,nvcc,arch,seed):
     rng=random.Random(seed)
-    source=Path(__file__).with_name("shared_chase.cu")
+    source=Path(__file__).parent / "cuda" / "shared_chase.cu"
     commit=subprocess.check_output(["git","-C",str(cutlass),"rev-parse","HEAD"],text=True).strip()
     if commit!=PIN: raise ValueError("Wrong CuTe source revision")
     names=["plain","xor2","xor4","xor5","reverse5","broadcast"]

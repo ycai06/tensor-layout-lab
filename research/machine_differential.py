@@ -22,7 +22,7 @@ from layoutlab.machine_oracle import ArithmeticFault, execute
 TYPES = ("i32","u32","i64","u64")
 OPS = ("add","sub","mul","div","rem")
 FAULTS = ("defined","signed arithmetic overflow","zero divisor","unrepresentable quotient")
-SOURCE = Path(__file__).with_name("arithmetic_probe.cu")
+SOURCE = Path(__file__).parent / "cuda" / "arithmetic_probe.cu"
 
 
 def samples(dtype,rng):

@@ -8,10 +8,7 @@ Tensor Layout Lab checks the read itself. Given two descriptions of a tensor, it
 
 The example stores queries, keys and values (Q, K and V) consecutively for each token. Each block has four heads of 32 elements, so a block occupies 128 elements and a token occupies 384. Here are the zero-based element addresses in a batch with two tokens.
 
-| Token | Q | K | V |
-|---|---|---|---|
-| 0 | 0–127 | **128–255** | **256–383** |
-| 1 | 384–511 | **512–639** | 640–767 |
+![Packed attention memory map. From element 128, advancing 128 reaches V for token 0 and advancing 384 reaches K for token 1.](docs/figures/packed-attention.png)
 
 One description obtains K by slicing the packed tensor and permuting the axes into batch, head, token and lane order. The other computes an address directly. For batch `b`, head `h`, token `t`, lane `d` and sequence length `T`, the correct formula is
 
@@ -52,6 +49,8 @@ Consider a layout whose address at row `x`, column `y` is `pitch·x + (y XOR (x 
 | `12x + y` | 0, −4, −8 |
 | `10x + y` | 8, 4, 0 |
 
+![An 11 by 11 grid. Each cell is labeled with one of the six affine formulas that returns the correct XOR address at that coordinate.](docs/figures/swizzle-cover.png)
+
 **At 12×12, six are impossible.** Some formula must cover the origin, so its constant is zero. Reducing its two slopes modulo nine leaves 81 cases. For each case, the proof assigns weights to selected cells and bounds how much weight one formula can cover. Even after crediting the formula at the origin, five more cannot cover the remaining weight. Coq checks every case. Any larger square contains the 12×12 obstruction, and a change in pitch adds the same linear row term to every formula. This makes 12×12 the first square requiring seven at any integral pitch. [Six-formula construction and lower-bound certificate](reports/conditional-coq-square/Instance.v) · [General construction](proofs/Piecewise.v)
 
 This is a result about representation size. It assumes the selector may choose independently at each cell and charges only for the number of formulas. Restricting the selector changes the answer. On 8×8, arbitrary selection needs five formulas, while fixing a choice for each pair of low-bit residues needs seven. Device tests compared direct XOR with synthesized address tables over 132 launches and 29,728 output words. They measured agreement on those words. [Finite cover search](reports/piecewise-audit.json) · [GPU comparison](reports/piecewise-device/device.json)
@@ -70,18 +69,17 @@ This is a result about representation size. It assumes the selector may choose i
 
 A periodic mask can make two live coordinates with the same address very far apart. Take strides `(1, −1)`, so the address is `row − column`. Keep only rows divisible by `p = 10³⁰ + 1` and columns divisible by `q = p + 1`. Any collision requires equal displacements on the two axes. The displacement must therefore be divisible by both periods. Consecutive integers are coprime, so the smallest positive displacement is `L = p·q`. On an `(L+1) × (L+1)` grid, both `(0, 0)` and `(L, L)` read address zero. Removing one row makes *every* live address unique. The checker decided each case by examining one pair of residues. ISL confirmed both answers, and exhaustive grouping matched the checker on 11,200 finite layouts. [Boundary witnesses](reports/periodic-alias.json) · [Independent ISL checks](reports/periodic-alias-isl.json)
 
+![A scaled example with periods 2 and 3. The live cells at (0,0) and (6,6) share address zero. Dropping the last row removes the second endpoint.](docs/figures/periodic-alias.png)
+
 A related bounds checker first verifies a proposed mask period, then uses the stride signs to find the extreme live addresses in each occupied residue class. It matched 1,000 physical NumPy arrays, including 202 cases where the proposed period was wrong. Coq proves the signed-stride corner argument. [Corner theorem](proofs/PeriodicBounds.v) · [Native masked arrays](reports/periodic-native.json)
 
 ## What carries over to compiled GPU code?
 
 The core view model uses mathematical integers and element addresses. An actual kernel introduces fixed-width arithmetic, byte widths, alignment and launch geometry. Four compiled CUDA examples exercise those differences in a causal transpose, a pitched XOR gather, a halo fill and a vector copy. A symbolic PTX interpreter checked their memory events. A separately implemented decoder translated the same entries into Coq, which checked the complete memory-event sequences under the stated assumptions. The RTX 5080 executed the archived PTX in 280 launches. In 240 further instrumented launches, store counters identified 107,222 destination cells with one writer and 5,226 with none. [Compiled entries and proofs](reports/ptx) · [Driver results](reports/ptx/device.json) · [Store counts](reports/ptx/store-counts.json)
 
-Each solver had 2.5 seconds per query. Of the same 60 trace queries, Z3 finished 56 and cvc5 finished 42. The set included the original contracts and deliberate negative controls.
+Each solver had 2.5 seconds per query. Of the same 60 trace queries, Z3 finished 56 and cvc5 finished 42. Both solvers returned 13 satisfiable results. Z3 returned 43 unsatisfiable and four inconclusive results, while cvc5 returned 29 and 18. The set included the original contracts and deliberate negative controls.
 
-| Solver | Unsatisfiable | Satisfiable | Inconclusive |
-|---|---:|---:|---:|
-| Z3 | 43 | 13 | 4 |
-| cvc5 | 29 | 13 | 18 |
+![Inconclusive queries by kernel. Z3 left one open for each of four kernels. cvc5 left five for transpose, three for XOR, five for halo and five for vector copy.](docs/figures/solver-outcomes.png)
 
 A satisfiable query can be an expected outcome, such as a witness for a deliberately wrong contract. Separate row-span and ownership proofs establish the relevant properties for the four original kernels under their launch, alignment and allocation premises. The archived direct results retain their timeouts. Each Coq proof checks a precise theorem about the decoded program. A reviewer still has to check that the theorem states the intended kernel contract. The PTX semantics covers the instructions and acyclic control flow used here. General CUDA memory ordering, cache behavior and translation from PTX to final machine code remain outside those proofs. [Trace queries](reports/ptx/evidence/manifest.json) · [Ownership queries](reports/ptx/ownership/manifest.json)
 
@@ -107,4 +105,4 @@ The archived full environment passed all 111 unit tests. In a clean Z3-only envi
 | Replay PTX, scheduling, repair and symbolic-domain campaigns | `extended` | Coq, islpy and cvc5 |
 | Execute the archived PTX | `device` | A compatible NVIDIA GPU and CUDA driver |
 
-The recorded device was an RTX 5080 with CUDA compiler 13.2.86. The upstream comparisons used PyTorch 2.11.0+cu130, Triton 3.6.0 and NumPy 2.5.5. The README gives the specialist commands and the ledger records intermediate failures and how they were resolved. [Command reference](README.md) · [Environment record](reports/reproduction/clean-environment.json) · [Investigation ledger](WORKLOG.md)
+The recorded device was an RTX 5080 with CUDA compiler 13.2.86. The upstream comparisons used PyTorch 2.11.0+cu130, Triton 3.6.0 and NumPy 2.5.5. The technical guides give the specialist commands and the ledger records intermediate failures and how they were resolved. [Technical guides](docs/README.md) · [Environment record](reports/reproduction/clean-environment.json) · [Investigation ledger](WORKLOG.md)

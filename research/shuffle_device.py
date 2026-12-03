@@ -66,7 +66,7 @@ def run(base,nvcc,arch,seed):
         data,expected=packet(w,rounds,17,rng,spec.get("model")=="relay")
         inputs.append(data)
         checks.append((directory.name,summary["upper"],sum(map(len,w.destination))*17,expected))
-    source=Path(__file__).with_name("shuffle_executor.cu")
+    source=Path(__file__).parent / "cuda" / "shuffle_executor.cu"
     with tempfile.TemporaryDirectory() as tmp:
         exe=Path(tmp)/"shuffles"
         flags=["-std=c++17","-O2",f"-arch={arch}","-ccbin","/usr/bin/g++"]

@@ -66,11 +66,16 @@ def acceptance():
 
 def audit():
     linked=Counter()
-    for document in ("REPORT.md","README.md","WORKLOG.md"):
-        for dest in re.findall(r"\[[^\]]+\]\(([^)]+)\)",(ROOT/document).read_text()):
+    documents = [ROOT/name for name in ("REPORT.md", "README.md", "WORKLOG.md",
+                                        "examples/README.md", "reports/README.md")]
+    documents.extend(sorted((ROOT/"docs").rglob("*.md")))
+    for document in documents:
+        name = document.relative_to(ROOT).as_posix()
+        for dest in re.findall(r"\[[^\]]+\]\(([^)]+)\)", document.read_text()):
             if "://" not in dest and not dest.startswith("#"):
-                if not (ROOT/dest.split("#")[0]).exists():raise ValueError(f"Broken link in {document}: {dest}")
-                linked[document]+=1
+                if not (document.parent/dest.split("#")[0]).exists():
+                    raise ValueError(f"Broken link in {name}: {dest}")
+                linked[name] += 1
     inventory=read(ROOT/"research/proof_inventory.json")
     proofs=receipt("proofs")
     same(proofs["kernel_checked"]["libraries"], len(inventory["libraries"]), "library count")

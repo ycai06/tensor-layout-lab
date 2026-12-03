@@ -14,7 +14,7 @@ from layoutlab.oracle import enumerate_view
 from research.kernel_launch import gelu,norm_gradient
 
 
-ROOT=Path(__file__).resolve().parent
+CUDA_DIR = Path(__file__).resolve().parent / "cuda"
 
 
 def instrument(path,before,after):
@@ -30,7 +30,7 @@ def experiment(engine,nvcc,arch):
                              "if (i < count) out[layout_trace::record(i)] =")
     backward,bhash=instrument(engine/"cuda/backward.cu","dx[base+c] = inv",
                               "dx[layout_trace::record(base+c)] = inv")
-    code="\n".join([(ROOT/"trace_header.cuh").read_text(),forward,backward,(ROOT/"trace_driver.cuh").read_text()])
+    code="\n".join([(CUDA_DIR/"trace_header.cuh").read_text(),forward,backward,(CUDA_DIR/"trace_driver.cuh").read_text()])
     cases=[(0,1,n) for n in (1,31,255,256,257,511,512,513,8191)]
     cases.extend((1,r,w) for r,w in [(1,1),(1,31),(1,32),(1,33),(3,127),(4,128),
                                       (5,129),(7,255),(8,256),(9,257),(5,4097)])

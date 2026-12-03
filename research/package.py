@@ -12,9 +12,9 @@ TOP = "tensor-layout-lab"
 
 def files():
     selected = [ROOT / name for name in ("README.md", "REPORT.md", "WORKLOG.md", "requirements.txt")]
-    suffixes = {"examples": {".json"}, "layoutlab": {".py"}, "proofs": {".v"},
+    suffixes = {"docs": {".md", ".png", ".py"}, "examples": {".json", ".md"}, "layoutlab": {".py"}, "proofs": {".v"},
                 "research": {".py", ".cu", ".cuh", ".json"}, "tests": {".py"},
-                "reports": {".json", ".log", ".ptx", ".smt2", ".v"}}
+                "reports": {".md", ".json", ".log", ".ptx", ".smt2", ".v"}}
     for name, kinds in suffixes.items():
         selected.extend(p for p in (ROOT/name).rglob("*") if p.is_file() and p.suffix in kinds)
     selected.extend((ROOT/"scripts").glob("*"))

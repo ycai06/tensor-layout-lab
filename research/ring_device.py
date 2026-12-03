@@ -93,12 +93,12 @@ if __name__=="__main__":
             cu=Path(tmp)/"ring.cu"
             dest=Path(tmp)/"ring.ptx"
             cu.write_text(src)
-            subprocess.run([a.nvcc,"-ptx","-O3","-arch=compute_120","-I",str(ROOT/"research"),cu,"-o",dest],check=True)
+            subprocess.run([a.nvcc,"-ptx","-O3","-arch=compute_120","-I",str(ROOT/"research/cuda"),cu,"-o",dest],check=True)
             if a.ptx.exists() and a.ptx.read_bytes()!=dest.read_bytes(): raise ValueError("PTX regeneration differed")
             if not a.ptx.exists(): a.ptx.write_bytes(dest.read_bytes())
     result=audit(a.ptx.read_bytes())
     result["generated_cuda_sha256"]=sha256(src.encode()).hexdigest()
-    result["included_cuda_sha256"]=sha256((ROOT/"research/shared_pipeline.cu").read_bytes()).hexdigest()
+    result["included_cuda_sha256"]=sha256((ROOT/"research/cuda/shared_pipeline.cu").read_bytes()).hexdigest()
     text=json.dumps(result,indent=2)+"\n"
     if a.output: a.output.write_text(text)
     print(text,end="")

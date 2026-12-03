@@ -30,12 +30,12 @@ def campaign(nvcc, engine, cutlass, flashinfer):
         generated = d / "ring.cu"
         generated.write_text(cuda_source())
         for name, src, archive in [
-                ("layout", ROOT/"research/layout_ptx.cu", REPORTS/"ptx/layout.ptx"),
-                ("pipeline", ROOT/"research/shared_pipeline.cu", REPORTS/"shared/pipeline.ptx"),
+                ("layout", ROOT/"research/cuda/layout_ptx.cu", REPORTS/"ptx/layout.ptx"),
+                ("pipeline", ROOT/"research/cuda/shared_pipeline.cu", REPORTS/"shared/pipeline.ptx"),
                 ("optimized", generated, REPORTS/"shared/optimized.ptx"),
-                ("piecewise", ROOT/"research/piecewise_xor.cu", REPORTS/"piecewise-device/kernels.ptx")]:
+                ("piecewise", ROOT/"research/cuda/piecewise_xor.cu", REPORTS/"piecewise-device/kernels.ptx")]:
             out = d / (name+".ptx")
-            check([tool, "-ptx", "-O3", "-arch=compute_120", "-I", str(ROOT/"research"), str(src), "-o", str(out)])
+            check([tool, "-ptx", "-O3", "-arch=compute_120", "-I", str(ROOT/"research/cuda"), str(src), "-o", str(out)])
             if archive.read_bytes() != out.read_bytes():
                 raise ValueError(f"{name} differs from archived PTX")
             yield "compiled_"+name, sha256(out.read_bytes()).hexdigest()

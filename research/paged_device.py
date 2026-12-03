@@ -108,7 +108,7 @@ def append_kernel(nvcc,upstream,arch):
     head=subprocess.check_output(["git","-C",str(upstream),"rev-parse","HEAD"],text=True).strip()
     if head!=PIN: raise ValueError(f"expected FlashInfer commit {PIN}, got {head}")
     subprocess.run(["git","-C",str(upstream),"diff","--quiet","HEAD","--","include/flashinfer"],check=True)
-    src=Path(__file__).with_name("flashinfer_append.cu")
+    src=Path(__file__).parent / "cuda" / "flashinfer_append.cu"
     with tempfile.TemporaryDirectory() as temp:
         lib=Path(temp)/"append.so"
         flags=["-std=c++17","-O2",f"-arch={arch}","-ccbin","/usr/bin/g++","-shared","-Xcompiler=-fPIC"]

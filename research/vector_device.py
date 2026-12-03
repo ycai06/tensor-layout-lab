@@ -14,7 +14,7 @@ from research.vector_partition import models
 
 
 def run(nvcc,arch):
-    src=Path(__file__).with_name("vector_copy.cu")
+    src=Path(__file__).parent / "cuda" / "vector_copy.cu"
     widths=[*range(1,10),15,16,17,31,32,33,63,64,65,513,1025]
     shapes=list(product((1,2,5),widths,range(4)))
     flags=["-std=c++17","-O2","-ccbin","/usr/bin/g++",f"-arch={arch}"]

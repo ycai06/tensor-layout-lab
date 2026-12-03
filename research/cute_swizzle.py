@@ -31,7 +31,7 @@ def run(cutlass,nvcc,arch):
     header=cutlass/"include/cute/swizzle.hpp"
     commit=subprocess.check_output(["git","-C",str(cutlass),"rev-parse","HEAD"],text=True).strip()
     if commit!=PIN: raise ValueError(f"Expected CUTLASS revision {PIN}")
-    src=Path(__file__).with_name("cute_probe.cu")
+    src=Path(__file__).parent / "cuda" / "cute_probe.cu"
     with tempfile.TemporaryDirectory() as tmp:
         exe=Path(tmp)/"probe"
         flags=["-std=c++17","-O2",f"-arch={arch}","-ccbin","/usr/bin/g++","--expt-relaxed-constexpr"]

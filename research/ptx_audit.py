@@ -17,7 +17,7 @@ from layoutlab.replay import query_signature,secondary
 def audit(ptx,directory,replay,second,ms,nvcc):
     data=ptx.read_bytes()
     kernels=parse(data.decode())
-    source=ROOT/"research/layout_ptx.cu"
+    source=ROOT/"research/cuda/layout_ptx.cu"
     if nvcc:
         with tempfile.TemporaryDirectory() as tmp:
             rebuilt=Path(tmp)/"layout.ptx"
