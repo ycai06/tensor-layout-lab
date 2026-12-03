@@ -1,0 +1,1219 @@
+{
+  "random": {
+    "seed": 72563,
+    "cases": 200,
+    "minima": {
+      "1": 144,
+      "None": 35,
+      "0": 10,
+      "2": 8,
+      "3": 3
+    }
+  },
+  "grid": [
+    {
+      "bits": 1,
+      "height": 1,
+      "width": 2,
+      "residue": {
+        "minimum": 1,
+        "formulas": [
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "states": 0,
+        "supports": 1
+      },
+      "arbitrary": {
+        "minimum": 1,
+        "formulas": [
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "states": 0,
+        "supports": 1
+      }
+    },
+    {
+      "bits": 1,
+      "height": 2,
+      "width": 2,
+      "residue": {
+        "minimum": 2,
+        "formulas": [
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            3,
+            -1
+          ]
+        ],
+        "states": 0,
+        "supports": 4
+      },
+      "arbitrary": {
+        "minimum": 2,
+        "formulas": [
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            3,
+            -1
+          ]
+        ],
+        "states": 0,
+        "supports": 4
+      }
+    },
+    {
+      "bits": 1,
+      "height": 3,
+      "width": 2,
+      "residue": {
+        "minimum": 2,
+        "formulas": [
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            1,
+            2,
+            0
+          ]
+        ],
+        "states": 0,
+        "supports": 4
+      },
+      "arbitrary": {
+        "minimum": 2,
+        "formulas": [
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            0,
+            3,
+            -1
+          ]
+        ],
+        "states": 0,
+        "supports": 9
+      }
+    },
+    {
+      "bits": 1,
+      "height": 4,
+      "width": 2,
+      "residue": {
+        "minimum": 2,
+        "formulas": [
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            1,
+            2,
+            0
+          ]
+        ],
+        "states": 0,
+        "supports": 4
+      },
+      "arbitrary": {
+        "minimum": 2,
+        "formulas": [
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            1,
+            2,
+            0
+          ]
+        ],
+        "states": 2,
+        "supports": 16
+      }
+    },
+    {
+      "bits": 1,
+      "height": 1,
+      "width": 4,
+      "residue": {
+        "minimum": 1,
+        "formulas": [
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "states": 0,
+        "supports": 1
+      },
+      "arbitrary": {
+        "minimum": 1,
+        "formulas": [
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "states": 0,
+        "supports": 1
+      }
+    },
+    {
+      "bits": 1,
+      "height": 2,
+      "width": 4,
+      "residue": {
+        "minimum": 2,
+        "formulas": [
+          [
+            0,
+            3,
+            1
+          ],
+          [
+            0,
+            5,
+            1
+          ]
+        ],
+        "states": 0,
+        "supports": 2
+      },
+      "arbitrary": {
+        "minimum": 2,
+        "formulas": [
+          [
+            0,
+            3,
+            1
+          ],
+          [
+            0,
+            5,
+            1
+          ]
+        ],
+        "states": 0,
+        "supports": 14
+      }
+    },
+    {
+      "bits": 1,
+      "height": 3,
+      "width": 4,
+      "residue": {
+        "minimum": 3,
+        "formulas": [
+          [
+            0,
+            4,
+            1
+          ],
+          [
+            -2,
+            5,
+            1
+          ],
+          [
+            0,
+            5,
+            1
+          ]
+        ],
+        "states": 1,
+        "supports": 3
+      },
+      "arbitrary": {
+        "minimum": 2,
+        "formulas": [
+          [
+            0,
+            5,
+            1
+          ],
+          [
+            -2,
+            5,
+            1
+          ]
+        ],
+        "states": 2,
+        "supports": 35
+      }
+    },
+    {
+      "bits": 1,
+      "height": 4,
+      "width": 4,
+      "residue": {
+        "minimum": 3,
+        "formulas": [
+          [
+            0,
+            4,
+            1
+          ],
+          [
+            -1,
+            4,
+            1
+          ],
+          [
+            1,
+            4,
+            1
+          ]
+        ],
+        "states": 1,
+        "supports": 3
+      },
+      "arbitrary": {
+        "minimum": 3,
+        "formulas": [
+          [
+            -2,
+            5,
+            1
+          ],
+          [
+            0,
+            5,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ]
+        ],
+        "states": 2,
+        "supports": 74
+      }
+    },
+    {
+      "bits": 2,
+      "height": 1,
+      "width": 4,
+      "residue": {
+        "minimum": 1,
+        "formulas": [
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "states": 0,
+        "supports": 1
+      },
+      "arbitrary": {
+        "minimum": 1,
+        "formulas": [
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "states": 0,
+        "supports": 1
+      }
+    },
+    {
+      "bits": 2,
+      "height": 2,
+      "width": 4,
+      "residue": {
+        "minimum": 2,
+        "formulas": [
+          [
+            0,
+            3,
+            1
+          ],
+          [
+            0,
+            5,
+            1
+          ]
+        ],
+        "states": 0,
+        "supports": 14
+      },
+      "arbitrary": {
+        "minimum": 2,
+        "formulas": [
+          [
+            0,
+            3,
+            1
+          ],
+          [
+            0,
+            5,
+            1
+          ]
+        ],
+        "states": 0,
+        "supports": 14
+      }
+    },
+    {
+      "bits": 2,
+      "height": 3,
+      "width": 4,
+      "residue": {
+        "minimum": 2,
+        "formulas": [
+          [
+            0,
+            3,
+            1
+          ],
+          [
+            0,
+            5,
+            1
+          ]
+        ],
+        "states": 0,
+        "supports": 42
+      },
+      "arbitrary": {
+        "minimum": 2,
+        "formulas": [
+          [
+            0,
+            3,
+            1
+          ],
+          [
+            0,
+            5,
+            1
+          ]
+        ],
+        "states": 0,
+        "supports": 42
+      }
+    },
+    {
+      "bits": 2,
+      "height": 4,
+      "width": 4,
+      "residue": {
+        "minimum": 3,
+        "formulas": [
+          [
+            0,
+            3,
+            1
+          ],
+          [
+            0,
+            5,
+            -1
+          ],
+          [
+            0,
+            5,
+            1
+          ]
+        ],
+        "states": 3,
+        "supports": 74
+      },
+      "arbitrary": {
+        "minimum": 3,
+        "formulas": [
+          [
+            0,
+            3,
+            1
+          ],
+          [
+            0,
+            5,
+            -1
+          ],
+          [
+            0,
+            5,
+            1
+          ]
+        ],
+        "states": 3,
+        "supports": 74
+      }
+    },
+    {
+      "bits": 2,
+      "height": 5,
+      "width": 4,
+      "residue": {
+        "minimum": 3,
+        "formulas": [
+          [
+            0,
+            5,
+            -1
+          ],
+          [
+            6,
+            3,
+            -1
+          ],
+          [
+            0,
+            4,
+            1
+          ]
+        ],
+        "states": 1,
+        "supports": 55
+      },
+      "arbitrary": {
+        "minimum": 3,
+        "formulas": [
+          [
+            0,
+            5,
+            -1
+          ],
+          [
+            6,
+            3,
+            -1
+          ],
+          [
+            0,
+            4,
+            1
+          ]
+        ],
+        "states": 1,
+        "supports": 113
+      }
+    },
+    {
+      "bits": 2,
+      "height": 6,
+      "width": 4,
+      "residue": {
+        "minimum": 4,
+        "formulas": [
+          [
+            0,
+            4,
+            0
+          ],
+          [
+            2,
+            4,
+            0
+          ],
+          [
+            1,
+            4,
+            0
+          ],
+          [
+            3,
+            4,
+            0
+          ]
+        ],
+        "states": 6,
+        "supports": 40
+      },
+      "arbitrary": {
+        "minimum": 3,
+        "formulas": [
+          [
+            0,
+            5,
+            -1
+          ],
+          [
+            6,
+            3,
+            -1
+          ],
+          [
+            0,
+            4,
+            1
+          ]
+        ],
+        "states": 1,
+        "supports": 158
+      }
+    },
+    {
+      "bits": 2,
+      "height": 7,
+      "width": 4,
+      "residue": {
+        "minimum": 4,
+        "formulas": [
+          [
+            0,
+            4,
+            0
+          ],
+          [
+            1,
+            4,
+            0
+          ],
+          [
+            2,
+            4,
+            0
+          ],
+          [
+            3,
+            4,
+            0
+          ]
+        ],
+        "states": 4,
+        "supports": 32
+      },
+      "arbitrary": {
+        "minimum": 4,
+        "formulas": [
+          [
+            0,
+            3,
+            1
+          ],
+          [
+            4,
+            3,
+            1
+          ],
+          [
+            -4,
+            5,
+            1
+          ],
+          [
+            0,
+            5,
+            1
+          ]
+        ],
+        "states": 43,
+        "supports": 219
+      }
+    },
+    {
+      "bits": 2,
+      "height": 8,
+      "width": 4,
+      "residue": {
+        "minimum": 4,
+        "formulas": [
+          [
+            0,
+            4,
+            0
+          ],
+          [
+            1,
+            4,
+            0
+          ],
+          [
+            2,
+            4,
+            0
+          ],
+          [
+            3,
+            4,
+            0
+          ]
+        ],
+        "states": 0,
+        "supports": 32
+      },
+      "arbitrary": {
+        "minimum": 4,
+        "formulas": [
+          [
+            1,
+            4,
+            0
+          ],
+          [
+            2,
+            4,
+            0
+          ],
+          [
+            0,
+            4,
+            0
+          ],
+          [
+            3,
+            4,
+            0
+          ]
+        ],
+        "states": 67,
+        "supports": 280
+      }
+    },
+    {
+      "bits": 2,
+      "height": 1,
+      "width": 8,
+      "residue": {
+        "minimum": 1,
+        "formulas": [
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "states": 0,
+        "supports": 1
+      },
+      "arbitrary": {
+        "minimum": 1,
+        "formulas": [
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "states": 0,
+        "supports": 1
+      }
+    },
+    {
+      "bits": 2,
+      "height": 2,
+      "width": 8,
+      "residue": {
+        "minimum": 2,
+        "formulas": [
+          [
+            0,
+            7,
+            1
+          ],
+          [
+            0,
+            9,
+            1
+          ]
+        ],
+        "states": 0,
+        "supports": 2
+      },
+      "arbitrary": {
+        "minimum": 2,
+        "formulas": [
+          [
+            0,
+            7,
+            1
+          ],
+          [
+            0,
+            9,
+            1
+          ]
+        ],
+        "states": 0,
+        "supports": 58
+      }
+    },
+    {
+      "bits": 2,
+      "height": 3,
+      "width": 8,
+      "residue": {
+        "minimum": 2,
+        "formulas": [
+          [
+            0,
+            7,
+            1
+          ],
+          [
+            0,
+            9,
+            1
+          ]
+        ],
+        "states": 0,
+        "supports": 4
+      },
+      "arbitrary": {
+        "minimum": 2,
+        "formulas": [
+          [
+            0,
+            7,
+            1
+          ],
+          [
+            0,
+            9,
+            1
+          ]
+        ],
+        "states": 0,
+        "supports": 200
+      }
+    },
+    {
+      "bits": 2,
+      "height": 4,
+      "width": 8,
+      "residue": {
+        "minimum": 4,
+        "formulas": [
+          [
+            0,
+            7,
+            1
+          ],
+          [
+            0,
+            9,
+            1
+          ],
+          [
+            -8,
+            11,
+            1
+          ],
+          [
+            -4,
+            9,
+            1
+          ]
+        ],
+        "states": 5,
+        "supports": 16
+      },
+      "arbitrary": {
+        "minimum": 4,
+        "formulas": [
+          [
+            0,
+            7,
+            1
+          ],
+          [
+            0,
+            9,
+            1
+          ],
+          [
+            0,
+            9,
+            -1
+          ],
+          [
+            8,
+            9,
+            -1
+          ]
+        ],
+        "states": 38,
+        "supports": 366
+      }
+    },
+    {
+      "bits": 2,
+      "height": 5,
+      "width": 8,
+      "residue": {
+        "minimum": 5,
+        "formulas": [
+          [
+            0,
+            7,
+            1
+          ],
+          [
+            0,
+            9,
+            1
+          ],
+          [
+            0,
+            8,
+            1
+          ],
+          [
+            -8,
+            11,
+            1
+          ],
+          [
+            -4,
+            9,
+            1
+          ]
+        ],
+        "states": 6,
+        "supports": 17
+      },
+      "arbitrary": {
+        "minimum": 4,
+        "formulas": [
+          [
+            0,
+            7,
+            1
+          ],
+          [
+            4,
+            7,
+            1
+          ],
+          [
+            0,
+            9,
+            1
+          ],
+          [
+            -4,
+            9,
+            1
+          ]
+        ],
+        "states": 22,
+        "supports": 583
+      }
+    },
+    {
+      "bits": 2,
+      "height": 6,
+      "width": 8,
+      "residue": {
+        "minimum": 5,
+        "formulas": [
+          [
+            0,
+            8,
+            1
+          ],
+          [
+            -12,
+            13,
+            1
+          ],
+          [
+            -1,
+            8,
+            1
+          ],
+          [
+            1,
+            8,
+            1
+          ],
+          [
+            12,
+            3,
+            1
+          ]
+        ],
+        "states": 1,
+        "supports": 11
+      },
+      "arbitrary": {
+        "minimum": 4,
+        "formulas": [
+          [
+            0,
+            7,
+            1
+          ],
+          [
+            4,
+            7,
+            1
+          ],
+          [
+            0,
+            9,
+            1
+          ],
+          [
+            -4,
+            9,
+            1
+          ]
+        ],
+        "states": 7,
+        "supports": 784
+      }
+    },
+    {
+      "bits": 2,
+      "height": 7,
+      "width": 8,
+      "residue": {
+        "minimum": 7,
+        "formulas": [
+          [
+            0,
+            8,
+            1
+          ],
+          [
+            -1,
+            8,
+            1
+          ],
+          [
+            1,
+            8,
+            1
+          ],
+          [
+            -2,
+            8,
+            1
+          ],
+          [
+            2,
+            8,
+            1
+          ],
+          [
+            -12,
+            11,
+            1
+          ],
+          [
+            -12,
+            13,
+            1
+          ]
+        ],
+        "states": 7,
+        "supports": 7
+      },
+      "arbitrary": {
+        "minimum": 4,
+        "formulas": [
+          [
+            -4,
+            9,
+            1
+          ],
+          [
+            0,
+            9,
+            1
+          ],
+          [
+            4,
+            7,
+            1
+          ],
+          [
+            0,
+            7,
+            1
+          ]
+        ],
+        "states": 2,
+        "supports": 1059
+      }
+    },
+    {
+      "bits": 2,
+      "height": 8,
+      "width": 8,
+      "residue": {
+        "minimum": 7,
+        "formulas": [
+          [
+            0,
+            8,
+            1
+          ],
+          [
+            -1,
+            8,
+            1
+          ],
+          [
+            1,
+            8,
+            1
+          ],
+          [
+            -2,
+            8,
+            1
+          ],
+          [
+            2,
+            8,
+            1
+          ],
+          [
+            -3,
+            8,
+            1
+          ],
+          [
+            3,
+            8,
+            1
+          ]
+        ],
+        "states": 7,
+        "supports": 7
+      },
+      "arbitrary": {
+        "minimum": 5,
+        "formulas": [
+          [
+            0,
+            7,
+            1
+          ],
+          [
+            4,
+            7,
+            1
+          ],
+          [
+            -4,
+            9,
+            1
+          ],
+          [
+            6,
+            7,
+            1
+          ],
+          [
+            1,
+            8,
+            1
+          ]
+        ],
+        "states": 171,
+        "supports": 1422
+      }
+    }
+  ],
+  "selected": {
+    "one-bit": {
+      "status": "optimal",
+      "minimum": 3,
+      "queries": 8,
+      "required": 3,
+      "observations": 12
+    },
+    "two-bit": {
+      "status": "optimal",
+      "minimum": 7,
+      "queries": 24,
+      "required": 7,
+      "observations": 48
+    },
+    "three-bit": {
+      "status": "optimal",
+      "minimum": 15,
+      "queries": 80,
+      "required": 15,
+      "observations": 192
+    },
+    "three-rows": {
+      "status": "optimal",
+      "minimum": 2,
+      "queries": 18,
+      "required": 0,
+      "observations": 24
+    },
+    "four-rows": {
+      "status": "optimal",
+      "minimum": 4,
+      "queries": 18,
+      "required": 0,
+      "observations": 32
+    },
+    "five-rows": {
+      "status": "optimal",
+      "minimum": 5,
+      "queries": 19,
+      "required": 1,
+      "observations": 36
+    },
+    "too-coarse": {
+      "status": "impossible",
+      "minimum": null,
+      "queries": 2,
+      "required": 0,
+      "observations": 4
+    },
+    "three-way-obstruction": {
+      "status": "optimal",
+      "minimum": 2,
+      "queries": 5,
+      "required": 0,
+      "observations": 3
+    },
+    "empty": {
+      "status": "optimal",
+      "minimum": 0,
+      "queries": 2,
+      "required": 0,
+      "observations": 0
+    },
+    "zero-features": {
+      "status": "optimal",
+      "minimum": 1,
+      "queries": 4,
+      "required": 1,
+      "observations": 1
+    }
+  },
+  "seconds": 6.208679814000789
+}

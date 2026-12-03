@@ -1,0 +1,42 @@
+{
+  "seed": 7024,
+  "problems": 1200,
+  "counts": {
+    "impossible": 515,
+    "optimal": 685,
+    "greedy_suboptimal": 13
+  },
+  "examples": {
+    "greedy_suboptimal": {
+      "source": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          2
+        ]
+      ],
+      "destination": [
+        [
+          0
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "optimum": 1,
+      "greedy": 2,
+      "simple_bound": 1
+    }
+  }
+}

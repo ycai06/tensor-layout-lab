@@ -1,0 +1,17 @@
+{
+  "check": "piecewise_affine",
+  "periods": [
+    2
+  ],
+  "layout": {
+    "shape": [
+      4
+    ],
+    "ops": [
+      {
+        "op": "mask",
+        "predicate": false
+      }
+    ]
+  }
+}

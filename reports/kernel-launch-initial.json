@@ -1,0 +1,111 @@
+[
+  {
+    "model": "gelu-contract",
+    "status": "proved",
+    "reason": "defined execution and matching live element offsets",
+    "witness": null,
+    "queries": {
+      "well_formed": "unsat",
+      "defined_geometry": "unsat",
+      "iteration_shape": "unsat",
+      "defined_execution": "unsat",
+      "lowering": "unsat"
+    }
+  },
+  {
+    "model": "gelu-relaxed",
+    "status": "refuted",
+    "reason": "signed arithmetic overflow",
+    "witness": {
+      "parameters": {
+        "N": 2147483393
+      },
+      "site": "rounded",
+      "fault": "signed arithmetic overflow",
+      "details": {
+        "a": 2147483393,
+        "b": 255,
+        "mathematical": 2147483648
+      },
+      "phase": "geometry"
+    },
+    "queries": {
+      "well_formed": "unsat",
+      "defined_geometry": "sat"
+    }
+  },
+  {
+    "model": "gelu-wide-grid",
+    "status": "proved",
+    "reason": "defined execution and matching live element offsets",
+    "witness": null,
+    "queries": {
+      "well_formed": "unsat",
+      "defined_geometry": "unsat",
+      "iteration_shape": "unsat",
+      "defined_execution": "unsat",
+      "lowering": "unsat"
+    }
+  },
+  {
+    "model": "gelu-floor",
+    "status": "refuted",
+    "reason": "iteration shape mismatch",
+    "witness": {
+      "parameters": {
+        "N": 1
+      },
+      "phase": "geometry",
+      "expected_shape": [
+        1,
+        256
+      ],
+      "actual_shape": [
+        0,
+        256
+      ]
+    },
+    "queries": {
+      "well_formed": "unsat",
+      "defined_geometry": "unsat",
+      "iteration_shape": "sat"
+    }
+  },
+  {
+    "model": "gelu-tail",
+    "status": "refuted",
+    "reason": "lowered read mismatch",
+    "witness": {
+      "parameters": {
+        "N": 2147483391
+      },
+      "index": [
+        8388606,
+        255
+      ],
+      "expected": null,
+      "actual": 2147483391
+    },
+    "queries": {
+      "well_formed": "unsat",
+      "defined_geometry": "unsat",
+      "iteration_shape": "unsat",
+      "defined_execution": "unsat",
+      "lowering": "sat"
+    }
+  },
+  {
+    "model": "norm-warp-grid",
+    "status": "proved",
+    "reason": "defined execution and matching live element offsets",
+    "witness": null,
+    "queries": {
+      "domain_nonempty": "sat",
+      "well_formed": "unsat",
+      "defined_geometry": "unsat",
+      "iteration_shape": "unsat",
+      "defined_execution": "unsat",
+      "lowering": "unsat"
+    }
+  }
+]

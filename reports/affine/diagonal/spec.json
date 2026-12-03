@@ -1,0 +1,53 @@
+{
+  "check": "affine_fit",
+  "layout": {
+    "shape": [
+      "N",
+      "N"
+    ],
+    "ops": [
+      {
+        "op": "mask",
+        "predicate": [
+          "=",
+          [
+            "idx",
+            0
+          ],
+          [
+            "idx",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  "parameters": {
+    "N": [
+      1,
+      null
+    ]
+  },
+  "features": [
+    {
+      "axis": null,
+      "scale": 1
+    },
+    {
+      "axis": 0,
+      "scale": 1
+    },
+    {
+      "axis": 1,
+      "scale": 1
+    },
+    {
+      "axis": 0,
+      "scale": "N"
+    },
+    {
+      "axis": 1,
+      "scale": "N"
+    }
+  ]
+}

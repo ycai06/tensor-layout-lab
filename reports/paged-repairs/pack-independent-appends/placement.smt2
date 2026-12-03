@@ -1,0 +1,47 @@
+; benchmark generated from python API
+(set-info :status unknown)
+(declare-fun placement_0 () Int)
+(declare-fun placement_1 () Int)
+(declare-fun placement_2 () Int)
+(declare-fun placement_3 () Int)
+(assert
+ (let (($x10 (<= placement_0 1)))
+ (let (($x8 (>= placement_0 0)))
+ (and $x8 $x10))))
+(assert
+ (let (($x13 (<= placement_1 1)))
+ (let (($x12 (>= placement_1 0)))
+ (and $x12 $x13))))
+(assert
+ (let (($x60 (<= placement_2 1)))
+ (let (($x49 (>= placement_2 0)))
+ (and $x49 $x60))))
+(assert
+ (let (($x210 (<= placement_3 1)))
+ (let (($x225 (>= placement_3 0)))
+ (and $x225 $x210))))
+(assert
+ (let (($x30 (= placement_1 0)))
+ (let ((?x31 (ite $x30 (- 1) placement_1)))
+ (let (($x27 (= placement_0 0)))
+ (let ((?x29 (ite $x27 (- 1) placement_0)))
+ (and (distinct ?x29 ?x31) true))))))
+(assert
+ (let (($x203 (= placement_3 0)))
+ (let ((?x192 (ite $x203 (- 2) placement_3)))
+ (let (($x99 (= placement_2 0)))
+ (let ((?x59 (ite $x99 (- 2) placement_2)))
+ (and (distinct ?x59 ?x192) true))))))
+(assert
+ (let ((?x198 (+ (ite (and (distinct placement_0 0) true) 1 0) (ite (and (distinct placement_1 0) true) 1 0) (ite (and (distinct placement_2 0) true) 1 0) (ite (and (distinct placement_3 0) true) 1 0))))
+(let ((?x160 (+ (ite (or (= placement_1 1)) 1 0) (ite (or (= placement_3 1)) 1 0))))
+(let (($x118 (= ?x160 0)))
+(let (($x194 (= placement_3 1)))
+(let (($x185 (= placement_2 1)))
+(let (($x34 (= placement_1 1)))
+(let (($x33 (= placement_0 1)))
+(let (($x195 (or $x33 $x34 $x185 $x194)))
+(let ((?x231 (ite $x195 1 0)))
+(let (($x205 (= ?x231 1)))
+(or (and (< ?x231 1)) (and $x205 (< ?x160 0)) (and $x205 $x118 (< ?x198 2))))))))))))))
+(check-sat)

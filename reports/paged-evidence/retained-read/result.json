@@ -1,0 +1,42 @@
+{
+  "format": 1,
+  "z3_solver": "5.4.1.0",
+  "timeout_ms": 3000,
+  "status": "refuted",
+  "reason": "append overlaps retained token",
+  "witness": {
+    "parameters": {},
+    "first": {
+      "request": 0,
+      "token": 2,
+      "role": "append",
+      "logical_page": 0,
+      "page_offset": 2,
+      "frame": 2,
+      "key_element": 432
+    },
+    "second": {
+      "request": 1,
+      "token": 2,
+      "role": "retained",
+      "logical_page": 0,
+      "page_offset": 2,
+      "frame": 2,
+      "key_element": 432
+    }
+  },
+  "queries": [
+    {
+      "name": "well_formed",
+      "expected": "unsat"
+    },
+    {
+      "name": "paged_bounds",
+      "expected": "unsat"
+    },
+    {
+      "name": "paged_write_ownership",
+      "expected": "sat"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# The workspace's existing PyTorch environment includes Gluon and CUDA.
+set -euo pipefail
+root=$(cd "$(dirname "$0")/.." && pwd)
+engine=${LAYOUT_ENGINE:-"$root/../gpt-engine"}
+headers="$engine/build/headers/usr/include"
+if [[ -d "$headers/python3.14" ]]; then
+    export CPATH="$headers/python3.14:$headers${CPATH:+:$CPATH}"
+fi
+interpreter=${LAYOUT_TRITON_PYTHON:-"$engine/.venv/bin/python"}
+exec "$(realpath -s "$interpreter")" "$@"

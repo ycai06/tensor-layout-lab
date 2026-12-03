@@ -1,0 +1,64 @@
+{
+  "status": "optimal",
+  "lower": 3,
+  "upper": 3,
+  "greedy_rounds": 3,
+  "initial_bound": {
+    "receiver": 2,
+    "values": [
+      0,
+      2
+    ]
+  },
+  "schedule": [
+    {
+      "offers": [
+        null,
+        2,
+        null,
+        null
+      ],
+      "reads": [
+        null,
+        null,
+        1,
+        1
+      ]
+    },
+    {
+      "offers": [
+        0,
+        3,
+        null,
+        null
+      ],
+      "reads": [
+        1,
+        null,
+        0,
+        null
+      ]
+    },
+    {
+      "offers": [
+        1,
+        null,
+        null,
+        null
+      ],
+      "reads": [
+        null,
+        null,
+        null,
+        0
+      ]
+    }
+  ],
+  "queries": [
+    {
+      "budget": 2,
+      "answer": "unsat"
+    }
+  ],
+  "timeout_ms": 3000
+}

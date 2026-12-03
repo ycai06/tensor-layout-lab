@@ -1,0 +1,14 @@
+{
+  "entry": "copy_quads",
+  "ptx_sha256": "32bff5f79e6354255fbcd8002a91a2e43694d15789f289eae37c7a85a4e2ffc7",
+  "negative_variant": "reversed_words",
+  "negative_inputs": {
+    "rows": 3,
+    "cols": 20,
+    "pitch": 24,
+    "bx": 0,
+    "by": 0,
+    "tx": 3,
+    "ty": 2
+  }
+}

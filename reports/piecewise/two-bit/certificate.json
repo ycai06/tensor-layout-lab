@@ -1,0 +1,886 @@
+{
+  "status": "optimal",
+  "formulas": [
+    [
+      0,
+      8,
+      1
+    ],
+    [
+      1,
+      8,
+      1
+    ],
+    [
+      -1,
+      8,
+      1
+    ],
+    [
+      2,
+      8,
+      1
+    ],
+    [
+      -2,
+      8,
+      1
+    ],
+    [
+      3,
+      8,
+      1
+    ],
+    [
+      -3,
+      8,
+      1
+    ]
+  ],
+  "assignment": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    1,
+    2,
+    3,
+    3,
+    4,
+    4,
+    5,
+    1,
+    2,
+    6
+  ],
+  "required": [
+    {
+      "bucket": 0,
+      "formula": [
+        0,
+        8,
+        1
+      ]
+    },
+    {
+      "bucket": 4,
+      "formula": [
+        1,
+        8,
+        1
+      ]
+    },
+    {
+      "bucket": 5,
+      "formula": [
+        -1,
+        8,
+        1
+      ]
+    },
+    {
+      "bucket": 8,
+      "formula": [
+        2,
+        8,
+        1
+      ]
+    },
+    {
+      "bucket": 10,
+      "formula": [
+        -2,
+        8,
+        1
+      ]
+    },
+    {
+      "bucket": 12,
+      "formula": [
+        3,
+        8,
+        1
+      ]
+    },
+    {
+      "bucket": 15,
+      "formula": [
+        -3,
+        8,
+        1
+      ]
+    }
+  ],
+  "samples": [
+    {
+      "parameters": {
+        "N": 1
+      },
+      "index": [
+        0,
+        0
+      ],
+      "address": 0,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "N": 5
+      },
+      "index": [
+        4,
+        0
+      ],
+      "address": 32,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        4,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "N": 1
+      },
+      "index": [
+        0,
+        4
+      ],
+      "address": 4,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        0,
+        4
+      ]
+    },
+    {
+      "parameters": {
+        "N": 1
+      },
+      "index": [
+        0,
+        1
+      ],
+      "address": 1,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "parameters": {
+        "N": 5
+      },
+      "index": [
+        4,
+        1
+      ],
+      "address": 33,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        4,
+        1
+      ]
+    },
+    {
+      "parameters": {
+        "N": 5
+      },
+      "index": [
+        4,
+        5
+      ],
+      "address": 37,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        4,
+        5
+      ]
+    },
+    {
+      "parameters": {
+        "N": 1
+      },
+      "index": [
+        0,
+        2
+      ],
+      "address": 2,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "parameters": {
+        "N": 5
+      },
+      "index": [
+        4,
+        2
+      ],
+      "address": 34,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        4,
+        2
+      ]
+    },
+    {
+      "parameters": {
+        "N": 1
+      },
+      "index": [
+        0,
+        6
+      ],
+      "address": 6,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        0,
+        6
+      ]
+    },
+    {
+      "parameters": {
+        "N": 1
+      },
+      "index": [
+        0,
+        3
+      ],
+      "address": 3,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        0,
+        3
+      ]
+    },
+    {
+      "parameters": {
+        "N": 5
+      },
+      "index": [
+        4,
+        3
+      ],
+      "address": 35,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        4,
+        3
+      ]
+    },
+    {
+      "parameters": {
+        "N": 1
+      },
+      "index": [
+        0,
+        7
+      ],
+      "address": 7,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        0,
+        7
+      ]
+    },
+    {
+      "parameters": {
+        "N": 2
+      },
+      "index": [
+        1,
+        0
+      ],
+      "address": 9,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "N": 6
+      },
+      "index": [
+        5,
+        0
+      ],
+      "address": 41,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        5,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "N": 6
+      },
+      "index": [
+        5,
+        4
+      ],
+      "address": 45,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        5,
+        4
+      ]
+    },
+    {
+      "parameters": {
+        "N": 2
+      },
+      "index": [
+        1,
+        1
+      ],
+      "address": 8,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "parameters": {
+        "N": 6
+      },
+      "index": [
+        5,
+        1
+      ],
+      "address": 40,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        5,
+        1
+      ]
+    },
+    {
+      "parameters": {
+        "N": 6
+      },
+      "index": [
+        5,
+        5
+      ],
+      "address": 44,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        5,
+        5
+      ]
+    },
+    {
+      "parameters": {
+        "N": 2
+      },
+      "index": [
+        1,
+        2
+      ],
+      "address": 11,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "parameters": {
+        "N": 6
+      },
+      "index": [
+        5,
+        2
+      ],
+      "address": 43,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        5,
+        2
+      ]
+    },
+    {
+      "parameters": {
+        "N": 6
+      },
+      "index": [
+        5,
+        6
+      ],
+      "address": 47,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        5,
+        6
+      ]
+    },
+    {
+      "parameters": {
+        "N": 2
+      },
+      "index": [
+        1,
+        3
+      ],
+      "address": 10,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        1,
+        3
+      ]
+    },
+    {
+      "parameters": {
+        "N": 6
+      },
+      "index": [
+        5,
+        3
+      ],
+      "address": 42,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        5,
+        3
+      ]
+    },
+    {
+      "parameters": {
+        "N": 6
+      },
+      "index": [
+        5,
+        7
+      ],
+      "address": 46,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        5,
+        7
+      ]
+    },
+    {
+      "parameters": {
+        "N": 3
+      },
+      "index": [
+        2,
+        0
+      ],
+      "address": 18,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "N": 7
+      },
+      "index": [
+        6,
+        0
+      ],
+      "address": 50,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        6,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "N": 54023
+      },
+      "index": [
+        54022,
+        4
+      ],
+      "address": 432182,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        54022,
+        4
+      ]
+    },
+    {
+      "parameters": {
+        "N": 3
+      },
+      "index": [
+        2,
+        1
+      ],
+      "address": 19,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "parameters": {
+        "N": 7
+      },
+      "index": [
+        6,
+        1
+      ],
+      "address": 51,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        6,
+        1
+      ]
+    },
+    {
+      "parameters": {
+        "N": 48851
+      },
+      "index": [
+        48850,
+        5
+      ],
+      "address": 390807,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        48850,
+        5
+      ]
+    },
+    {
+      "parameters": {
+        "N": 3
+      },
+      "index": [
+        2,
+        2
+      ],
+      "address": 16,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "parameters": {
+        "N": 7
+      },
+      "index": [
+        6,
+        2
+      ],
+      "address": 48,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        6,
+        2
+      ]
+    },
+    {
+      "parameters": {
+        "N": 67631
+      },
+      "index": [
+        67630,
+        6
+      ],
+      "address": 541044,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        67630,
+        6
+      ]
+    },
+    {
+      "parameters": {
+        "N": 3
+      },
+      "index": [
+        2,
+        3
+      ],
+      "address": 17,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "parameters": {
+        "N": 7
+      },
+      "index": [
+        6,
+        3
+      ],
+      "address": 49,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        6,
+        3
+      ]
+    },
+    {
+      "parameters": {
+        "N": 54023
+      },
+      "index": [
+        54022,
+        7
+      ],
+      "address": 432181,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        54022,
+        7
+      ]
+    },
+    {
+      "parameters": {
+        "N": 4
+      },
+      "index": [
+        3,
+        0
+      ],
+      "address": 27,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        3,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "N": 8
+      },
+      "index": [
+        7,
+        0
+      ],
+      "address": 59,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        7,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "N": 30316
+      },
+      "index": [
+        30315,
+        4
+      ],
+      "address": 242527,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        30315,
+        4
+      ]
+    },
+    {
+      "parameters": {
+        "N": 4
+      },
+      "index": [
+        3,
+        1
+      ],
+      "address": 26,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        3,
+        1
+      ]
+    },
+    {
+      "parameters": {
+        "N": 8
+      },
+      "index": [
+        7,
+        1
+      ],
+      "address": 58,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        7,
+        1
+      ]
+    },
+    {
+      "parameters": {
+        "N": 51324
+      },
+      "index": [
+        51323,
+        5
+      ],
+      "address": 410590,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        51323,
+        5
+      ]
+    },
+    {
+      "parameters": {
+        "N": 4
+      },
+      "index": [
+        3,
+        2
+      ],
+      "address": 25,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        3,
+        2
+      ]
+    },
+    {
+      "parameters": {
+        "N": 8
+      },
+      "index": [
+        7,
+        2
+      ],
+      "address": 57,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        7,
+        2
+      ]
+    },
+    {
+      "parameters": {
+        "N": 74352
+      },
+      "index": [
+        74351,
+        6
+      ],
+      "address": 594813,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        74351,
+        6
+      ]
+    },
+    {
+      "parameters": {
+        "N": 4
+      },
+      "index": [
+        3,
+        3
+      ],
+      "address": 24,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        3,
+        3
+      ]
+    },
+    {
+      "parameters": {
+        "N": 8
+      },
+      "index": [
+        7,
+        3
+      ],
+      "address": 56,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        7,
+        3
+      ]
+    },
+    {
+      "parameters": {
+        "N": 30316
+      },
+      "index": [
+        30315,
+        7
+      ],
+      "address": 242524,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        30315,
+        7
+      ]
+    }
+  ]
+}

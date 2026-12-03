@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "z3_solver": "5.4.1.0",
+  "timeout_ms": 2000,
+  "status": "refuted",
+  "reason": "address mismatch",
+  "witness": {
+    "parameters": {},
+    "first": {
+      "index": [
+        2,
+        1
+      ],
+      "read": {
+        "storage": "tensor",
+        "element": 35
+      }
+    },
+    "second": {
+      "index": [
+        2,
+        1
+      ],
+      "read": {
+        "storage": "tensor",
+        "element": 33
+      }
+    }
+  },
+  "queries": [
+    {
+      "name": "well_formed",
+      "expected": "unsat"
+    },
+    {
+      "name": "shape",
+      "expected": "unsat"
+    },
+    {
+      "name": "equivalent",
+      "expected": "sat"
+    }
+  ]
+}

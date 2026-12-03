@@ -1,0 +1,8 @@
+{
+  "seed": 90132,
+  "systems": 500,
+  "agreements": {
+    "sat": 342,
+    "unsat": 158
+  }
+}

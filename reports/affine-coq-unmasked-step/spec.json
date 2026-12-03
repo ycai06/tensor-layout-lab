@@ -1,0 +1,19 @@
+{
+  "check": "affine_fit",
+  "layout": {
+    "shape": [
+      3,
+      2
+    ],
+    "strides": [
+      1,
+      0
+    ],
+    "ops": [
+      {
+        "op": "merge",
+        "axis": 0
+      }
+    ]
+  }
+}

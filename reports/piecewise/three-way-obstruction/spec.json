@@ -1,0 +1,33 @@
+{
+  "check": "piecewise_affine",
+  "periods": [
+    3
+  ],
+  "layout": {
+    "shape": [
+      2,
+      2
+    ],
+    "strides": [
+      2,
+      0
+    ],
+    "ops": [
+      {
+        "op": "merge",
+        "axis": 0
+      },
+      {
+        "op": "mask",
+        "predicate": [
+          "<",
+          [
+            "idx",
+            0
+          ],
+          3
+        ]
+      }
+    ]
+  }
+}

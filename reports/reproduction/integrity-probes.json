@@ -1,0 +1,23 @@
+{
+  "archive_sha256": "90faf94ba01482ed09bfbf7e5082811e09300be70465a02816a0865d731cfa54",
+  "unaltered_verified": true,
+  "negative_probes": {
+    "reports/tail-lane/00-well_formed.smt2": {
+      "rejected": true,
+      "exit_code": 1
+    },
+    "reports/ptx/layout.ptx": {
+      "rejected": true,
+      "exit_code": 1
+    },
+    "reports/guard-bounds-packed/Instance.v": {
+      "rejected": true,
+      "exit_code": 1
+    },
+    "reports/qkv-rtx5080.json": {
+      "rejected": true,
+      "exit_code": 1
+    }
+  },
+  "restored_tree_verified": true
+}

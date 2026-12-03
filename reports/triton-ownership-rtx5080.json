@@ -1,0 +1,447 @@
+{
+  "triton": "3.6.0",
+  "torch": "2.11.0+cu130",
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "cases": [
+    {
+      "shape": [
+        8,
+        32
+      ],
+      "layout": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "slots": 256,
+      "registers_per_thread": 2,
+      "logical_elements": 256,
+      "image_rank": 8,
+      "copies_per_element": 1,
+      "slot_order_differences": 0,
+      "elided_replica_slots": 0,
+      "observed_slots": 256,
+      "basis": {
+        "output_bits": 8,
+        "columns": [
+          1,
+          2,
+          4,
+          8,
+          32,
+          64,
+          16,
+          128
+        ],
+        "offset": 0
+      },
+      "ptx_sha256": "699e16712c5d0248ddb984d8f5c6edac2a405d601791f23a86c304b6aaf8c72c"
+    },
+    {
+      "shape": [
+        16,
+        64
+      ],
+      "layout": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "slots": 1024,
+      "registers_per_thread": 8,
+      "logical_elements": 1024,
+      "image_rank": 10,
+      "copies_per_element": 1,
+      "slot_order_differences": 0,
+      "elided_replica_slots": 0,
+      "observed_slots": 1024,
+      "basis": {
+        "output_bits": 10,
+        "columns": [
+          1,
+          32,
+          512,
+          2,
+          4,
+          8,
+          64,
+          128,
+          16,
+          256
+        ],
+        "offset": 0
+      },
+      "ptx_sha256": "e54d4e18c7ae36e16ebe8ae8db9069f5c87205a6ec2f75131bb72642499efe0c"
+    },
+    {
+      "shape": [
+        4,
+        8
+      ],
+      "layout": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "slots": 256,
+      "registers_per_thread": 2,
+      "logical_elements": 32,
+      "image_rank": 5,
+      "copies_per_element": 8,
+      "slot_order_differences": 0,
+      "elided_replica_slots": 0,
+      "observed_slots": 256,
+      "basis": {
+        "output_bits": 5,
+        "columns": [
+          1,
+          2,
+          4,
+          0,
+          8,
+          16,
+          0,
+          0
+        ],
+        "offset": 0
+      },
+      "ptx_sha256": "80a0ad41bdd9c50e2ef6032ec3fc2107162d4d1d3ef429847ec53de473610393"
+    },
+    {
+      "shape": [
+        1,
+        8
+      ],
+      "layout": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "slots": 256,
+      "registers_per_thread": 2,
+      "logical_elements": 8,
+      "image_rank": 3,
+      "copies_per_element": 32,
+      "slot_order_differences": 0,
+      "elided_replica_slots": 0,
+      "observed_slots": 256,
+      "basis": {
+        "output_bits": 3,
+        "columns": [
+          1,
+          2,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "offset": 0
+      },
+      "ptx_sha256": "f6e4f192b5566ea06a7dabe7f739b00fb3f7e5c0db1ca298183d17fd19fbbe6b"
+    },
+    {
+      "shape": [
+        4,
+        4
+      ],
+      "layout": [
+        [
+          2,
+          4
+        ],
+        [
+          16,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "slots": 1024,
+      "registers_per_thread": 8,
+      "logical_elements": 16,
+      "image_rank": 4,
+      "copies_per_element": 64,
+      "slot_order_differences": 0,
+      "elided_replica_slots": 0,
+      "observed_slots": 1024,
+      "basis": {
+        "output_bits": 4,
+        "columns": [
+          4,
+          1,
+          2,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "offset": 0
+      },
+      "ptx_sha256": "15b76874c699cdebba3eb5035018fb422902c3a3ebf7d30dc4c2d127da4d5c4f"
+    },
+    {
+      "shape": [
+        1,
+        1
+      ],
+      "layout": [
+        [
+          2,
+          4
+        ],
+        [
+          16,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "slots": 1024,
+      "registers_per_thread": 8,
+      "logical_elements": 1,
+      "image_rank": 0,
+      "copies_per_element": 1024,
+      "slot_order_differences": 0,
+      "elided_replica_slots": 0,
+      "observed_slots": 1024,
+      "basis": {
+        "output_bits": 0,
+        "columns": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "offset": 0
+      },
+      "ptx_sha256": "9fe6df479159d34848b9b9bd18d787b0590d5dc6df369fb9f4ed5b05b648670b"
+    },
+    {
+      "shape": [
+        8,
+        32
+      ],
+      "layout": [
+        [
+          2,
+          4
+        ],
+        [
+          16,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "slots": 2048,
+      "registers_per_thread": 16,
+      "logical_elements": 256,
+      "image_rank": 8,
+      "copies_per_element": 8,
+      "slot_order_differences": 0,
+      "elided_replica_slots": 0,
+      "observed_slots": 2048,
+      "basis": {
+        "output_bits": 8,
+        "columns": [
+          32,
+          1,
+          2,
+          16,
+          64,
+          128,
+          0,
+          0,
+          4,
+          0,
+          8
+        ],
+        "offset": 0
+      },
+      "ptx_sha256": "897bfa1f6550b1211f5402a848f389bb8fe84fc911660e30adbca796dc1a3cb5"
+    },
+    {
+      "shape": [
+        64,
+        16
+      ],
+      "layout": [
+        [
+          2,
+          4
+        ],
+        [
+          16,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "slots": 1024,
+      "registers_per_thread": 8,
+      "logical_elements": 1024,
+      "image_rank": 10,
+      "copies_per_element": 1,
+      "slot_order_differences": 0,
+      "elided_replica_slots": 0,
+      "observed_slots": 1024,
+      "basis": {
+        "output_bits": 10,
+        "columns": [
+          16,
+          1,
+          2,
+          32,
+          64,
+          128,
+          256,
+          4,
+          512,
+          8
+        ],
+        "offset": 0
+      },
+      "ptx_sha256": "1b63cab2237ea12fbf9041923aa5383e0a47956ac868cc2bac849690587e8301"
+    },
+    {
+      "shape": [
+        8,
+        128
+      ],
+      "layout": [
+        [
+          4,
+          1
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "slots": 4096,
+      "registers_per_thread": 32,
+      "logical_elements": 1024,
+      "image_rank": 10,
+      "copies_per_element": 4,
+      "slot_order_differences": 0,
+      "elided_replica_slots": 0,
+      "observed_slots": 4096,
+      "basis": {
+        "output_bits": 10,
+        "columns": [
+          128,
+          256,
+          16,
+          32,
+          64,
+          512,
+          0,
+          0,
+          1,
+          2,
+          4,
+          8
+        ],
+        "offset": 0
+      },
+      "ptx_sha256": "9ee2e895f07d769d011a219432a97c997d366fac28359561db8c5405878fcbce"
+    }
+  ],
+  "physical_slots": 11008,
+  "slot_order_differences": 0
+}

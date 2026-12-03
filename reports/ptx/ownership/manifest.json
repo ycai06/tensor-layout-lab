@@ -1,0 +1,69 @@
+{
+  "ptx_sha256": "32bff5f79e6354255fbcd8002a91a2e43694d15789f289eae37c7a85a4e2ffc7",
+  "checks": {
+    "transpose_causal-writer_form": {
+      "z3": "unsat",
+      "cvc5": "unsat"
+    },
+    "transpose_causal-same_owner_implies_same_thread": {
+      "z3": "unsat",
+      "cvc5": "unsat"
+    },
+    "transpose_causal-inverse_covers_outputs": {
+      "z3": "unsat",
+      "cvc5": "unsat"
+    },
+    "transpose_causal-direct_byte_alias": {
+      "z3": "unknown",
+      "cvc5": "unknown"
+    },
+    "xor_gather-writer_form": {
+      "z3": "unsat",
+      "cvc5": "unsat"
+    },
+    "xor_gather-same_owner_implies_same_thread": {
+      "z3": "unsat",
+      "cvc5": "unsat"
+    },
+    "xor_gather-inverse_covers_outputs": {
+      "z3": "unsat",
+      "cvc5": "unsat"
+    },
+    "xor_gather-direct_byte_alias": {
+      "z3": "unknown",
+      "cvc5": "unknown"
+    },
+    "column_halo-writer_form": {
+      "z3": "unsat",
+      "cvc5": "unknown"
+    },
+    "column_halo-same_owner_implies_same_thread": {
+      "z3": "unsat",
+      "cvc5": "unsat"
+    },
+    "column_halo-inverse_covers_outputs": {
+      "z3": "unsat",
+      "cvc5": "unsat"
+    },
+    "column_halo-direct_byte_alias": {
+      "z3": "unknown",
+      "cvc5": "unknown"
+    },
+    "copy_quads-writer_form": {
+      "z3": "unsat",
+      "cvc5": "unknown"
+    },
+    "copy_quads-same_owner_implies_same_thread": {
+      "z3": "unsat",
+      "cvc5": "unsat"
+    },
+    "copy_quads-inverse_covers_outputs": {
+      "z3": "unsat",
+      "cvc5": "unsat"
+    },
+    "copy_quads-direct_byte_alias": {
+      "z3": "unknown",
+      "cvc5": "unknown"
+    }
+  }
+}

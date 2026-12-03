@@ -1,0 +1,22 @@
+{
+  "minimum_scope": "thread",
+  "attempts": [
+    {
+      "scope": "thread",
+      "route": {
+        "output_bits": 8,
+        "columns": [
+          0,
+          3,
+          4,
+          8,
+          16,
+          32,
+          64,
+          128
+        ],
+        "offset": 0
+      }
+    }
+  ]
+}

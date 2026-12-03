@@ -1,0 +1,60 @@
+; benchmark generated from python API
+(set-info :status unknown)
+(declare-fun param_P () Int)
+(declare-fun param_F () Int)
+(declare-fun param_G () Int)
+(declare-fun param_J () Int)
+(assert
+ (>= param_P 1))
+(assert
+ (>= param_F 0))
+(assert
+ (<= param_F 4))
+(assert
+ (>= param_G 0))
+(assert
+ (<= param_G 4))
+(assert
+ (>= param_J 0))
+(assert
+ (<= param_J 4))
+(assert
+ (< param_F param_G))
+(assert
+ (< param_G param_J))
+(assert
+ (let (($x538 (<= 5 param_J)))
+(let (($x360 (or (< param_J 0) $x538)))
+(let ((?x57 (- (* 1 param_P) 0)))
+(let ((?x496 (+ param_P 1)))
+(let ((?x406 (- ?x496 ?x57)))
+(let ((?x46 (ite (<= param_P ?x406) param_P ?x406)))
+(let ((?x163 (- ?x496 1)))
+(let ((?x118 (- ?x163 ?x57)))
+(let ((?x62 (ite (<= ?x118 0) 0 ?x118)))
+(let (($x150 (< ?x62 ?x46)))
+(let (($x580 (and $x150 $x360)))
+(let ((?x392 (ite (<= param_P ?x118) param_P ?x118)))
+(let ((?x380 (- 0 ?x57)))
+(let ((?x51 (ite (<= ?x380 0) 0 ?x380)))
+(let (($x81 (< ?x51 ?x392)))
+(let (($x482 (and $x81 $x360)))
+(let (($x96 (<= 5 param_F)))
+(let (($x135 (or (< param_F 0) $x96)))
+(let ((?x113 (- (* 0 param_P) 0)))
+(let ((?x97 (- ?x496 ?x113)))
+(let ((?x35 (ite (<= param_P ?x97) param_P ?x97)))
+(let ((?x47 (- ?x163 ?x113)))
+(let ((?x134 (ite (<= ?x47 0) 0 ?x47)))
+(let (($x156 (and (< ?x134 ?x35) $x135)))
+(let ((?x13 (ite (<= param_P ?x47) param_P ?x47)))
+(let ((?x369 (- 0 ?x113)))
+(let ((?x89 (ite (<= ?x369 0) 0 ?x369)))
+(let (($x114 (and (< ?x89 ?x13) $x135)))
+(let (($x19 (and (> ?x496 0) (> ?x496 (- (* param_P 2) 0)))))
+(let (($x44 (<= 5 param_G)))
+(let (($x382 (or (< param_G 0) $x44)))
+(let (($x82 (and $x150 $x382)))
+(let (($x91 (and $x81 $x382)))
+(or $x19 $x114 $x156 $x91 $x82 $x19 $x114 $x156 $x482 $x580)))))))))))))))))))))))))))))))))))
+(check-sat)

@@ -1,0 +1,22 @@
+{
+  "check": "in_bounds",
+  "capacity": 1,
+  "layout": {
+    "shape": [
+      1
+    ]
+  },
+  "parameters": {
+    "N": [
+      1,
+      5
+    ]
+  },
+  "where": [
+    [
+      "<",
+      "N",
+      1
+    ]
+  ]
+}

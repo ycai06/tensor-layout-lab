@@ -1,0 +1,245 @@
+{
+  "seed": 86107,
+  "campaign": {
+    "cases": 300,
+    "live_observations": 1419,
+    "family_queries": 662,
+    "proved": 234,
+    "impossible": 66
+  },
+  "selected": {
+    "half-rate": {
+      "status": "impossible",
+      "samples": 2,
+      "queries": [
+        {
+          "file": "00-well_formed.smt2",
+          "z3": "unsat",
+          "cvc5": "unsat"
+        },
+        {
+          "file": "01-affine_family.smt2",
+          "z3": "sat",
+          "cvc5": "sat"
+        },
+        {
+          "file": "02-affine_family.smt2",
+          "z3": "sat",
+          "cvc5": "sat"
+        }
+      ]
+    },
+    "unmasked-step": {
+      "status": "impossible",
+      "samples": 3,
+      "queries": [
+        {
+          "file": "00-well_formed.smt2",
+          "z3": "unsat",
+          "cvc5": "unsat"
+        },
+        {
+          "file": "01-affine_family.smt2",
+          "z3": "sat",
+          "cvc5": "sat"
+        },
+        {
+          "file": "02-affine_family.smt2",
+          "z3": "sat",
+          "cvc5": "sat"
+        },
+        {
+          "file": "03-affine_family.smt2",
+          "z3": "sat",
+          "cvc5": "sat"
+        }
+      ]
+    },
+    "diagonal": {
+      "status": "proved",
+      "samples": 3,
+      "queries": [
+        {
+          "file": "00-well_formed.smt2",
+          "z3": "unsat",
+          "cvc5": "unsat"
+        },
+        {
+          "file": "01-affine_family.smt2",
+          "z3": "sat",
+          "cvc5": "sat"
+        },
+        {
+          "file": "02-affine_family.smt2",
+          "z3": "sat",
+          "cvc5": "sat"
+        },
+        {
+          "file": "03-affine_family.smt2",
+          "z3": "sat",
+          "cvc5": "sat"
+        },
+        {
+          "file": "04-affine_family.smt2",
+          "z3": "unsat",
+          "cvc5": "unsat"
+        }
+      ]
+    },
+    "suppressed-xor": {
+      "status": "proved",
+      "samples": 3,
+      "queries": [
+        {
+          "file": "00-well_formed.smt2",
+          "z3": "unsat",
+          "cvc5": "unsat"
+        },
+        {
+          "file": "01-affine_family.smt2",
+          "z3": "sat",
+          "cvc5": "sat"
+        },
+        {
+          "file": "02-affine_family.smt2",
+          "z3": "sat",
+          "cvc5": "sat"
+        },
+        {
+          "file": "03-affine_family.smt2",
+          "z3": "sat",
+          "cvc5": "sat"
+        },
+        {
+          "file": "04-affine_family.smt2",
+          "z3": "unsat",
+          "cvc5": "unsat"
+        }
+      ]
+    },
+    "invisible": {
+      "status": "proved",
+      "samples": 0,
+      "queries": [
+        {
+          "file": "00-well_formed.smt2",
+          "z3": "unsat",
+          "cvc5": "unsat"
+        },
+        {
+          "file": "01-affine_family.smt2",
+          "z3": "unsat",
+          "cvc5": "unsat"
+        }
+      ]
+    },
+    "singleton": {
+      "status": "proved",
+      "samples": 2,
+      "queries": [
+        {
+          "file": "00-well_formed.smt2",
+          "z3": "unsat",
+          "cvc5": "unsat"
+        },
+        {
+          "file": "01-affine_family.smt2",
+          "z3": "sat",
+          "cvc5": "sat"
+        },
+        {
+          "file": "02-affine_family.smt2",
+          "z3": "sat",
+          "cvc5": "sat"
+        },
+        {
+          "file": "03-affine_family.smt2",
+          "z3": "unsat",
+          "cvc5": "unsat"
+        }
+      ]
+    },
+    "packed-k": {
+      "status": "proved",
+      "samples": 5,
+      "queries": [
+        {
+          "file": "00-well_formed.smt2",
+          "z3": "unsat",
+          "cvc5": "unsat"
+        },
+        {
+          "file": "01-affine_family.smt2",
+          "z3": "sat",
+          "cvc5": "sat"
+        },
+        {
+          "file": "02-affine_family.smt2",
+          "z3": "sat",
+          "cvc5": "sat"
+        },
+        {
+          "file": "03-affine_family.smt2",
+          "z3": "sat",
+          "cvc5": "sat"
+        },
+        {
+          "file": "04-affine_family.smt2",
+          "z3": "sat",
+          "cvc5": "sat"
+        },
+        {
+          "file": "05-affine_family.smt2",
+          "z3": "sat",
+          "cvc5": "sat"
+        },
+        {
+          "file": "06-affine_family.smt2",
+          "z3": "unsat",
+          "cvc5": "unsat"
+        }
+      ]
+    },
+    "packed-k-constant": {
+      "status": "impossible",
+      "samples": 6,
+      "queries": [
+        {
+          "file": "00-well_formed.smt2",
+          "z3": "unsat",
+          "cvc5": "unsat"
+        },
+        {
+          "file": "01-affine_family.smt2",
+          "z3": "sat",
+          "cvc5": "sat"
+        },
+        {
+          "file": "02-affine_family.smt2",
+          "z3": "sat",
+          "cvc5": "sat"
+        },
+        {
+          "file": "03-affine_family.smt2",
+          "z3": "sat",
+          "cvc5": "sat"
+        },
+        {
+          "file": "04-affine_family.smt2",
+          "z3": "sat",
+          "cvc5": "sat"
+        },
+        {
+          "file": "05-affine_family.smt2",
+          "z3": "sat",
+          "cvc5": "sat"
+        },
+        {
+          "file": "06-affine_family.smt2",
+          "z3": "sat",
+          "cvc5": "sat"
+        }
+      ]
+    }
+  }
+}

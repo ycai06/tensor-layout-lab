@@ -1,0 +1,70 @@
+{
+  "check": "paged_append",
+  "pool": {
+    "frames": 5,
+    "page_size": "P",
+    "heads": 3,
+    "dim": 8,
+    "layout": "NHD",
+    "storage": "combined"
+  },
+  "requests": [
+    {
+      "length": [
+        "+",
+        "P",
+        1
+      ],
+      "append": 1,
+      "pages": [
+        "F",
+        "G"
+      ],
+      "first": 0
+    },
+    {
+      "length": [
+        "+",
+        "P",
+        1
+      ],
+      "append": 1,
+      "pages": [
+        "F",
+        "J"
+      ],
+      "first": 0
+    }
+  ],
+  "parameters": {
+    "P": [
+      1,
+      null
+    ],
+    "F": [
+      0,
+      4
+    ],
+    "G": [
+      0,
+      4
+    ],
+    "J": [
+      0,
+      4
+    ]
+  },
+  "where": [
+    [
+      "<",
+      "F",
+      "G"
+    ],
+    [
+      "=",
+      "G",
+      "J"
+    ]
+  ],
+  "encoding": "interval"
+}

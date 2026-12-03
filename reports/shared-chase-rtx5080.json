@@ -1,0 +1,157 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "cutlass": "b18df7d206c53394bcdbd71dca917fed0842e684",
+  "flags": [
+    "-std=c++17",
+    "-O2",
+    "-arch=sm_120",
+    "-ccbin",
+    "/usr/bin/g++",
+    "--expt-relaxed-constexpr"
+  ],
+  "seed": 9307,
+  "rounds": 13,
+  "visits": [
+    257,
+    1281
+  ],
+  "warmup_launches": 6,
+  "blocks_per_launch": 32,
+  "measured_launches": 156,
+  "source_sha256": "255a9df29641b69219d9cdf2ded6beb7975266b09f8f1785bae7b0d65ff2c88a",
+  "scope": "Clock64 slope over a dependent scalar 32-bit shared-load loop, including loop overhead.",
+  "summary": [
+    {
+      "mode": "plain",
+      "predicted_distinct_words_per_bank": 32,
+      "median_cycles_per_dependent_load": 90.0,
+      "min": 90.0,
+      "max": 90.0,
+      "paired_slopes": [
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0
+      ]
+    },
+    {
+      "mode": "xor2",
+      "predicted_distinct_words_per_bank": 8,
+      "median_cycles_per_dependent_load": 42.0,
+      "min": 42.0,
+      "max": 42.0,
+      "paired_slopes": [
+        42.0,
+        42.0,
+        42.0,
+        42.0,
+        42.0,
+        42.0,
+        42.0,
+        42.0,
+        42.0,
+        42.0,
+        42.0,
+        42.0,
+        42.0
+      ]
+    },
+    {
+      "mode": "xor4",
+      "predicted_distinct_words_per_bank": 2,
+      "median_cycles_per_dependent_load": 30.0,
+      "min": 30.0,
+      "max": 30.0,
+      "paired_slopes": [
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0,
+        30.0
+      ]
+    },
+    {
+      "mode": "xor5",
+      "predicted_distinct_words_per_bank": 1,
+      "median_cycles_per_dependent_load": 28.0,
+      "min": 28.0,
+      "max": 28.0,
+      "paired_slopes": [
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0
+      ]
+    },
+    {
+      "mode": "reverse5",
+      "predicted_distinct_words_per_bank": 32,
+      "median_cycles_per_dependent_load": 90.0,
+      "min": 90.0,
+      "max": 90.0,
+      "paired_slopes": [
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0
+      ]
+    },
+    {
+      "mode": "broadcast",
+      "predicted_distinct_words_per_bank": 1,
+      "median_cycles_per_dependent_load": 28.0,
+      "min": 28.0,
+      "max": 28.0,
+      "paired_slopes": [
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0,
+        28.0
+      ]
+    }
+  ]
+}

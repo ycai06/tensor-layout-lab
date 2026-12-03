@@ -1,0 +1,462 @@
+{
+  "campaign": {
+    "optimal": 1380,
+    "infeasible": 1340,
+    "independent_smt_lower_bounds": 160
+  },
+  "selected": {
+    "t8-s4-l0": {
+      "barriers": 3,
+      "shorter": "unsat",
+      "phases": [
+        {
+          "issued": 4,
+          "consumed": 0,
+          "published": 4
+        },
+        {
+          "issued": 4,
+          "consumed": 4,
+          "published": 4
+        },
+        {
+          "issued": 8,
+          "consumed": 4,
+          "published": 8
+        },
+        {
+          "issued": 8,
+          "consumed": 8,
+          "published": 8
+        }
+      ],
+      "schedule_check": {
+        "status": "proved",
+        "nodes": 275,
+        "conflict_pairs_checked": 640,
+        "read_words": 256,
+        "shared_words_touched": 128
+      }
+    },
+    "t8-s4-l1": {
+      "barriers": 4,
+      "shorter": "unsat",
+      "phases": [
+        {
+          "issued": 4,
+          "consumed": 0,
+          "published": 3
+        },
+        {
+          "issued": 4,
+          "consumed": 3,
+          "published": 4
+        },
+        {
+          "issued": 7,
+          "consumed": 4,
+          "published": 4
+        },
+        {
+          "issued": 8,
+          "consumed": 4,
+          "published": 8
+        },
+        {
+          "issued": 8,
+          "consumed": 8,
+          "published": 8
+        }
+      ],
+      "schedule_check": {
+        "status": "proved",
+        "nodes": 284,
+        "conflict_pairs_checked": 640,
+        "read_words": 256,
+        "shared_words_touched": 128
+      }
+    },
+    "t8-s4-l2": {
+      "barriers": 4,
+      "shorter": "unsat",
+      "phases": [
+        {
+          "issued": 4,
+          "consumed": 0,
+          "published": 2
+        },
+        {
+          "issued": 4,
+          "consumed": 2,
+          "published": 4
+        },
+        {
+          "issued": 6,
+          "consumed": 4,
+          "published": 4
+        },
+        {
+          "issued": 8,
+          "consumed": 4,
+          "published": 8
+        },
+        {
+          "issued": 8,
+          "consumed": 8,
+          "published": 8
+        }
+      ],
+      "schedule_check": {
+        "status": "proved",
+        "nodes": 284,
+        "conflict_pairs_checked": 640,
+        "read_words": 256,
+        "shared_words_touched": 128
+      }
+    },
+    "t8-s4-l3": {
+      "barriers": 6,
+      "shorter": "unsat",
+      "phases": [
+        {
+          "issued": 4,
+          "consumed": 0,
+          "published": 1
+        },
+        {
+          "issued": 4,
+          "consumed": 1,
+          "published": 2
+        },
+        {
+          "issued": 5,
+          "consumed": 2,
+          "published": 3
+        },
+        {
+          "issued": 6,
+          "consumed": 3,
+          "published": 4
+        },
+        {
+          "issued": 7,
+          "consumed": 4,
+          "published": 4
+        },
+        {
+          "issued": 8,
+          "consumed": 4,
+          "published": 8
+        },
+        {
+          "issued": 8,
+          "consumed": 8,
+          "published": 8
+        }
+      ],
+      "schedule_check": {
+        "status": "proved",
+        "nodes": 302,
+        "conflict_pairs_checked": 640,
+        "read_words": 256,
+        "shared_words_touched": 128
+      }
+    },
+    "t8-s4-l4": {
+      "barriers": null,
+      "shorter": "unsat"
+    },
+    "t11-s3-l0": {
+      "barriers": 7,
+      "shorter": "unsat",
+      "phases": [
+        {
+          "issued": 3,
+          "consumed": 0,
+          "published": 3
+        },
+        {
+          "issued": 3,
+          "consumed": 3,
+          "published": 3
+        },
+        {
+          "issued": 6,
+          "consumed": 3,
+          "published": 6
+        },
+        {
+          "issued": 6,
+          "consumed": 6,
+          "published": 6
+        },
+        {
+          "issued": 9,
+          "consumed": 6,
+          "published": 9
+        },
+        {
+          "issued": 9,
+          "consumed": 9,
+          "published": 9
+        },
+        {
+          "issued": 11,
+          "consumed": 9,
+          "published": 11
+        },
+        {
+          "issued": 11,
+          "consumed": 11,
+          "published": 11
+        }
+      ],
+      "schedule_check": {
+        "status": "proved",
+        "nodes": 391,
+        "conflict_pairs_checked": 1792,
+        "read_words": 352,
+        "shared_words_touched": 96
+      }
+    },
+    "t11-s3-l2": {
+      "barriers": 10,
+      "shorter": "unsat",
+      "phases": [
+        {
+          "issued": 3,
+          "consumed": 0,
+          "published": 1
+        },
+        {
+          "issued": 3,
+          "consumed": 1,
+          "published": 2
+        },
+        {
+          "issued": 4,
+          "consumed": 2,
+          "published": 3
+        },
+        {
+          "issued": 5,
+          "consumed": 3,
+          "published": 4
+        },
+        {
+          "issued": 6,
+          "consumed": 4,
+          "published": 5
+        },
+        {
+          "issued": 7,
+          "consumed": 5,
+          "published": 6
+        },
+        {
+          "issued": 8,
+          "consumed": 6,
+          "published": 7
+        },
+        {
+          "issued": 9,
+          "consumed": 7,
+          "published": 8
+        },
+        {
+          "issued": 10,
+          "consumed": 8,
+          "published": 8
+        },
+        {
+          "issued": 11,
+          "consumed": 8,
+          "published": 11
+        },
+        {
+          "issued": 11,
+          "consumed": 11,
+          "published": 11
+        }
+      ],
+      "schedule_check": {
+        "status": "proved",
+        "nodes": 434,
+        "conflict_pairs_checked": 1792,
+        "read_words": 352,
+        "shared_words_touched": 96
+      }
+    },
+    "t16-s4-l0": {
+      "barriers": 7,
+      "shorter": "unsat",
+      "phases": [
+        {
+          "issued": 4,
+          "consumed": 0,
+          "published": 4
+        },
+        {
+          "issued": 4,
+          "consumed": 4,
+          "published": 4
+        },
+        {
+          "issued": 8,
+          "consumed": 4,
+          "published": 8
+        },
+        {
+          "issued": 8,
+          "consumed": 8,
+          "published": 8
+        },
+        {
+          "issued": 12,
+          "consumed": 8,
+          "published": 12
+        },
+        {
+          "issued": 12,
+          "consumed": 12,
+          "published": 12
+        },
+        {
+          "issued": 16,
+          "consumed": 12,
+          "published": 16
+        },
+        {
+          "issued": 16,
+          "consumed": 16,
+          "published": 16
+        }
+      ],
+      "schedule_check": {
+        "status": "proved",
+        "nodes": 551,
+        "conflict_pairs_checked": 2816,
+        "read_words": 512,
+        "shared_words_touched": 128
+      }
+    },
+    "t16-s4-l3": {
+      "barriers": 14,
+      "shorter": "unsat",
+      "phases": [
+        {
+          "issued": 4,
+          "consumed": 0,
+          "published": 1
+        },
+        {
+          "issued": 4,
+          "consumed": 1,
+          "published": 2
+        },
+        {
+          "issued": 5,
+          "consumed": 2,
+          "published": 3
+        },
+        {
+          "issued": 6,
+          "consumed": 3,
+          "published": 4
+        },
+        {
+          "issued": 7,
+          "consumed": 4,
+          "published": 5
+        },
+        {
+          "issued": 8,
+          "consumed": 5,
+          "published": 6
+        },
+        {
+          "issued": 9,
+          "consumed": 6,
+          "published": 7
+        },
+        {
+          "issued": 10,
+          "consumed": 7,
+          "published": 8
+        },
+        {
+          "issued": 11,
+          "consumed": 8,
+          "published": 9
+        },
+        {
+          "issued": 12,
+          "consumed": 9,
+          "published": 10
+        },
+        {
+          "issued": 13,
+          "consumed": 10,
+          "published": 11
+        },
+        {
+          "issued": 14,
+          "consumed": 11,
+          "published": 12
+        },
+        {
+          "issued": 15,
+          "consumed": 12,
+          "published": 12
+        },
+        {
+          "issued": 16,
+          "consumed": 12,
+          "published": 16
+        },
+        {
+          "issued": 16,
+          "consumed": 16,
+          "published": 16
+        }
+      ],
+      "schedule_check": {
+        "status": "proved",
+        "nodes": 630,
+        "conflict_pairs_checked": 2816,
+        "read_words": 512,
+        "shared_words_touched": 128
+      }
+    },
+    "t2-s4-l4": {
+      "barriers": 1,
+      "shorter": "unsat",
+      "phases": [
+        {
+          "issued": 2,
+          "consumed": 0,
+          "published": 2
+        },
+        {
+          "issued": 2,
+          "consumed": 2,
+          "published": 2
+        }
+      ],
+      "schedule_check": {
+        "status": "proved",
+        "nodes": 73,
+        "conflict_pairs_checked": 64,
+        "read_words": 64,
+        "shared_words_touched": 64
+      }
+    }
+  },
+  "large_analytical": {
+    "0": 250000000000000000000000000001,
+    "1": 250000000000000000000000000001,
+    "3": 250000000000000000000000000002,
+    "7": 1000000000000000000000000000001,
+    "8": null
+  }
+}

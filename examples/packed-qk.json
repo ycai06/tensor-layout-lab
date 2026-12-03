@@ -1,0 +1,59 @@
+{
+  "check": "byte_disjoint",
+  "parameters": {
+    "B": [
+      1,
+      null
+    ],
+    "T": [
+      1,
+      null
+    ]
+  },
+  "left": {
+    "view": {
+      "storage": "packed",
+      "shape": [
+        "B",
+        4,
+        "T",
+        32
+      ],
+      "offset": 0,
+      "strides": [
+        [
+          "*",
+          "T",
+          384
+        ],
+        32,
+        384,
+        1
+      ]
+    },
+    "element_bytes": 4
+  },
+  "right": {
+    "view": {
+      "storage": "packed",
+      "shape": [
+        "B",
+        4,
+        "T",
+        32
+      ],
+      "offset": 128,
+      "strides": [
+        [
+          "*",
+          "T",
+          384
+        ],
+        32,
+        384,
+        1
+      ]
+    },
+    "element_bytes": 4
+  }
+}

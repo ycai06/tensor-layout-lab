@@ -1,0 +1,56 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "cases": 240,
+  "elements": 61408,
+  "prefix_elements": 928,
+  "vector_elements": 59584,
+  "tail_elements": 896,
+  "guard_cells_checked": 1320,
+  "widths": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    15,
+    16,
+    17,
+    31,
+    32,
+    33,
+    63,
+    64,
+    65,
+    513,
+    1025
+  ],
+  "rows": [
+    1,
+    2,
+    5
+  ],
+  "allocation_offsets_in_floats": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "flags": [
+    "-std=c++17",
+    "-O2",
+    "-ccbin",
+    "/usr/bin/g++",
+    "-arch=sm_120"
+  ],
+  "vector_ptx_opcode_width_bits": {
+    "ld.global.v2.b64": 128,
+    "st.global.v2.b64": 128
+  },
+  "has_128_bit_ptx_load_and_store": true,
+  "source_sha256": "cca73605c5c688aa1e52254b23ab994cae1c0fcba55c4038d1bcfdbc85233db1",
+  "tag_output_sha256": "b54119e84ec1be705ca9831415fc75b8b919b615d86f8324c2934c398c099ef3"
+}

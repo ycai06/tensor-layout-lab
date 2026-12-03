@@ -1,0 +1,14 @@
+{
+  "check": "affine_fit",
+  "layout": {
+    "shape": [
+      1,
+      8
+    ],
+    "strides": [
+      91,
+      -2
+    ],
+    "offset": 17
+  }
+}

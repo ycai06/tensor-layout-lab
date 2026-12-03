@@ -1,0 +1,95 @@
+{
+  "cases": {
+    "tiled": {
+      "status": "proved",
+      "reason": "equivalent",
+      "witness": null
+    },
+    "window-seven": {
+      "status": "proved",
+      "reason": "equivalent",
+      "witness": null
+    },
+    "top-left": {
+      "status": "refuted",
+      "reason": "mask mismatch",
+      "witness": {
+        "parameters": {
+          "Q": 2,
+          "K": 1
+        },
+        "first": {
+          "index": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "read": null
+        },
+        "second": {
+          "index": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "read": {
+            "storage": "scores",
+            "element": 0
+          }
+        }
+      }
+    },
+    "top-left-square": {
+      "status": "proved",
+      "reason": "equivalent",
+      "witness": null
+    },
+    "strict-diagonal": {
+      "status": "refuted",
+      "reason": "mask mismatch",
+      "witness": {
+        "parameters": {
+          "Q": 1,
+          "K": 1
+        },
+        "first": {
+          "index": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "read": {
+            "storage": "scores",
+            "element": 0
+          }
+        },
+        "second": {
+          "index": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "read": null
+        }
+      }
+    }
+  },
+  "published_example_live_prefix_lengths": {
+    "2x5": [
+      4,
+      5
+    ],
+    "5x2": [
+      0,
+      0,
+      0,
+      1,
+      2
+    ]
+  },
+  "reference": "https://github.com/Dao-AILab/flash-attention#21-change-behavior-of-causal-flag"
+}

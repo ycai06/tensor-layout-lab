@@ -1,0 +1,32 @@
+$ coqc -Q . LayoutLab Guarded.v
+Closed under the global context
+Closed under the global context
+Closed under the global context
+Closed under the global context
+Closed under the global context
+Closed under the global context
+Closed under the global context
+Closed under the global context
+Closed under the global context
+Closed under the global context
+Closed under the global context
+Closed under the global context
+
+$ coqc -Q . LayoutLab Piecewise.v
+Closed under the global context
+Closed under the global context
+Closed under the global context
+Closed under the global context
+
+$ coqc -Q . LayoutLab PlanePacking.v
+Closed under the global context
+Closed under the global context
+
+$ coqc -Q . LayoutLab ConditionalPacking.v
+Closed under the global context
+
+$ coqc -Q . LayoutLab Instance.v
+Closed under the global context
+Closed under the global context
+
+$ coqchk -silent -Q . LayoutLab LayoutLab.Instance

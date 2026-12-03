@@ -1,0 +1,6 @@
+{
+  "shape": [16, 8],
+  "strides": [2, 3],
+  "periods": [3, 2],
+  "residues": [[0, 0]]
+}

@@ -1,0 +1,27 @@
+; benchmark generated from python API
+(set-info :status unknown)
+(declare-fun param_B () Int)
+(declare-fun param_T () Int)
+(declare-fun index_3 () Int)
+(declare-fun index_1 () Int)
+(declare-fun index_2 () Int)
+(declare-fun index_0 () Int)
+(assert
+ (>= param_B 1))
+(assert
+ (>= param_T 1))
+(assert
+ (let ((?x219 (mod index_1 4)))
+(let ((?x89 (* 32 ?x219)))
+(let ((?x81 (div index_1 4)))
+(let ((?x411 (* 128 ?x81)))
+(let ((?x437 (* 384 index_2)))
+(let ((?x44 (* index_0 param_T)))
+(let ((?x104 (* 384 ?x44)))
+(let ((?x171 (+ 128 ?x104 ?x437 ?x411 ?x89 index_3)))
+(let ((?x47 (+ (+ 0 (* (* 1 1) 128)) (* (* 1 index_0) 24576))))
+(let ((?x63 (+ (+ ?x47 (* (* 1 index_1) 32)) (* (* 1 index_2) 384))))
+(let (($x128 (or (and (distinct (+ ?x63 (* (* 1 index_3) 1)) ?x171) true))))
+(let (($x117 (and (and (>= index_0 0) (< index_0 param_B)) (and (>= index_1 0) (> 4 index_1)) (and (>= index_2 0) (< index_2 param_T)) (and (>= index_3 0) (> 32 index_3)))))
+(and $x117 true $x128))))))))))))))
+(check-sat)

@@ -1,0 +1,8 @@
+{
+  "scope": "capacity validity and polynomial bounds on translated live roots",
+  "domains": {
+    "capacity": "{ [par_N, par_W] : par_N > 0 and par_W > 0 }",
+    "lower_bound": "{ [par_N, par_W, y0, y1, c0 = y1, c1 = y0] : par_N > 0 and par_W > 0 and 0 <= y0 < par_W and 0 <= y1 < par_N and 3*floor((y0)/3) <= 1 + y0 - y1 + 3*floor((-1 + y1)/3) }",
+    "upper_bound": "{ [par_N, par_W, y0, y1, c0 = y1, c1 = y0] : par_N > 0 and par_W > 0 and 0 <= y0 < par_W and 0 <= y1 < par_N and 3*floor((y0)/3) <= 1 + y0 - y1 + 3*floor((-1 + y1)/3) }"
+  }
+}

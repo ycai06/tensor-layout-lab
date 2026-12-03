@@ -1,0 +1,239 @@
+{
+  "profile": "core",
+  "python": "3.14.4",
+  "z3_solver": "5.4.1.0",
+  "steps": {
+    "unit_tests": {
+      "seconds": 1.099,
+      "result": [
+        "Ran 111 tests in 0.951s",
+        "",
+        "OK (skipped=21)"
+      ]
+    },
+    "generic_evidence": {
+      "seconds": 0.195,
+      "result": {
+        "archives": 29,
+        "verdicts": {
+          "refuted": 12,
+          "invalid": 3,
+          "proved": 14
+        },
+        "query_outcomes": {
+          "unsat": 67,
+          "sat": 18
+        }
+      }
+    },
+    "affine_evidence": {
+      "seconds": 0.085,
+      "result": {
+        "cases": {
+          "impossible": 3,
+          "proved": 5
+        },
+        "queries": {
+          "unsat": 13,
+          "sat": 24
+        }
+      }
+    },
+    "piecewise_evidence": {
+      "seconds": 0.379,
+      "result": {
+        "cases": {
+          "optimal": 9,
+          "impossible": 1
+        },
+        "queries": {
+          "unsat": 180
+        }
+      }
+    },
+    "differential-4729": {
+      "seconds": 3.479,
+      "result": {
+        "seed": 4729,
+        "counts": {
+          "cases": 300,
+          "cells": 6004,
+          "live": 2496,
+          "masked": 3508
+        },
+        "operations": {
+          "tile": 258,
+          "broadcast": 69,
+          "pad": 308,
+          "permute": 286,
+          "slice": 301,
+          "merge": 166,
+          "swizzle": 60
+        },
+        "outcomes": {
+          "in_bounds.proved": 87,
+          "injective.proved": 212,
+          "equivalent.refuted": 278,
+          "equivalent.proved": 22,
+          "in_bounds.refuted": 213,
+          "injective.refuted": 88
+        }
+      }
+    },
+    "byte-differential-7629": {
+      "seconds": 3.53,
+      "result": {
+        "seed": 7629,
+        "pairs": 350,
+        "property_checks": 1400,
+        "outcomes": {
+          "byte_aligned.proved": 133,
+          "byte_aligned.refuted": 217,
+          "byte_bounds.proved": 123,
+          "byte_bounds.refuted": 227,
+          "byte_disjoint.proved": 201,
+          "byte_disjoint.refuted": 149,
+          "byte_unique.proved": 176,
+          "byte_unique.refuted": 174
+        }
+      }
+    },
+    "bit-audit-3942": {
+      "seconds": 0.079,
+      "result": {
+        "seed": 3942,
+        "enumerated_cases": 1280,
+        "enumerated_offsets": 40800,
+        "warp_histograms": 160,
+        "large_certificate_checks": [
+          {
+            "input_bits": 64,
+            "output_bits": 128,
+            "rank": 64
+          },
+          {
+            "input_bits": 128,
+            "output_bits": 64,
+            "rank": 64
+          },
+          {
+            "input_bits": 128,
+            "output_bits": 128,
+            "rank": 127
+          },
+          {
+            "input_bits": 191,
+            "output_bits": 193,
+            "rank": 190
+          }
+        ]
+      }
+    },
+    "reshape-audit": {
+      "seconds": 0.568,
+      "result": {
+        "seed": 50471,
+        "counts": {
+          "cases": 8802,
+          "possible": 3178,
+          "impossible": 5624,
+          "cells": 147998,
+          "solver": 200
+        },
+        "huge_witness": {
+          "parameters": {},
+          "forced_strides": [
+            1
+          ],
+          "unit_probes": [
+            {
+              "axis": 0,
+              "flat": 1,
+              "source_coordinate": [
+                0,
+                1
+              ],
+              "address": 1
+            }
+          ],
+          "flat": 1000000000000000000000000000000,
+          "source_coordinate": [
+            1,
+            0
+          ],
+          "target_coordinate": [
+            1000000000000000000000000000000
+          ],
+          "source_address": 1000000000000000000000000000001,
+          "forced_target_address": 1000000000000000000000000000000
+        }
+      }
+    },
+    "affine-audit": {
+      "seconds": 1.404,
+      "result": {
+        "cases": 300,
+        "live_observations": 1419,
+        "family_queries": 661,
+        "proved": 234,
+        "impossible": 66
+      }
+    },
+    "piecewise-audit": {
+      "seconds": 4.301,
+      "result": {
+        "random": {
+          "seed": 72563,
+          "cases": 200,
+          "minima": {
+            "1": 144,
+            "None": 35,
+            "0": 10,
+            "2": 8,
+            "3": 3
+          }
+        },
+        "exhaustive_rectangles": 24
+      }
+    },
+    "periodic-extrema": {
+      "seconds": 0.446,
+      "result": {
+        "seed": 672431,
+        "counts": {
+          "cases": 500,
+          "logical_cells": 20927,
+          "exact": 414,
+          "empty": 74,
+          "bad_period": 86
+        },
+        "huge": {
+          "status": "exact",
+          "storage": "tensor",
+          "shape": [
+            1000000000000000000000000000000000000000000000,
+            1000000000000000000000000000000000000000000000
+          ],
+          "live_cells": 50000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,
+          "tested_residues": 20,
+          "minimum": {
+            "index": [
+              999999999999999999999999999999999999999999997,
+              2
+            ],
+            "address": -999999999999999999999999999999999999999999996999999999999999999999999999999999999999999993
+          },
+          "maximum": {
+            "index": [
+              1,
+              999999999999999999999999999999999999999999997
+            ],
+            "address": 999999999999999999999999999999999999999999997
+          }
+        }
+      }
+    }
+  },
+  "status": "passed",
+  "seconds": 15.563
+}

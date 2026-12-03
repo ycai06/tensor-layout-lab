@@ -1,0 +1,18 @@
+; benchmark generated from python API
+(set-info :status unknown)
+(declare-fun first_request () Int)
+(declare-fun first_token () Int)
+(assert
+ (let (($x46 (= first_request 0)))
+(let ((?x29 (+ first_token (ite $x46 0 (ite (= first_request 1) 0 0)))))
+(let ((?x43 (div ?x29 4)))
+(let (($x40 (= ?x43 1)))
+(let (($x38 (= ?x43 0)))
+(let (($x48 (= first_request 1)))
+(let ((?x31 (ite $x46 (ite $x38 2 (ite $x40 3 (- 1))) (ite $x48 (ite $x38 2 (ite $x40 1 (- 1))) (- 1)))))
+(let (($x60 (and (>= ?x43 0) (< ?x43 (ite $x46 2 (ite $x48 2 0))))))
+(let (($x53 (>= first_token 0)))
+(let (($x51 (>= first_request 0)))
+(let (($x55 (and $x51 (< first_request 2) $x53 (< first_token (ite $x46 5 (ite $x48 6 0))))))
+(and $x55 (or (not $x60) (< ?x31 0) (<= 5 ?x31)))))))))))))))
+(check-sat)

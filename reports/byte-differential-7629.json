@@ -1,0 +1,15 @@
+{
+  "seed": 7629,
+  "pairs": 350,
+  "property_checks": 1400,
+  "outcomes": {
+    "byte_aligned.proved": 133,
+    "byte_aligned.refuted": 217,
+    "byte_bounds.proved": 123,
+    "byte_bounds.refuted": 227,
+    "byte_disjoint.proved": 201,
+    "byte_disjoint.refuted": 149,
+    "byte_unique.proved": 176,
+    "byte_unique.refuted": 174
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "check": "in_bounds",
+  "parameters": {
+    "N": [
+      1,
+      null
+    ],
+    "W": [
+      1,
+      null
+    ]
+  },
+  "layout": {
+    "shape": [
+      "N",
+      "W"
+    ],
+    "strides": [
+      "W",
+      2
+    ],
+    "offset": -1,
+    "storage": "arena",
+    "ops": [
+      {
+        "op": "mask",
+        "predicate": [
+          "<=",
+          [
+            "mod",
+            [
+              "+",
+              [
+                "idx",
+                0
+              ],
+              -1
+            ],
+            3
+          ],
+          [
+            "mod",
+            [
+              "idx",
+              1
+            ],
+            3
+          ]
+        ]
+      },
+      {
+        "op": "permute",
+        "order": [
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "capacity": [
+    "+",
+    [
+      "*",
+      "N",
+      "W"
+    ],
+    [
+      "*",
+      2,
+      "W"
+    ]
+  ]
+}

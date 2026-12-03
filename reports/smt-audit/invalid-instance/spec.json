@@ -1,0 +1,22 @@
+{
+  "check": "injective",
+  "parameters": {
+    "N": [
+      0,
+      5
+    ]
+  },
+  "layout": {
+    "shape": [
+      "N"
+    ],
+    "strides": [
+      -1
+    ],
+    "offset": [
+      "-",
+      "N",
+      1
+    ]
+  }
+}

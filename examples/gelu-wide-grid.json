@@ -1,0 +1,125 @@
+{
+  "check": "lowering",
+  "parameters": {
+    "N": [
+      1,
+      2147483647
+    ]
+  },
+  "layout": {
+    "shape": [
+      "N"
+    ],
+    "ops": [
+      {
+        "op": "tile",
+        "axis": 0,
+        "size": 256
+      }
+    ]
+  },
+  "geometry": {
+    "instructions": [
+      {
+        "id": "n",
+        "op": "param",
+        "type": "i32",
+        "parameter": "N"
+      },
+      {
+        "id": "threads",
+        "op": "const",
+        "type": "i32",
+        "value": 256
+      },
+      {
+        "id": "wide",
+        "op": "cast",
+        "arg": "n",
+        "type": "i64"
+      },
+      {
+        "id": "extra",
+        "op": "const",
+        "type": "i64",
+        "value": 255
+      },
+      {
+        "id": "divisor",
+        "op": "cast",
+        "arg": "threads",
+        "type": "i64"
+      },
+      {
+        "id": "rounded",
+        "op": "add",
+        "a": "wide",
+        "b": "extra"
+      },
+      {
+        "id": "blocks",
+        "op": "div",
+        "a": "rounded",
+        "b": "divisor"
+      }
+    ],
+    "shape": [
+      "blocks",
+      "threads"
+    ]
+  },
+  "program": {
+    "instructions": [
+      {
+        "id": "block",
+        "op": "coord",
+        "type": "u32",
+        "axis": 0
+      },
+      {
+        "id": "thread",
+        "op": "coord",
+        "type": "u32",
+        "axis": 1
+      },
+      {
+        "id": "stride",
+        "op": "const",
+        "type": "u32",
+        "value": 256
+      },
+      {
+        "id": "base",
+        "op": "mul",
+        "a": "block",
+        "b": "stride"
+      },
+      {
+        "id": "offset",
+        "op": "add",
+        "a": "base",
+        "b": "thread"
+      },
+      {
+        "id": "i",
+        "op": "cast",
+        "arg": "offset",
+        "type": "i32"
+      },
+      {
+        "id": "n",
+        "op": "param",
+        "type": "i32",
+        "parameter": "N"
+      },
+      {
+        "id": "live",
+        "op": "lt",
+        "a": "i",
+        "b": "n"
+      }
+    ],
+    "live": "live",
+    "element": "i"
+  }
+}

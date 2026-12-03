@@ -1,0 +1,57 @@
+{
+  "status": "optimal",
+  "formulas": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "assignment": [
+    0,
+    1,
+    0
+  ],
+  "required": [],
+  "samples": [
+    {
+      "parameters": {},
+      "index": [
+        0
+      ],
+      "address": 0,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        0
+      ]
+    },
+    {
+      "parameters": {},
+      "index": [
+        1
+      ],
+      "address": 0,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        1
+      ]
+    },
+    {
+      "parameters": {},
+      "index": [
+        2
+      ],
+      "address": 2,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        2
+      ]
+    }
+  ]
+}

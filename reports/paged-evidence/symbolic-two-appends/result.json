@@ -1,0 +1,51 @@
+{
+  "format": 1,
+  "z3_solver": "5.4.1.0",
+  "timeout_ms": 3000,
+  "status": "refuted",
+  "reason": "two appends share a slot",
+  "witness": {
+    "parameters": {
+      "P": 2,
+      "F": 0,
+      "G": 1,
+      "J": 1
+    },
+    "first": {
+      "request": 0,
+      "token": 2,
+      "role": "append",
+      "logical_page": 1,
+      "page_offset": 0,
+      "frame": 1,
+      "key_element": 96
+    },
+    "second": {
+      "request": 1,
+      "token": 2,
+      "role": "append",
+      "logical_page": 1,
+      "page_offset": 0,
+      "frame": 1,
+      "key_element": 96
+    }
+  },
+  "queries": [
+    {
+      "name": "domain_nonempty",
+      "expected": "sat"
+    },
+    {
+      "name": "well_formed",
+      "expected": "unsat"
+    },
+    {
+      "name": "interval_page_bounds",
+      "expected": "unsat"
+    },
+    {
+      "name": "interval_write_ownership",
+      "expected": "sat"
+    }
+  ]
+}

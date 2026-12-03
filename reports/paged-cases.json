@@ -1,0 +1,201 @@
+{
+  "shared-full": {
+    "status": "proved",
+    "reason": "all live pages valid and append slots exclusively owned",
+    "witness": null
+  },
+  "two-appends": {
+    "status": "refuted",
+    "reason": "two appends share a slot",
+    "witness": {
+      "parameters": {},
+      "first": {
+        "request": 1,
+        "token": 2,
+        "role": "append",
+        "logical_page": 0,
+        "page_offset": 2,
+        "frame": 2,
+        "key_element": 432
+      },
+      "second": {
+        "request": 0,
+        "token": 2,
+        "role": "append",
+        "logical_page": 0,
+        "page_offset": 2,
+        "frame": 2,
+        "key_element": 432
+      }
+    }
+  },
+  "retained-read": {
+    "status": "refuted",
+    "reason": "append overlaps retained token",
+    "witness": {
+      "parameters": {},
+      "first": {
+        "request": 0,
+        "token": 2,
+        "role": "append",
+        "logical_page": 0,
+        "page_offset": 2,
+        "frame": 2,
+        "key_element": 432
+      },
+      "second": {
+        "request": 1,
+        "token": 2,
+        "role": "retained",
+        "logical_page": 0,
+        "page_offset": 2,
+        "frame": 2,
+        "key_element": 432
+      }
+    }
+  },
+  "unused-suffix": {
+    "status": "proved",
+    "reason": "all live pages valid and append slots exclusively owned",
+    "witness": null
+  },
+  "cropped-disjoint": {
+    "status": "proved",
+    "reason": "all live pages valid and append slots exclusively owned",
+    "witness": null
+  },
+  "cropped-overlap": {
+    "status": "refuted",
+    "reason": "append overlaps retained token",
+    "witness": {
+      "parameters": {},
+      "first": {
+        "request": 0,
+        "token": 0,
+        "role": "append",
+        "logical_page": 0,
+        "page_offset": 1,
+        "frame": 2,
+        "key_element": 408
+      },
+      "second": {
+        "request": 1,
+        "token": 1,
+        "role": "retained",
+        "logical_page": 0,
+        "page_offset": 1,
+        "frame": 2,
+        "key_element": 408
+      }
+    }
+  },
+  "same-request-reuse": {
+    "status": "refuted",
+    "reason": "append overlaps retained token",
+    "witness": {
+      "parameters": {},
+      "first": {
+        "request": 0,
+        "token": 4,
+        "role": "append",
+        "logical_page": 1,
+        "page_offset": 0,
+        "frame": 2,
+        "key_element": 384
+      },
+      "second": {
+        "request": 0,
+        "token": 0,
+        "role": "retained",
+        "logical_page": 0,
+        "page_offset": 0,
+        "frame": 2,
+        "key_element": 384
+      }
+    }
+  },
+  "unused-sentinel": {
+    "status": "proved",
+    "reason": "all live pages valid and append slots exclusively owned",
+    "witness": null
+  },
+  "live-sentinel": {
+    "status": "refuted",
+    "reason": "live frame outside allocation",
+    "witness": {
+      "parameters": {},
+      "first": {
+        "request": 0,
+        "token": 4,
+        "role": "append",
+        "logical_page": 1,
+        "page_offset": 0,
+        "frame": -1,
+        "key_element": null
+      }
+    }
+  },
+  "missing-page": {
+    "status": "refuted",
+    "reason": "missing live page entry",
+    "witness": {
+      "parameters": {},
+      "first": {
+        "request": 0,
+        "token": 4,
+        "role": "append",
+        "logical_page": 1,
+        "page_offset": 0,
+        "frame": null,
+        "key_element": null
+      }
+    }
+  },
+  "zero-requests": {
+    "status": "proved",
+    "reason": "all live pages valid and append slots exclusively owned",
+    "witness": null
+  },
+  "invalid-request": {
+    "status": "invalid",
+    "reason": "request 0 has invalid retained or appended span",
+    "witness": {
+      "parameters": {}
+    }
+  },
+  "symbolic-shared": {
+    "status": "proved",
+    "reason": "all live pages valid and append slots exclusively owned",
+    "witness": null
+  },
+  "symbolic-two-appends": {
+    "status": "refuted",
+    "reason": "two appends share a slot",
+    "witness": {
+      "parameters": {
+        "P": 1,
+        "F": 0,
+        "G": 1,
+        "J": 1
+      },
+      "first": {
+        "request": 1,
+        "token": 1,
+        "role": "append",
+        "logical_page": 1,
+        "page_offset": 0,
+        "frame": 1,
+        "key_element": 48
+      },
+      "second": {
+        "request": 0,
+        "token": 1,
+        "role": "append",
+        "logical_page": 1,
+        "page_offset": 0,
+        "frame": 1,
+        "key_element": 48
+      }
+    }
+  }
+}

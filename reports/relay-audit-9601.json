@@ -1,0 +1,9 @@
+{
+  "seed": 9601,
+  "cases": 451,
+  "counts": {
+    "optimal": 267,
+    "strict_relay_gain": 1,
+    "impossible": 184
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "check": "injective",
+  "parameters": {
+    "A": [
+      1,
+      null
+    ],
+    "B": [
+      1,
+      null
+    ],
+    "C": [
+      1,
+      null
+    ],
+    "D": [
+      1,
+      null
+    ],
+    "E": [
+      1,
+      null
+    ],
+    "F": [
+      1,
+      null
+    ]
+  },
+  "layout": {
+    "shape": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "ops": [
+      {
+        "op": "permute",
+        "order": [
+          5,
+          4,
+          3,
+          2,
+          1,
+          0
+        ]
+      }
+    ]
+  }
+}

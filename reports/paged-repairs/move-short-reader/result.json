@@ -1,0 +1,27 @@
+{
+  "status": "optimal",
+  "costs": [
+    1,
+    1,
+    1
+  ],
+  "plan": {
+    "remap": [
+      [
+        1,
+        0,
+        6
+      ]
+    ],
+    "copies": [
+      [
+        0,
+        6,
+        3,
+        4
+      ]
+    ]
+  },
+  "optimality_outcome": "unsat",
+  "timeout_ms": 3000
+}

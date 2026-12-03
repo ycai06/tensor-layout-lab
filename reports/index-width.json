@@ -1,0 +1,84 @@
+[
+  {
+    "model": "norm-host-contract",
+    "status": "proved",
+    "reason": "defined execution and matching live element offsets",
+    "witness": null,
+    "queries": {
+      "domain_nonempty": "sat",
+      "well_formed": "unsat",
+      "defined_execution": "unsat",
+      "lowering": "unsat"
+    }
+  },
+  {
+    "model": "unrestricted-int32",
+    "status": "refuted",
+    "reason": "signed arithmetic overflow",
+    "witness": {
+      "parameters": {
+        "R": 3,
+        "W": 1073741824
+      },
+      "index": [
+        2,
+        0
+      ],
+      "site": "base",
+      "fault": "signed arithmetic overflow",
+      "details": {
+        "a": 2,
+        "b": 1073741824,
+        "mathematical": 2147483648
+      }
+    },
+    "queries": {
+      "well_formed": "unsat",
+      "defined_execution": "sat"
+    }
+  },
+  {
+    "model": "unrestricted-int64",
+    "status": "proved",
+    "reason": "defined execution and matching live element offsets",
+    "witness": null,
+    "queries": {
+      "well_formed": "unsat",
+      "defined_execution": "unsat",
+      "lowering": "unsat"
+    }
+  },
+  {
+    "model": "masked-eager",
+    "status": "refuted",
+    "reason": "signed arithmetic overflow",
+    "witness": {
+      "parameters": {},
+      "index": [
+        1
+      ],
+      "site": "element",
+      "fault": "signed arithmetic overflow",
+      "details": {
+        "a": 2147483647,
+        "b": 1,
+        "mathematical": 2147483648
+      }
+    },
+    "queries": {
+      "well_formed": "unsat",
+      "defined_execution": "sat"
+    }
+  },
+  {
+    "model": "masked-guarded",
+    "status": "proved",
+    "reason": "defined execution and matching live element offsets",
+    "witness": null,
+    "queries": {
+      "well_formed": "unsat",
+      "defined_execution": "unsat",
+      "lowering": "unsat"
+    }
+  }
+]

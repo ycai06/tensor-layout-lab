@@ -1,0 +1,53 @@
+{
+  "check": "reshape_view",
+  "source": {
+    "shape": [
+      "A",
+      "B",
+      2
+    ],
+    "strides": [
+      [
+        "*",
+        [
+          "*",
+          "B",
+          2
+        ],
+        -1
+      ],
+      -2,
+      -1
+    ]
+  },
+  "target_shape": [
+    "C",
+    2
+  ],
+  "parameters": {
+    "A": [
+      1,
+      null
+    ],
+    "B": [
+      1,
+      null
+    ],
+    "C": [
+      1,
+      null
+    ]
+  },
+  "order": "C",
+  "where": [
+    [
+      "=",
+      "C",
+      [
+        "*",
+        "A",
+        "B"
+      ]
+    ]
+  ]
+}

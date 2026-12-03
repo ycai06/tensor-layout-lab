@@ -1,0 +1,14 @@
+{
+  "entry": "xor_gather",
+  "ptx_sha256": "32bff5f79e6354255fbcd8002a91a2e43694d15789f289eae37c7a85a4e2ffc7",
+  "negative_variant": "plain_column",
+  "negative_inputs": {
+    "rows": 2,
+    "cols": 10,
+    "pitch": 24,
+    "bx": 0,
+    "by": 0,
+    "tx": 1,
+    "ty": 1
+  }
+}

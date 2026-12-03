@@ -1,0 +1,1314 @@
+{
+  "cases": [
+    {
+      "view": {
+        "shape": [
+          3
+        ],
+        "strides": [
+          1
+        ],
+        "offset": 0,
+        "ops": [
+          {
+            "op": "pad",
+            "axis": 0,
+            "left": 2,
+            "right": 2
+          },
+          {
+            "op": "slice",
+            "axis": 0,
+            "start": 0,
+            "step": 3,
+            "count": 3
+          },
+          {
+            "op": "tile",
+            "axis": 0,
+            "size": 2
+          },
+          {
+            "op": "swizzle",
+            "axis": 1,
+            "source": 0,
+            "bits": 1
+          },
+          {
+            "op": "slice",
+            "axis": 1,
+            "start": 0,
+            "step": 1,
+            "count": 2
+          }
+        ]
+      }
+    },
+    {
+      "view": {
+        "shape": [
+          1,
+          5,
+          1
+        ],
+        "strides": [
+          0,
+          6,
+          -5
+        ],
+        "offset": 4,
+        "ops": [
+          {
+            "op": "mask",
+            "predicate": [
+              "=",
+              [
+                "mod",
+                [
+                  "+",
+                  [
+                    "idx",
+                    0
+                  ],
+                  1
+                ],
+                3
+              ],
+              1
+            ]
+          },
+          {
+            "op": "permute",
+            "order": [
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "op": "slice",
+            "axis": 2,
+            "start": 0,
+            "step": -2,
+            "count": 1
+          },
+          {
+            "op": "slice",
+            "axis": 0,
+            "start": 0,
+            "step": -2,
+            "count": 1
+          },
+          {
+            "op": "tile",
+            "axis": 1,
+            "size": 5
+          }
+        ]
+      }
+    },
+    {
+      "view": {
+        "shape": [
+          1
+        ],
+        "strides": [
+          -5
+        ],
+        "offset": -1,
+        "ops": [
+          {
+            "op": "permute",
+            "order": [
+              0
+            ]
+          },
+          {
+            "op": "pad",
+            "axis": 0,
+            "left": 2,
+            "right": 2
+          },
+          {
+            "op": "tile",
+            "axis": 0,
+            "size": 3
+          },
+          {
+            "op": "tile",
+            "axis": 0,
+            "size": 1
+          },
+          {
+            "op": "slice",
+            "axis": 1,
+            "start": 0,
+            "step": 2,
+            "count": 1
+          },
+          {
+            "op": "mask",
+            "predicate": [
+              "=",
+              [
+                "mod",
+                [
+                  "+",
+                  [
+                    "idx",
+                    0
+                  ],
+                  2
+                ],
+                3
+              ],
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "view": {
+        "shape": [
+          4
+        ],
+        "strides": [
+          6
+        ],
+        "offset": -2,
+        "ops": [
+          {
+            "op": "slice",
+            "axis": 0,
+            "start": 3,
+            "step": 1,
+            "count": 1
+          },
+          {
+            "op": "slice",
+            "axis": 0,
+            "start": 0,
+            "step": -2,
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "view": {
+        "shape": [
+          4,
+          3,
+          1
+        ],
+        "strides": [
+          1,
+          1,
+          2
+        ],
+        "offset": 4,
+        "ops": [
+          {
+            "op": "mask",
+            "predicate": [
+              "=",
+              [
+                "mod",
+                [
+                  "+",
+                  [
+                    "idx",
+                    1
+                  ],
+                  4
+                ],
+                3
+              ],
+              0
+            ]
+          },
+          {
+            "op": "merge",
+            "axis": 0
+          },
+          {
+            "op": "pad",
+            "axis": 0,
+            "left": 1,
+            "right": 1
+          },
+          {
+            "op": "broadcast",
+            "axis": 1,
+            "size": 3
+          },
+          {
+            "op": "pad",
+            "axis": 1,
+            "left": 0,
+            "right": 2
+          },
+          {
+            "op": "slice",
+            "axis": 1,
+            "start": 3,
+            "step": -3,
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "view": {
+        "shape": [
+          4
+        ],
+        "strides": [
+          9
+        ],
+        "offset": 3,
+        "ops": [
+          {
+            "op": "tile",
+            "axis": 0,
+            "size": 2
+          },
+          {
+            "op": "tile",
+            "axis": 1,
+            "size": 3
+          },
+          {
+            "op": "pad",
+            "axis": 0,
+            "left": 2,
+            "right": 2
+          },
+          {
+            "op": "broadcast",
+            "axis": 1,
+            "size": 3
+          },
+          {
+            "op": "permute",
+            "order": [
+              0,
+              2,
+              1
+            ]
+          },
+          {
+            "op": "tile",
+            "axis": 2,
+            "size": 3
+          },
+          {
+            "op": "mask",
+            "predicate": [
+              "=",
+              [
+                "mod",
+                [
+                  "+",
+                  [
+                    "idx",
+                    0
+                  ],
+                  5
+                ],
+                3
+              ],
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "view": {
+        "shape": [
+          4,
+          3,
+          3
+        ],
+        "strides": [
+          -5,
+          4,
+          9
+        ],
+        "offset": -3,
+        "ops": [
+          {
+            "op": "slice",
+            "axis": 2,
+            "start": 2,
+            "step": 3,
+            "count": 1
+          },
+          {
+            "op": "slice",
+            "axis": 0,
+            "start": 3,
+            "step": 2,
+            "count": 1
+          },
+          {
+            "op": "permute",
+            "order": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "view": {
+        "shape": [
+          5
+        ],
+        "strides": [
+          3
+        ],
+        "offset": 4,
+        "ops": [
+          {
+            "op": "mask",
+            "predicate": [
+              "=",
+              [
+                "mod",
+                [
+                  "+",
+                  [
+                    "idx",
+                    0
+                  ],
+                  7
+                ],
+                3
+              ],
+              2
+            ]
+          },
+          {
+            "op": "pad",
+            "axis": 0,
+            "left": 0,
+            "right": 0
+          },
+          {
+            "op": "permute",
+            "order": [
+              0
+            ]
+          },
+          {
+            "op": "permute",
+            "order": [
+              0
+            ]
+          },
+          {
+            "op": "pad",
+            "axis": 0,
+            "left": 1,
+            "right": 1
+          }
+        ]
+      }
+    },
+    {
+      "view": {
+        "shape": [
+          4
+        ],
+        "strides": [
+          1
+        ],
+        "offset": -3,
+        "ops": [
+          {
+            "op": "slice",
+            "axis": 0,
+            "start": 0,
+            "step": -2,
+            "count": 1
+          },
+          {
+            "op": "slice",
+            "axis": 0,
+            "start": 0,
+            "step": 2,
+            "count": 1
+          },
+          {
+            "op": "permute",
+            "order": [
+              0
+            ]
+          },
+          {
+            "op": "broadcast",
+            "axis": 0,
+            "size": 3
+          },
+          {
+            "op": "mask",
+            "predicate": [
+              "=",
+              [
+                "mod",
+                [
+                  "+",
+                  [
+                    "idx",
+                    0
+                  ],
+                  8
+                ],
+                3
+              ],
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "view": {
+        "shape": [
+          1
+        ],
+        "strides": [
+          4
+        ],
+        "offset": -5,
+        "ops": [
+          {
+            "op": "slice",
+            "axis": 0,
+            "start": 0,
+            "step": 2,
+            "count": 1
+          },
+          {
+            "op": "pad",
+            "axis": 0,
+            "left": 0,
+            "right": 0
+          },
+          {
+            "op": "permute",
+            "order": [
+              0
+            ]
+          },
+          {
+            "op": "broadcast",
+            "axis": 0,
+            "size": 3
+          }
+        ]
+      }
+    },
+    {
+      "view": {
+        "shape": [
+          3,
+          2
+        ],
+        "strides": [
+          3,
+          -5
+        ],
+        "offset": 0,
+        "ops": [
+          {
+            "op": "mask",
+            "predicate": [
+              "=",
+              [
+                "mod",
+                [
+                  "+",
+                  [
+                    "idx",
+                    1
+                  ],
+                  10
+                ],
+                3
+              ],
+              1
+            ]
+          },
+          {
+            "op": "pad",
+            "axis": 0,
+            "left": 2,
+            "right": 0
+          },
+          {
+            "op": "tile",
+            "axis": 1,
+            "size": 4
+          },
+          {
+            "op": "broadcast",
+            "axis": 1,
+            "size": 4
+          },
+          {
+            "op": "pad",
+            "axis": 2,
+            "left": 0,
+            "right": 2
+          },
+          {
+            "op": "tile",
+            "axis": 0,
+            "size": 3
+          }
+        ]
+      }
+    },
+    {
+      "view": {
+        "shape": [
+          5,
+          4
+        ],
+        "strides": [
+          -5,
+          -1
+        ],
+        "offset": -5,
+        "ops": [
+          {
+            "op": "permute",
+            "order": [
+              0,
+              1
+            ]
+          },
+          {
+            "op": "tile",
+            "axis": 1,
+            "size": 3
+          },
+          {
+            "op": "pad",
+            "axis": 1,
+            "left": 2,
+            "right": 0
+          },
+          {
+            "op": "mask",
+            "predicate": [
+              "=",
+              [
+                "mod",
+                [
+                  "+",
+                  [
+                    "idx",
+                    0
+                  ],
+                  11
+                ],
+                3
+              ],
+              2
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "view": {
+        "shape": [
+          1,
+          2,
+          3
+        ],
+        "strides": [
+          5,
+          9,
+          3
+        ],
+        "offset": 2,
+        "ops": [
+          {
+            "op": "tile",
+            "axis": 0,
+            "size": 5
+          },
+          {
+            "op": "tile",
+            "axis": 1,
+            "size": 2
+          },
+          {
+            "op": "merge",
+            "axis": 3
+          },
+          {
+            "op": "slice",
+            "axis": 3,
+            "start": 3,
+            "step": -1,
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "view": {
+        "shape": [
+          3
+        ],
+        "strides": [
+          -5
+        ],
+        "offset": 1,
+        "ops": [
+          {
+            "op": "mask",
+            "predicate": [
+              "=",
+              [
+                "mod",
+                [
+                  "+",
+                  [
+                    "idx",
+                    0
+                  ],
+                  13
+                ],
+                3
+              ],
+              2
+            ]
+          },
+          {
+            "op": "tile",
+            "axis": 0,
+            "size": 3
+          },
+          {
+            "op": "tile",
+            "axis": 1,
+            "size": 3
+          },
+          {
+            "op": "slice",
+            "axis": 2,
+            "start": 0,
+            "step": -2,
+            "count": 1
+          },
+          {
+            "op": "broadcast",
+            "axis": 0,
+            "size": 4
+          },
+          {
+            "op": "pad",
+            "axis": 2,
+            "left": 0,
+            "right": 0
+          },
+          {
+            "op": "broadcast",
+            "axis": 2,
+            "size": 4
+          },
+          {
+            "op": "swizzle",
+            "axis": 0,
+            "source": 1,
+            "bits": 2
+          },
+          {
+            "op": "merge",
+            "axis": 0
+          }
+        ]
+      }
+    },
+    {
+      "view": {
+        "shape": [
+          1,
+          1
+        ],
+        "strides": [
+          -1,
+          4
+        ],
+        "offset": -4,
+        "ops": [
+          {
+            "op": "slice",
+            "axis": 0,
+            "start": 0,
+            "step": 3,
+            "count": 1
+          },
+          {
+            "op": "merge",
+            "axis": 0
+          },
+          {
+            "op": "slice",
+            "axis": 0,
+            "start": 0,
+            "step": 1,
+            "count": 1
+          },
+          {
+            "op": "tile",
+            "axis": 0,
+            "size": 5
+          },
+          {
+            "op": "merge",
+            "axis": 0
+          },
+          {
+            "op": "pad",
+            "axis": 0,
+            "left": 2,
+            "right": 1
+          },
+          {
+            "op": "slice",
+            "axis": 0,
+            "start": 7,
+            "step": -2,
+            "count": 1
+          },
+          {
+            "op": "tile",
+            "axis": 0,
+            "size": 3
+          },
+          {
+            "op": "mask",
+            "predicate": [
+              "=",
+              [
+                "mod",
+                [
+                  "+",
+                  [
+                    "idx",
+                    0
+                  ],
+                  14
+                ],
+                3
+              ],
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "view": {
+        "shape": [
+          1,
+          3
+        ],
+        "strides": [
+          4,
+          -2
+        ],
+        "offset": -1,
+        "ops": [
+          {
+            "op": "permute",
+            "order": [
+              0,
+              1
+            ]
+          },
+          {
+            "op": "permute",
+            "order": [
+              0,
+              1
+            ]
+          },
+          {
+            "op": "tile",
+            "axis": 1,
+            "size": 2
+          },
+          {
+            "op": "permute",
+            "order": [
+              1,
+              2,
+              0
+            ]
+          },
+          {
+            "op": "pad",
+            "axis": 0,
+            "left": 0,
+            "right": 2
+          },
+          {
+            "op": "merge",
+            "axis": 1
+          },
+          {
+            "op": "pad",
+            "axis": 1,
+            "left": 0,
+            "right": 0
+          },
+          {
+            "op": "pad",
+            "axis": 0,
+            "left": 0,
+            "right": 2
+          }
+        ]
+      }
+    },
+    {
+      "view": {
+        "shape": [
+          3,
+          2,
+          1
+        ],
+        "strides": [
+          9,
+          -4,
+          9
+        ],
+        "offset": 4,
+        "ops": [
+          {
+            "op": "mask",
+            "predicate": [
+              "=",
+              [
+                "mod",
+                [
+                  "+",
+                  [
+                    "idx",
+                    0
+                  ],
+                  16
+                ],
+                3
+              ],
+              2
+            ]
+          },
+          {
+            "op": "tile",
+            "axis": 1,
+            "size": 5
+          },
+          {
+            "op": "slice",
+            "axis": 1,
+            "start": 0,
+            "step": -2,
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "view": {
+        "shape": [
+          5,
+          1,
+          1
+        ],
+        "strides": [
+          0,
+          -4,
+          -4
+        ],
+        "offset": -1,
+        "ops": [
+          {
+            "op": "permute",
+            "order": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "op": "slice",
+            "axis": 0,
+            "start": 0,
+            "step": 1,
+            "count": 1
+          },
+          {
+            "op": "slice",
+            "axis": 0,
+            "start": 0,
+            "step": -2,
+            "count": 1
+          },
+          {
+            "op": "tile",
+            "axis": 0,
+            "size": 5
+          },
+          {
+            "op": "tile",
+            "axis": 2,
+            "size": 3
+          },
+          {
+            "op": "pad",
+            "axis": 2,
+            "left": 0,
+            "right": 2
+          },
+          {
+            "op": "swizzle",
+            "axis": 2,
+            "source": 1,
+            "bits": 2
+          },
+          {
+            "op": "mask",
+            "predicate": [
+              "=",
+              [
+                "mod",
+                [
+                  "+",
+                  [
+                    "idx",
+                    0
+                  ],
+                  17
+                ],
+                3
+              ],
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "view": {
+        "shape": [
+          3,
+          2,
+          5
+        ],
+        "strides": [
+          -5,
+          7,
+          2
+        ],
+        "offset": 1,
+        "ops": [
+          {
+            "op": "tile",
+            "axis": 0,
+            "size": 1
+          },
+          {
+            "op": "tile",
+            "axis": 1,
+            "size": 4
+          }
+        ]
+      }
+    },
+    {
+      "view": {
+        "shape": [
+          4,
+          4
+        ],
+        "strides": [
+          2,
+          1
+        ],
+        "offset": 2,
+        "ops": [
+          {
+            "op": "mask",
+            "predicate": [
+              "=",
+              [
+                "mod",
+                [
+                  "+",
+                  [
+                    "idx",
+                    0
+                  ],
+                  19
+                ],
+                3
+              ],
+              2
+            ]
+          },
+          {
+            "op": "pad",
+            "axis": 0,
+            "left": 0,
+            "right": 1
+          },
+          {
+            "op": "swizzle",
+            "axis": 1,
+            "source": 0,
+            "bits": 2
+          },
+          {
+            "op": "tile",
+            "axis": 1,
+            "size": 2
+          },
+          {
+            "op": "pad",
+            "axis": 0,
+            "left": 2,
+            "right": 0
+          }
+        ]
+      }
+    },
+    {
+      "view": {
+        "shape": [
+          1,
+          2
+        ],
+        "strides": [
+          8,
+          -1
+        ],
+        "offset": -4,
+        "ops": [
+          {
+            "op": "permute",
+            "order": [
+              0,
+              1
+            ]
+          },
+          {
+            "op": "merge",
+            "axis": 0
+          },
+          {
+            "op": "pad",
+            "axis": 0,
+            "left": 1,
+            "right": 1
+          },
+          {
+            "op": "mask",
+            "predicate": [
+              "=",
+              [
+                "mod",
+                [
+                  "+",
+                  [
+                    "idx",
+                    0
+                  ],
+                  20
+                ],
+                3
+              ],
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "view": {
+        "shape": [
+          2
+        ],
+        "strides": [
+          4
+        ],
+        "offset": 5,
+        "ops": [
+          {
+            "op": "pad",
+            "axis": 0,
+            "left": 2,
+            "right": 2
+          },
+          {
+            "op": "permute",
+            "order": [
+              0
+            ]
+          },
+          {
+            "op": "slice",
+            "axis": 0,
+            "start": 5,
+            "step": -3,
+            "count": 2
+          },
+          {
+            "op": "slice",
+            "axis": 0,
+            "start": 1,
+            "step": 1,
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "view": {
+        "shape": [
+          5,
+          3,
+          4
+        ],
+        "strides": [
+          2,
+          3,
+          0
+        ],
+        "offset": 3,
+        "ops": [
+          {
+            "op": "mask",
+            "predicate": [
+              "=",
+              [
+                "mod",
+                [
+                  "+",
+                  [
+                    "idx",
+                    1
+                  ],
+                  22
+                ],
+                3
+              ],
+              2
+            ]
+          },
+          {
+            "op": "permute",
+            "order": [
+              1,
+              2,
+              0
+            ]
+          },
+          {
+            "op": "permute",
+            "order": [
+              1,
+              2,
+              0
+            ]
+          },
+          {
+            "op": "permute",
+            "order": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "op": "slice",
+            "axis": 1,
+            "start": 0,
+            "step": 2,
+            "count": 2
+          },
+          {
+            "op": "swizzle",
+            "axis": 1,
+            "source": 2,
+            "bits": 1
+          },
+          {
+            "op": "merge",
+            "axis": 1
+          }
+        ]
+      }
+    },
+    {
+      "view": {
+        "shape": [
+          3,
+          3
+        ],
+        "strides": [
+          0,
+          7
+        ],
+        "offset": -5,
+        "ops": [
+          {
+            "op": "permute",
+            "order": [
+              1,
+              0
+            ]
+          },
+          {
+            "op": "permute",
+            "order": [
+              0,
+              1
+            ]
+          },
+          {
+            "op": "mask",
+            "predicate": [
+              "=",
+              [
+                "mod",
+                [
+                  "+",
+                  [
+                    "idx",
+                    0
+                  ],
+                  23
+                ],
+                3
+              ],
+              0
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

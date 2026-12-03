@@ -1,0 +1,24 @@
+{
+  "seed": 43841,
+  "specifications": 250,
+  "concrete_parameter_instances": 3479,
+  "concrete_live_reads": 17652,
+  "replayed": 52,
+  "decisions": [
+    {
+      "oracle": "invalid",
+      "checker": "invalid",
+      "count": 23
+    },
+    {
+      "oracle": "proved",
+      "checker": "proved",
+      "count": 175
+    },
+    {
+      "oracle": "refuted",
+      "checker": "refuted",
+      "count": 52
+    }
+  ]
+}

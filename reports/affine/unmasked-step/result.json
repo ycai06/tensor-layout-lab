@@ -1,0 +1,82 @@
+{
+  "status": "impossible",
+  "features": [
+    {
+      "axis": null,
+      "scale": 1
+    },
+    {
+      "axis": 0,
+      "scale": 1
+    }
+  ],
+  "samples": [
+    {
+      "parameters": {},
+      "index": [
+        0
+      ],
+      "address": 0,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        0
+      ]
+    },
+    {
+      "parameters": {},
+      "index": [
+        1
+      ],
+      "address": 0,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        1
+      ]
+    },
+    {
+      "parameters": {},
+      "index": [
+        2
+      ],
+      "address": 1,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        2
+      ]
+    }
+  ],
+  "coordinates": {
+    "V": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "W": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "fixed": [
+      0,
+      0
+    ],
+    "obstruction": {
+      "pivot": 0,
+      "required": 1,
+      "kind": "inconsistent"
+    }
+  }
+}

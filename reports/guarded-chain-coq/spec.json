@@ -1,0 +1,84 @@
+{
+  "parameters": {
+    "N": [
+      1,
+      null
+    ]
+  },
+  "view": {
+    "shape": [
+      "N",
+      4,
+      1
+    ],
+    "strides": [
+      40,
+      -2,
+      0
+    ],
+    "offset": 7,
+    "ops": [
+      {
+        "op": "pad",
+        "axis": 0,
+        "left": 2,
+        "right": 1
+      },
+      {
+        "op": "slice",
+        "axis": 0,
+        "start": [
+          "+",
+          "N",
+          1
+        ],
+        "step": -1,
+        "count": "N"
+      },
+      {
+        "op": "broadcast",
+        "axis": 2,
+        "size": 3
+      },
+      {
+        "op": "swizzle",
+        "axis": 1,
+        "source": 2,
+        "bits": 2
+      },
+      {
+        "op": "tile",
+        "axis": 0,
+        "size": 3
+      },
+      {
+        "op": "permute",
+        "order": [
+          2,
+          0,
+          3,
+          1
+        ]
+      },
+      {
+        "op": "merge",
+        "axis": 2
+      },
+      {
+        "op": "mask",
+        "predicate": [
+          "=",
+          [
+            "mod",
+            [
+              "idx",
+              2
+            ],
+            2
+          ],
+          0
+        ]
+      }
+    ]
+  }
+}

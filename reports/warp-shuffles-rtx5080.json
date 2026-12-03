@@ -1,0 +1,65 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "seed": 9018,
+  "batches": 17,
+  "flags": [
+    "-std=c++17",
+    "-O2",
+    "-arch=sm_120",
+    "-ccbin",
+    "/usr/bin/g++"
+  ],
+  "cases": [
+    {
+      "case": "broadcast",
+      "rounds": 1,
+      "checked_requested_words": 544
+    },
+    {
+      "case": "receiver-contention",
+      "rounds": 3,
+      "checked_requested_words": 85
+    },
+    {
+      "case": "relayed-contention",
+      "rounds": 2,
+      "checked_requested_words": 85
+    },
+    {
+      "case": "replicated-choice",
+      "rounds": 1,
+      "checked_requested_words": 51
+    },
+    {
+      "case": "sender-deficit",
+      "rounds": 2,
+      "checked_requested_words": 51
+    },
+    {
+      "case": "transpose2",
+      "rounds": 1,
+      "checked_requested_words": 1088
+    },
+    {
+      "case": "transpose4",
+      "rounds": 3,
+      "checked_requested_words": 2176
+    },
+    {
+      "case": "transpose8",
+      "rounds": 7,
+      "checked_requested_words": 4352
+    },
+    {
+      "case": "triton-lane-swap",
+      "rounds": 8,
+      "checked_requested_words": 4352
+    },
+    {
+      "case": "triton-replica-selection",
+      "rounds": 0,
+      "checked_requested_words": 1088
+    }
+  ],
+  "source_sha256": "64f0cd02503bfc9bab0746074cc2610ff401347e5f641c762b230ff89e284056"
+}

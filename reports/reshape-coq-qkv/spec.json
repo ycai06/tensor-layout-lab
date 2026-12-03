@@ -1,0 +1,37 @@
+{
+  "check": "reshape_view",
+  "source": {
+    "shape": [
+      "B",
+      "T",
+      4,
+      32
+    ],
+    "strides": [
+      [
+        "*",
+        "T",
+        384
+      ],
+      384,
+      32,
+      1
+    ]
+  },
+  "target_shape": [
+    "B",
+    "T",
+    128
+  ],
+  "parameters": {
+    "B": [
+      0,
+      null
+    ],
+    "T": [
+      0,
+      null
+    ]
+  },
+  "order": "C"
+}

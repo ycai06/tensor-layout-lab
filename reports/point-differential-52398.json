@@ -1,0 +1,26 @@
+{
+  "seed": 52398,
+  "counts": {
+    "cases": 500,
+    "cells": 10807,
+    "live": 4260,
+    "masked": 6547
+  },
+  "operations": {
+    "broadcast": 122,
+    "slice": 488,
+    "tile": 501,
+    "merge": 327,
+    "permute": 513,
+    "pad": 516,
+    "swizzle": 94
+  },
+  "outcomes": {
+    "in_bounds.refuted": 347,
+    "injective.proved": 355,
+    "equivalent.refuted": 451,
+    "injective.refuted": 145,
+    "in_bounds.proved": 153,
+    "equivalent.proved": 49
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "check": "in_bounds",
+  "parameters": {
+    "N": [
+      1,
+      null
+    ]
+  },
+  "capacity": "N",
+  "layout": {
+    "shape": [
+      "N"
+    ],
+    "strides": [
+      -1
+    ],
+    "offset": [
+      "-",
+      "N",
+      1
+    ]
+  }
+}

@@ -1,0 +1,166 @@
+[
+  {
+    "case": "same",
+    "warps": [
+      {
+        "warp": 0,
+        "status": "optimal",
+        "rounds": 0
+      },
+      {
+        "warp": 1,
+        "status": "optimal",
+        "rounds": 0
+      },
+      {
+        "warp": 2,
+        "status": "optimal",
+        "rounds": 0
+      },
+      {
+        "warp": 3,
+        "status": "optimal",
+        "rounds": 0
+      }
+    ],
+    "compiled_ptx": {}
+  },
+  {
+    "case": "register-swap",
+    "warps": [
+      {
+        "warp": 0,
+        "status": "optimal",
+        "rounds": 0
+      },
+      {
+        "warp": 1,
+        "status": "optimal",
+        "rounds": 0
+      },
+      {
+        "warp": 2,
+        "status": "optimal",
+        "rounds": 0
+      },
+      {
+        "warp": 3,
+        "status": "optimal",
+        "rounds": 0
+      }
+    ],
+    "compiled_ptx": {}
+  },
+  {
+    "case": "lane-swap",
+    "warps": [
+      {
+        "warp": 0,
+        "status": "optimal",
+        "rounds": 8
+      },
+      {
+        "warp": 1,
+        "status": "optimal",
+        "rounds": 8
+      },
+      {
+        "warp": 2,
+        "status": "optimal",
+        "rounds": 8
+      },
+      {
+        "warp": 3,
+        "status": "optimal",
+        "rounds": 8
+      }
+    ],
+    "compiled_ptx": {
+      "shfl.sync.idx.b32": 8
+    }
+  },
+  {
+    "case": "lane-warp-swap",
+    "warps": [
+      {
+        "warp": 0,
+        "status": "impossible",
+        "rounds": null
+      },
+      {
+        "warp": 1,
+        "status": "impossible",
+        "rounds": null
+      },
+      {
+        "warp": 2,
+        "status": "impossible",
+        "rounds": null
+      },
+      {
+        "warp": 3,
+        "status": "impossible",
+        "rounds": null
+      }
+    ],
+    "compiled_ptx": {
+      "bar.sync": 3,
+      "ld.shared.v4.b32": 2,
+      "st.shared.v4.b32": 2
+    }
+  },
+  {
+    "case": "replicated-owners",
+    "warps": [
+      {
+        "warp": 0,
+        "status": "optimal",
+        "rounds": 0
+      },
+      {
+        "warp": 1,
+        "status": "optimal",
+        "rounds": 0
+      },
+      {
+        "warp": 2,
+        "status": "optimal",
+        "rounds": 0
+      },
+      {
+        "warp": 3,
+        "status": "optimal",
+        "rounds": 0
+      }
+    ],
+    "compiled_ptx": {}
+  },
+  {
+    "case": "replica-selection",
+    "warps": [
+      {
+        "warp": 0,
+        "status": "optimal",
+        "rounds": 0
+      },
+      {
+        "warp": 1,
+        "status": "optimal",
+        "rounds": 0
+      },
+      {
+        "warp": 2,
+        "status": "optimal",
+        "rounds": 0
+      },
+      {
+        "warp": 3,
+        "status": "optimal",
+        "rounds": 0
+      }
+    ],
+    "compiled_ptx": {
+      "shfl.sync.bfly.b32": 1
+    }
+  }
+]

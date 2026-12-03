@@ -1,0 +1,212 @@
+[
+  {
+    "rank": 3,
+    "max_extent": 4,
+    "max_stride": 10,
+    "counts": {
+      "aliased": 5561,
+      "combined": 790,
+      "injective": 984,
+      "injective_but_undecided": 194,
+      "interval": 264,
+      "layouts": 6545,
+      "needs_mixed_rules_or_joint_bound": 53,
+      "residue": 616,
+      "residue_helps": 473
+    },
+    "first_examples": {
+      "residue_helps": {
+        "shape": [
+          2,
+          2,
+          3
+        ],
+        "strides": [
+          1,
+          6,
+          4
+        ],
+        "addresses": [
+          0,
+          1,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          14,
+          15
+        ]
+      },
+      "injective_but_undecided": {
+        "shape": [
+          2,
+          2,
+          3
+        ],
+        "strides": [
+          1,
+          7,
+          5
+        ],
+        "addresses": [
+          0,
+          1,
+          5,
+          6,
+          7,
+          8,
+          10,
+          11,
+          12,
+          13,
+          17,
+          18
+        ]
+      },
+      "needs_mixed_rules_or_joint_bound": {
+        "shape": [
+          2,
+          2,
+          3
+        ],
+        "strides": [
+          2,
+          4,
+          5
+        ],
+        "addresses": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          7,
+          9,
+          10,
+          11,
+          12,
+          14,
+          16
+        ]
+      }
+    }
+  },
+  {
+    "rank": 4,
+    "max_extent": 2,
+    "max_stride": 12,
+    "counts": {
+      "aliased": 1643,
+      "combined": 101,
+      "injective": 177,
+      "injective_but_undecided": 76,
+      "interval": 23,
+      "layouts": 1820,
+      "needs_mixed_rules_or_joint_bound": 11,
+      "residue": 74,
+      "residue_helps": 67
+    },
+    "first_examples": {
+      "residue_helps": {
+        "shape": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "strides": [
+          1,
+          4,
+          6,
+          8
+        ],
+        "addresses": [
+          0,
+          1,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          18,
+          19
+        ]
+      },
+      "injective_but_undecided": {
+        "shape": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "strides": [
+          1,
+          4,
+          7,
+          9
+        ],
+        "addresses": [
+          0,
+          1,
+          4,
+          5,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          16,
+          17,
+          20,
+          21
+        ]
+      },
+      "needs_mixed_rules_or_joint_bound": {
+        "shape": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "strides": [
+          2,
+          3,
+          4,
+          10
+        ],
+        "addresses": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          19
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,552 @@
+{
+  "input": {
+    "ptx_sha256": "32bff5f79e6354255fbcd8002a91a2e43694d15789f289eae37c7a85a4e2ffc7",
+    "cuda_sha256": "83aac372c96c606ae699198eac6c85b0433efe5e0620359a366b3bb13524fd9f",
+    "target": "sm_120",
+    "version": "9.2"
+  },
+  "cases": {
+    "transpose_causal-original": {
+      "entry": "transpose_causal",
+      "variant": "original",
+      "instructions": 36,
+      "paths": 3,
+      "checks": {
+        "nonempty": {
+          "result": "sat",
+          "cvc5": "sat"
+        },
+        "trace_partition": {
+          "result": "unsat",
+          "cvc5": "unsat"
+        },
+        "event_sequence": {
+          "result": "unsat",
+          "cvc5": "unsat"
+        },
+        "byte_offsets": {
+          "result": "unsat",
+          "cvc5": "unknown"
+        },
+        "stored_values": {
+          "result": "unsat",
+          "cvc5": "unsat"
+        },
+        "alignment": {
+          "result": "unsat",
+          "cvc5": "unsat"
+        },
+        "bounds": {
+          "result": "unknown",
+          "reason": "timeout",
+          "cvc5": "unknown"
+        },
+        "row_span_conditions": {
+          "result": "unsat",
+          "cvc5": "unknown"
+        }
+      }
+    },
+    "transpose_causal-top_left": {
+      "entry": "transpose_causal",
+      "variant": "top_left",
+      "instructions": 36,
+      "paths": 3,
+      "checks": {
+        "nonempty": {
+          "result": "sat",
+          "cvc5": "sat"
+        },
+        "trace_partition": {
+          "result": "unsat",
+          "cvc5": "unsat"
+        },
+        "event_sequence": {
+          "result": "sat",
+          "witness": {
+            "inputs": {
+              "rows": 9,
+              "cols": 30,
+              "pitch": 36,
+              "bx": 0,
+              "by": 2,
+              "tx": 28,
+              "ty": 0
+            },
+            "ptx": [
+              [
+                {
+                  "kind": "read",
+                  "base": "src",
+                  "byte": 1264,
+                  "words": [
+                    16842752
+                  ]
+                },
+                {
+                  "kind": "write",
+                  "base": "dst",
+                  "byte": 1040,
+                  "words": [
+                    16842752
+                  ]
+                }
+              ]
+            ],
+            "contract": [
+              []
+            ]
+          },
+          "cvc5": "sat"
+        },
+        "byte_offsets": {
+          "result": "unsat",
+          "cvc5": "unknown"
+        },
+        "stored_values": {
+          "result": "unsat",
+          "cvc5": "unsat"
+        },
+        "alignment": {
+          "result": "unsat",
+          "cvc5": "unsat"
+        },
+        "row_span_conditions": {
+          "result": "unsat",
+          "cvc5": "unknown"
+        }
+      }
+    },
+    "xor_gather-original": {
+      "entry": "xor_gather",
+      "variant": "original",
+      "instructions": 34,
+      "paths": 2,
+      "checks": {
+        "nonempty": {
+          "result": "sat",
+          "cvc5": "sat"
+        },
+        "trace_partition": {
+          "result": "unsat",
+          "cvc5": "unsat"
+        },
+        "event_sequence": {
+          "result": "unsat",
+          "cvc5": "unsat"
+        },
+        "byte_offsets": {
+          "result": "unsat",
+          "cvc5": "unknown"
+        },
+        "stored_values": {
+          "result": "unsat",
+          "cvc5": "unsat"
+        },
+        "alignment": {
+          "result": "unsat",
+          "cvc5": "unsat"
+        },
+        "bounds": {
+          "result": "unknown",
+          "reason": "timeout",
+          "cvc5": "unknown"
+        },
+        "row_span_conditions": {
+          "result": "unsat",
+          "cvc5": "unknown"
+        }
+      }
+    },
+    "xor_gather-plain_column": {
+      "entry": "xor_gather",
+      "variant": "plain_column",
+      "instructions": 34,
+      "paths": 2,
+      "checks": {
+        "nonempty": {
+          "result": "sat",
+          "cvc5": "sat"
+        },
+        "trace_partition": {
+          "result": "unsat",
+          "cvc5": "unsat"
+        },
+        "event_sequence": {
+          "result": "unsat",
+          "cvc5": "unsat"
+        },
+        "byte_offsets": {
+          "result": "sat",
+          "witness": {
+            "inputs": {
+              "rows": 2,
+              "cols": 10,
+              "pitch": 24,
+              "bx": 0,
+              "by": 0,
+              "tx": 1,
+              "ty": 1
+            },
+            "ptx": [
+              [
+                {
+                  "kind": "read",
+                  "base": "src",
+                  "byte": 96,
+                  "words": [
+                    16843009
+                  ]
+                },
+                {
+                  "kind": "write",
+                  "base": "dst",
+                  "byte": 44,
+                  "words": [
+                    16843009
+                  ]
+                }
+              ]
+            ],
+            "contract": [
+              [
+                {
+                  "kind": "read",
+                  "base": "src",
+                  "byte": 100,
+                  "words": [
+                    0
+                  ]
+                },
+                {
+                  "kind": "write",
+                  "base": "dst",
+                  "byte": 44,
+                  "words": [
+                    0
+                  ]
+                }
+              ]
+            ]
+          },
+          "cvc5": "sat"
+        },
+        "stored_values": {
+          "result": "unsat",
+          "cvc5": "unsat"
+        },
+        "alignment": {
+          "result": "unsat",
+          "cvc5": "unsat"
+        },
+        "row_span_conditions": {
+          "result": "sat",
+          "witness": {
+            "inputs": {
+              "rows": 4,
+              "cols": 9,
+              "pitch": 24,
+              "bx": 0,
+              "by": 0,
+              "tx": 2,
+              "ty": 1
+            },
+            "ptx": [
+              [
+                {
+                  "kind": "read",
+                  "base": "src",
+                  "byte": 108,
+                  "words": [
+                    65793
+                  ]
+                },
+                {
+                  "kind": "write",
+                  "base": "dst",
+                  "byte": 44,
+                  "words": [
+                    65793
+                  ]
+                }
+              ]
+            ],
+            "contract": [
+              [
+                {
+                  "kind": "read",
+                  "base": "src",
+                  "byte": 104,
+                  "words": [
+                    536870912
+                  ]
+                },
+                {
+                  "kind": "write",
+                  "base": "dst",
+                  "byte": 44,
+                  "words": [
+                    536870912
+                  ]
+                }
+              ]
+            ]
+          },
+          "cvc5": "sat"
+        }
+      }
+    },
+    "column_halo-original": {
+      "entry": "column_halo",
+      "variant": "original",
+      "instructions": 37,
+      "paths": 3,
+      "checks": {
+        "nonempty": {
+          "result": "sat",
+          "cvc5": "sat"
+        },
+        "trace_partition": {
+          "result": "unsat",
+          "cvc5": "unsat"
+        },
+        "event_sequence": {
+          "result": "unsat",
+          "cvc5": "unsat"
+        },
+        "byte_offsets": {
+          "result": "unsat",
+          "cvc5": "unknown"
+        },
+        "stored_values": {
+          "result": "unsat",
+          "cvc5": "unsat"
+        },
+        "alignment": {
+          "result": "unsat",
+          "cvc5": "unsat"
+        },
+        "bounds": {
+          "result": "unknown",
+          "reason": "timeout",
+          "cvc5": "unknown"
+        },
+        "row_span_conditions": {
+          "result": "unsat",
+          "cvc5": "unknown"
+        }
+      }
+    },
+    "column_halo-zero_halo": {
+      "entry": "column_halo",
+      "variant": "zero_halo",
+      "instructions": 37,
+      "paths": 3,
+      "checks": {
+        "nonempty": {
+          "result": "sat",
+          "cvc5": "sat"
+        },
+        "trace_partition": {
+          "result": "unsat",
+          "cvc5": "unsat"
+        },
+        "event_sequence": {
+          "result": "unsat",
+          "cvc5": "unsat"
+        },
+        "byte_offsets": {
+          "result": "unsat",
+          "cvc5": "unknown"
+        },
+        "stored_values": {
+          "result": "sat",
+          "witness": {
+            "inputs": {
+              "rows": 6,
+              "cols": 31,
+              "pitch": 48,
+              "bx": 1,
+              "by": 0,
+              "tx": 0,
+              "ty": 3
+            },
+            "ptx": [
+              [
+                {
+                  "kind": "write",
+                  "base": "dst",
+                  "byte": 524,
+                  "words": [
+                    2779096485
+                  ]
+                }
+              ]
+            ],
+            "contract": [
+              [
+                {
+                  "kind": "write",
+                  "base": "dst",
+                  "byte": 524,
+                  "words": [
+                    0
+                  ]
+                }
+              ]
+            ]
+          },
+          "cvc5": "sat"
+        },
+        "alignment": {
+          "result": "unsat",
+          "cvc5": "unsat"
+        },
+        "row_span_conditions": {
+          "result": "unsat",
+          "cvc5": "unknown"
+        }
+      }
+    },
+    "copy_quads-original": {
+      "entry": "copy_quads",
+      "variant": "original",
+      "instructions": 33,
+      "paths": 2,
+      "checks": {
+        "nonempty": {
+          "result": "sat",
+          "cvc5": "sat"
+        },
+        "trace_partition": {
+          "result": "unsat",
+          "cvc5": "unsat"
+        },
+        "event_sequence": {
+          "result": "unsat",
+          "cvc5": "unsat"
+        },
+        "byte_offsets": {
+          "result": "unsat",
+          "cvc5": "unknown"
+        },
+        "stored_values": {
+          "result": "unsat",
+          "cvc5": "unsat"
+        },
+        "alignment": {
+          "result": "unsat",
+          "cvc5": "unsat"
+        },
+        "bounds": {
+          "result": "unknown",
+          "reason": "timeout",
+          "cvc5": "unknown"
+        },
+        "row_span_conditions": {
+          "result": "unsat",
+          "cvc5": "unknown"
+        }
+      }
+    },
+    "copy_quads-reversed_words": {
+      "entry": "copy_quads",
+      "variant": "reversed_words",
+      "instructions": 33,
+      "paths": 2,
+      "checks": {
+        "nonempty": {
+          "result": "sat",
+          "cvc5": "sat"
+        },
+        "trace_partition": {
+          "result": "unsat",
+          "cvc5": "unsat"
+        },
+        "event_sequence": {
+          "result": "unsat",
+          "cvc5": "unsat"
+        },
+        "byte_offsets": {
+          "result": "unsat",
+          "cvc5": "unknown"
+        },
+        "stored_values": {
+          "result": "sat",
+          "witness": {
+            "inputs": {
+              "rows": 3,
+              "cols": 20,
+              "pitch": 24,
+              "bx": 0,
+              "by": 0,
+              "tx": 3,
+              "ty": 2
+            },
+            "ptx": [
+              [
+                {
+                  "kind": "read",
+                  "base": "src",
+                  "byte": 240,
+                  "words": [
+                    67584,
+                    16777473,
+                    65536,
+                    16777217
+                  ]
+                },
+                {
+                  "kind": "write",
+                  "base": "dst",
+                  "byte": 208,
+                  "words": [
+                    67584,
+                    16777473,
+                    65536,
+                    16777217
+                  ]
+                }
+              ]
+            ],
+            "contract": [
+              [
+                {
+                  "kind": "read",
+                  "base": "src",
+                  "byte": 240,
+                  "words": [
+                    67584,
+                    16777473,
+                    65536,
+                    16777217
+                  ]
+                },
+                {
+                  "kind": "write",
+                  "base": "dst",
+                  "byte": 208,
+                  "words": [
+                    16777217,
+                    65536,
+                    16777473,
+                    67584
+                  ]
+                }
+              ]
+            ]
+          },
+          "cvc5": "sat"
+        },
+        "alignment": {
+          "result": "unsat",
+          "cvc5": "unsat"
+        },
+        "row_span_conditions": {
+          "result": "unsat",
+          "cvc5": "unknown"
+        }
+      }
+    }
+  }
+}

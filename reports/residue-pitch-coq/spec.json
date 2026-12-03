@@ -1,0 +1,31 @@
+{
+  "check": "injective",
+  "parameters": {
+    "N": [
+      1,
+      null
+    ],
+    "W": [
+      1,
+      null
+    ]
+  },
+  "layout": {
+    "shape": [
+      2,
+      "W"
+    ],
+    "strides": [
+      [
+        "+",
+        [
+          "*",
+          "N",
+          "N"
+        ],
+        1
+      ],
+      4
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+; benchmark generated from python API
+(set-info :status unknown)
+(declare-fun param_R () Int)
+(declare-fun param_W () Int)
+(assert
+ (>= param_R 1))
+(assert
+ (<= param_R 2147483647))
+(assert
+ (>= param_W 1))
+(assert
+ (<= param_W 2147483647))
+(assert
+ (let ((?x13 (* param_R param_W)))
+ (> 2147483393 ?x13)))
+(assert
+ (let (($x57 (not true)))
+(let ((?x111 (+ (- 1) param_W)))
+(let ((?x248 (div (ite (<= param_W 1) (+ 1 (* (- 1) param_W)) ?x111) 32)))
+(let ((?x249 (* (- 1) ?x248)))
+(let ((?x250 (ite (<= 1 param_W) ?x248 ?x249)))
+(let ((?x215 (+ ?x250 1)))
+(let (($x218 (and true (or (< ?x215 (- 2147483648)) (> ?x215 2147483647)))))
+(let (($x58 (and true $x57)))
+(let (($x213 (and true (and (= ?x111 (- 2147483648)) (= 32 (- 1))))))
+(let (($x93 (and true (= 32 0))))
+(let (($x204 (and true (or (< (- param_W 1) (- 2147483648)) (> (- param_W 1) 2147483647)))))
+(let (($x185 (and true (or (< 32 (- 2147483648)) (> 32 2147483647)))))
+(let (($x142 (and true (or (< 1 (- 2147483648)) (> 1 2147483647)))))
+(let (($x158 (and true (and (= (+ 3 param_R) (- 2147483648)) (= 4 (- 1))))))
+(let (($x180 (and true (= 4 0))))
+(let (($x9 (and true (or (< (+ param_R 3) (- 2147483648)) (> (+ param_R 3) 2147483647)))))
+(let (($x146 (and true (or (< 128 (- 2147483648)) (> 128 2147483647)))))
+(let (($x110 (and true (or (< 4 (- 2147483648)) (> 4 2147483647)))))
+(let (($x175 (and true (or (< 3 (- 2147483648)) (> 3 2147483647)))))
+(let (($x182 (and true (or (< param_W (- 2147483648)) (> param_W 2147483647)))))
+(let (($x188 (and true (or (< param_R (- 2147483648)) (> param_R 2147483647)))))
+(let (($x305 (or $x188 $x182 $x175 $x110 $x146 $x58 $x58 $x9 $x58 $x58 $x180 $x158 $x142 $x185 $x58 $x58 $x204 $x58 $x58 $x93 $x213 $x58 $x58 $x218 $x57 $x57 $x57)))
+(and true $x305))))))))))))))))))))))))
+(check-sat)

@@ -1,0 +1,202 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "upstream_commit": "ebf047a43bf84a2d0a635d25c697b51f4addded9",
+  "flags": [
+    "-std=c++17",
+    "-O2",
+    "-arch=sm_120",
+    "-ccbin",
+    "/usr/bin/g++",
+    "-shared",
+    "-Xcompiler=-fPIC"
+  ],
+  "probe_sha256": "86c2cb8babea220aae0ffe5fa39b01006708e8f6d4746014eab0dca1cc284074",
+  "runs": [
+    {
+      "case": "move-short-reader",
+      "layout": "NHD",
+      "storage": "separate",
+      "retained": 1024,
+      "appended": 256,
+      "full_allocation_scalars": 8192,
+      "guards": 64
+    },
+    {
+      "case": "move-short-reader",
+      "layout": "NHD",
+      "storage": "combined",
+      "retained": 1024,
+      "appended": 256,
+      "full_allocation_scalars": 8192,
+      "guards": 32
+    },
+    {
+      "case": "move-short-reader",
+      "layout": "HND",
+      "storage": "separate",
+      "retained": 1024,
+      "appended": 256,
+      "full_allocation_scalars": 8192,
+      "guards": 64
+    },
+    {
+      "case": "move-short-reader",
+      "layout": "HND",
+      "storage": "combined",
+      "retained": 1024,
+      "appended": 256,
+      "full_allocation_scalars": 8192,
+      "guards": 32
+    },
+    {
+      "case": "pack-independent-appends",
+      "layout": "NHD",
+      "storage": "separate",
+      "retained": 512,
+      "appended": 512,
+      "full_allocation_scalars": 8192,
+      "guards": 64
+    },
+    {
+      "case": "pack-independent-appends",
+      "layout": "NHD",
+      "storage": "combined",
+      "retained": 512,
+      "appended": 512,
+      "full_allocation_scalars": 8192,
+      "guards": 32
+    },
+    {
+      "case": "pack-independent-appends",
+      "layout": "HND",
+      "storage": "separate",
+      "retained": 512,
+      "appended": 512,
+      "full_allocation_scalars": 8192,
+      "guards": 64
+    },
+    {
+      "case": "pack-independent-appends",
+      "layout": "HND",
+      "storage": "combined",
+      "retained": 512,
+      "appended": 512,
+      "full_allocation_scalars": 8192,
+      "guards": 32
+    },
+    {
+      "case": "separate-page",
+      "layout": "NHD",
+      "storage": "separate",
+      "retained": 3072,
+      "appended": 1152,
+      "full_allocation_scalars": 7680,
+      "guards": 64
+    },
+    {
+      "case": "separate-page",
+      "layout": "NHD",
+      "storage": "combined",
+      "retained": 3072,
+      "appended": 1152,
+      "full_allocation_scalars": 7680,
+      "guards": 32
+    },
+    {
+      "case": "separate-page",
+      "layout": "HND",
+      "storage": "separate",
+      "retained": 3072,
+      "appended": 1152,
+      "full_allocation_scalars": 7680,
+      "guards": 64
+    },
+    {
+      "case": "separate-page",
+      "layout": "HND",
+      "storage": "combined",
+      "retained": 3072,
+      "appended": 1152,
+      "full_allocation_scalars": 7680,
+      "guards": 32
+    },
+    {
+      "case": "share-one-copy",
+      "layout": "NHD",
+      "storage": "separate",
+      "retained": 1280,
+      "appended": 256,
+      "full_allocation_scalars": 8192,
+      "guards": 64
+    },
+    {
+      "case": "share-one-copy",
+      "layout": "NHD",
+      "storage": "combined",
+      "retained": 1280,
+      "appended": 256,
+      "full_allocation_scalars": 8192,
+      "guards": 32
+    },
+    {
+      "case": "share-one-copy",
+      "layout": "HND",
+      "storage": "separate",
+      "retained": 1280,
+      "appended": 256,
+      "full_allocation_scalars": 8192,
+      "guards": 64
+    },
+    {
+      "case": "share-one-copy",
+      "layout": "HND",
+      "storage": "combined",
+      "retained": 1280,
+      "appended": 256,
+      "full_allocation_scalars": 8192,
+      "guards": 32
+    },
+    {
+      "case": "three-writers-two-leases",
+      "layout": "NHD",
+      "storage": "separate",
+      "retained": 0,
+      "appended": 768,
+      "full_allocation_scalars": 8192,
+      "guards": 64
+    },
+    {
+      "case": "three-writers-two-leases",
+      "layout": "NHD",
+      "storage": "combined",
+      "retained": 0,
+      "appended": 768,
+      "full_allocation_scalars": 8192,
+      "guards": 32
+    },
+    {
+      "case": "three-writers-two-leases",
+      "layout": "HND",
+      "storage": "separate",
+      "retained": 0,
+      "appended": 768,
+      "full_allocation_scalars": 8192,
+      "guards": 64
+    },
+    {
+      "case": "three-writers-two-leases",
+      "layout": "HND",
+      "storage": "combined",
+      "retained": 0,
+      "appended": 768,
+      "full_allocation_scalars": 8192,
+      "guards": 32
+    }
+  ],
+  "totals": {
+    "retained": 23552,
+    "appended": 11776,
+    "full_allocation_scalars": 161792,
+    "guards": 960
+  }
+}

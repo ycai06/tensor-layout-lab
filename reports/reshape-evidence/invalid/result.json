@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "z3_solver": "5.4.1.0",
+  "timeout_ms": 5000,
+  "status": "invalid",
+  "reason": "negative reshape extent; negative reshape extent",
+  "witness": {
+    "parameters": {
+      "N": 0
+    }
+  },
+  "queries": [
+    {
+      "name": "well_formed",
+      "expected": "sat"
+    }
+  ]
+}

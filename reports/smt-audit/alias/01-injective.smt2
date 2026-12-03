@@ -1,0 +1,15 @@
+; benchmark generated from python API
+(set-info :status unknown)
+(declare-fun second_index_1 () Int)
+(declare-fun second_index_0 () Int)
+(declare-fun index_1 () Int)
+(declare-fun index_0 () Int)
+(assert
+ (let ((?x205 (+ (* 2 second_index_0) second_index_1)))
+(let ((?x45 (* 2 index_0)))
+(let ((?x116 (+ ?x45 index_1)))
+(let (($x263 (or (and (distinct index_0 second_index_0) true) (and (distinct index_1 second_index_1) true))))
+(let (($x59 (and (and (>= second_index_0 0) (> 2 second_index_0)) (and (>= second_index_1 0) (> 3 second_index_1)))))
+(let (($x61 (and (and (>= index_0 0) (> 2 index_0)) (and (>= index_1 0) (> 3 index_1)))))
+(and $x61 $x59 true true $x263 (= ?x116 ?x205)))))))))
+(check-sat)

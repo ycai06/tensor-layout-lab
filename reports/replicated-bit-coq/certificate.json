@@ -1,0 +1,37 @@
+{
+  "rank": 2,
+  "independent": [
+    0,
+    1
+  ],
+  "decode": {
+    "output_bits": 2,
+    "columns": [
+      0,
+      1,
+      0,
+      0,
+      2,
+      0,
+      0
+    ],
+    "offset": 0
+  },
+  "coordinates": [
+    1,
+    2,
+    3,
+    1,
+    0
+  ],
+  "injectivity": {
+    "collision": [
+      0,
+      7
+    ]
+  },
+  "surjectivity": {
+    "missing": 72,
+    "annihilator": 3
+  }
+}

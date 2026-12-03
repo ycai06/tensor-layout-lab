@@ -1,0 +1,16 @@
+{
+  "seed": 93629,
+  "problems": 350,
+  "enumerated_placements": 28191,
+  "decisions": {
+    "optimal": 234,
+    "valid_transitions": 718,
+    "infeasible": 116,
+    "invalid_transitions": 510
+  },
+  "feasible_by_fresh_frames": {
+    "0": 132,
+    "2": 35,
+    "1": 67
+  }
+}

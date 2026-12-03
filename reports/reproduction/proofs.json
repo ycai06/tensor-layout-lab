@@ -1,0 +1,295 @@
+{
+  "profile": "proofs",
+  "python": "3.14.4",
+  "z3_solver": "5.4.1.0",
+  "steps": {
+    "libraries_compiled": {
+      "seconds": 16.101,
+      "result": {
+        "Dense": {
+          "sha256": "ea16e62f636ead44117543188904014c7c70a6cd1ceaec657a1da81ee5d820b5",
+          "closed_statements_printed": 2
+        },
+        "BitLinear": {
+          "sha256": "d1e911bdfee5148a4d6bbc9aabe0c4e29ad721f5c1e0fe84519357192aa807c3",
+          "closed_statements_printed": 5
+        },
+        "PtxOwnership": {
+          "sha256": "2953b7228e8460f1aaec8827a4d97f2b66edff3df036da80a517b9eaaa8fd9d7",
+          "closed_statements_printed": 2
+        },
+        "Guarded": {
+          "sha256": "5bccc0ca254188d33ab447f0cdde94718065889eb5ff57e03f9bd076c3830198",
+          "closed_statements_printed": 12
+        },
+        "VectorRows": {
+          "sha256": "0b8bcce82da062cd3d184590976ad08467c87d78211d0aed969c14206b6fac0b",
+          "closed_statements_printed": 3
+        },
+        "Rectangle": {
+          "sha256": "c8249c160b0df3892c570d6f26bc20b292bb7ec8c31366c091371215dfd3a20b",
+          "closed_statements_printed": 3
+        },
+        "PeriodicBounds": {
+          "sha256": "a77df328149dd7e8419332fd003f2d99c22221ad89c50b91b07398d0b4d1ee77",
+          "closed_statements_printed": 2
+        },
+        "Reshape": {
+          "sha256": "3e1d9815837611eb48aa781a21b48a6541f96c23a0688b24ea1ff163cea3e680",
+          "closed_statements_printed": 3
+        },
+        "PtxBounds": {
+          "sha256": "21156def01b72a0ca29aac1bfa6a78762720462fd53d85a232d60f0d027caee3",
+          "closed_statements_printed": 2
+        },
+        "RingOpt": {
+          "sha256": "5290123d0c19748b52f2e0d8b13e95cd9d163660c7b3a0852e84d06208440443",
+          "closed_statements_printed": 5
+        },
+        "CopyEpoch": {
+          "sha256": "9b7ef98fd86e2629439de52d5357cd2bc7b8396e5ae1e94d6a55e06b079acc89",
+          "closed_statements_printed": 3
+        },
+        "Strided": {
+          "sha256": "c65e62271d55d25e31791e968cdf6929e78b1ef88f8523a30f5a673965b83241",
+          "closed_statements_printed": 1
+        },
+        "Paged": {
+          "sha256": "edb705b5a168beae6f8df62ac1608ede89a3a8877d2a422491b989751b8f73f5",
+          "closed_statements_printed": 4
+        },
+        "Routes": {
+          "sha256": "dbdf8bc6d84bf332dc9f02c7108d04b16dd3076cd2aaf3016ebe0a5a4e6a6127",
+          "closed_statements_printed": 2
+        },
+        "PtxTrace": {
+          "sha256": "52c94ba6f0212ae66a1be5214fc5a4037ff588da7305c11b5e3fbb7d72898af1",
+          "closed_statements_printed": 0
+        },
+        "SharedRing": {
+          "sha256": "1b3b0bd92494154c958f7410c0532946e34599e4f1a19d24289e20c49bb53868",
+          "closed_statements_printed": 4
+        },
+        "Piecewise": {
+          "sha256": "21cad0ddf140764c142abf9d1859efb0209753bdf944492fa66fe9b878e15a23",
+          "closed_statements_printed": 4
+        },
+        "Lattice": {
+          "sha256": "3e0d760019a4d0ebb8bbbcf0fdaccd819a1e0c4974e4d34a030d2ae5aae2bb67",
+          "closed_statements_printed": 1
+        },
+        "PlaneMoments": {
+          "sha256": "95d697dd3e0fbcab5aa4a0f749a3a78695cb90534dbc5bd3606f713021c9b8a7",
+          "closed_statements_printed": 1
+        },
+        "PlanePacking": {
+          "sha256": "1b2c5c1305d3521f47480d07d1280ecbf088839da515fa1d8820936d011ae947",
+          "closed_statements_printed": 2
+        },
+        "ConditionalPacking": {
+          "sha256": "f010b54a080203f9bcd3aefa5375e0dc60d06a9cd43bc109e709b03cd2fc9bcb",
+          "closed_statements_printed": 1
+        }
+      }
+    },
+    "archives_compiled": {
+      "seconds": 65.613,
+      "result": {
+        "affine-coq-diagonal/Instance.v": {
+          "sha256": "27c94ef2d3266aca40a8fdfefcbca902d80e5a9ac016c8b29274ca3a89d47b86",
+          "closed_statements_printed": 2
+        },
+        "affine-coq-half-rate/Instance.v": {
+          "sha256": "29f45ccd4d43706f3d89cd60aa99cee577a325ba1d8aedb9719286feac249389",
+          "closed_statements_printed": 1
+        },
+        "affine-coq-invisible/Instance.v": {
+          "sha256": "6a51df324ac11ec57772190bb1982adf52b7f6b129d0b4dd0e4ab26dd12d4b41",
+          "closed_statements_printed": 2
+        },
+        "affine-coq-packed-k/Instance.v": {
+          "sha256": "5fbc204d560c4b38da676ebe817c5254993ba2d0aa4cf92240b2f2fe4a7ed871",
+          "closed_statements_printed": 2
+        },
+        "affine-coq-packed-k-constant/Instance.v": {
+          "sha256": "bd733bb79d2a83382517dd313560c52414a5af264e3fafcd85e698e246c23fbc",
+          "closed_statements_printed": 1
+        },
+        "affine-coq-singleton/Instance.v": {
+          "sha256": "260a319e2b79f43fe7759cd64ac7eaa525ecba0c1556152b626c2f367faf89a4",
+          "closed_statements_printed": 2
+        },
+        "affine-coq-suppressed-xor/Instance.v": {
+          "sha256": "f9187e27b465d1fd0e57cee393fae27a2ade9e907f6a6adc15113d4c77e7834c",
+          "closed_statements_printed": 2
+        },
+        "affine-coq-unmasked-step/Instance.v": {
+          "sha256": "171af31d8ecc4131aab972738f2ad1b1c79cdeacdda84b28b8a8ac27ae610e6a",
+          "closed_statements_printed": 1
+        },
+        "conditional-coq-square/Instance.v": {
+          "sha256": "522f4bf7ac51bbc7b8a83efbc74e29ebceec84085d71ba18a312a5069f248ba2",
+          "closed_statements_printed": 2
+        },
+        "cute-xor5-coq/Instance.v": {
+          "sha256": "c5274a64073f79d543bd47c9b047785153a9af93062cf18214a534755871c25d",
+          "closed_statements_printed": 3
+        },
+        "dense-six-coq/Instance.v": {
+          "sha256": "4cb1371fd491c83014e56f8a99dac717daef8e7a96a4c155aa2b87968128bb8d",
+          "closed_statements_printed": 2
+        },
+        "guard-bounds-mask/Instance.v": {
+          "sha256": "90f8043dcdb5ebbecfaff3d4c90873f9e220eb08505b0e83925fa7cc2eaa0863",
+          "closed_statements_printed": 1
+        },
+        "guard-bounds-packed/Instance.v": {
+          "sha256": "394ae85a3597f8ab05bdaa772c6507b73098a14828c9337a1f25e09b4d98a62f",
+          "closed_statements_printed": 2
+        },
+        "guarded-causal-after/Instance.v": {
+          "sha256": "9072d056df2ebc747bdbb1598f1fa4c84c4e9753f5f0a7fb8d8bc47a79234dae",
+          "closed_statements_printed": 2
+        },
+        "guarded-causal-before/Instance.v": {
+          "sha256": "04a5031afe3fe4be9b6c29939e0a7db6b71b75647d746b615c797bf00abb52ff",
+          "closed_statements_printed": 2
+        },
+        "guarded-chain-coq/Instance.v": {
+          "sha256": "43dde0f927997db10fb59ff96a2c8f327b0824f96d6f1ab26cb05937b33c3545",
+          "closed_statements_printed": 2
+        },
+        "guarded-chain-sampled/Instance.v": {
+          "sha256": "9ffc83a24dfd96e188545020346a69e1ffecab5271cba213b649e31fe0b622db",
+          "closed_statements_printed": 2
+        },
+        "guarded-qkv/Instance.v": {
+          "sha256": "d904f89ba999c563039c37ce08b43d104b26082e9384a121948d29f6569942e3",
+          "closed_statements_printed": 2
+        },
+        "guarded-random/Instance.v": {
+          "sha256": "87f7f3e0322a717e6b09502bcbbba34ab6d7ebfbf4c8218a84b9888221a4d48c",
+          "closed_statements_printed": 0
+        },
+        "guardpair-causal/Instance.v": {
+          "sha256": "b562fb46ace030620912df5b3458d80a12ac46f68588de364d55da7fdfebfde7",
+          "closed_statements_printed": 3
+        },
+        "guardpair-qkv/Instance.v": {
+          "sha256": "2da80216d7738ca8b56d60d75ad118d8eba1a263394c2e0bdd970c6ac83dbcaf",
+          "closed_statements_printed": 3
+        },
+        "interleaved-coq/Instance.v": {
+          "sha256": "acd4b25e37b60de9730ad5115732ab5b24f51f25ab9ad9b3dbbb9742057af66a",
+          "closed_statements_printed": 2
+        },
+        "modular-guard-bounds-coq/Instance.v": {
+          "sha256": "2dc392f8b02ed2e67b6e4803e5740b5602155f864634f084e5adf184caf909af",
+          "closed_statements_printed": 5
+        },
+        "moments-coq-thirteen/Instance.v": {
+          "sha256": "ea2a87d5527b67d29d0e9033f9fcfe8359db3fa434d4dda6f2f0f77b9c2915e9",
+          "closed_statements_printed": 1
+        },
+        "packing-coq-fifteen/Instance.v": {
+          "sha256": "1a07edecb983b59268a0e5e918d07cb5cd99c79e2eb6041d762c9c6cbbebc33c",
+          "closed_statements_printed": 1
+        },
+        "padded-flipped-coq/Instance.v": {
+          "sha256": "660034d7feec0e7cebc9d1703a6295cc9cabca5a9c091c2826251412d64813dd",
+          "closed_statements_printed": 2
+        },
+        "ptx/coq-column_halo/Instance.v": {
+          "sha256": "1cbed70fc500009a3c6b3225b745ad9873df1b84ba7734c3cb6dd3d0a6a41bed",
+          "closed_statements_printed": 2
+        },
+        "ptx/coq-copy_quads/Instance.v": {
+          "sha256": "0ee4db4f5c18efcf37ea6f72d93dd8484de34a0fdc37cec58395541eb32dae35",
+          "closed_statements_printed": 2
+        },
+        "ptx/coq-transpose_causal/Instance.v": {
+          "sha256": "b2a1278b62c520e91ab62782e02fb1c795bda923787bfa31d49930758fb8bfad",
+          "closed_statements_printed": 2
+        },
+        "ptx/coq-xor_gather/Instance.v": {
+          "sha256": "6fc84f724071f488ffe7b3149b8f778eea8a75a09ee58f3de300aed47e92a005",
+          "closed_statements_printed": 2
+        },
+        "ptx/evidence/row-lemma/Instance.v": {
+          "sha256": "21156def01b72a0ca29aac1bfa6a78762720462fd53d85a232d60f0d027caee3",
+          "closed_statements_printed": 2
+        },
+        "ptx/ownership/row-ownership/Instance.v": {
+          "sha256": "2953b7228e8460f1aaec8827a4d97f2b66edff3df036da80a517b9eaaa8fd9d7",
+          "closed_statements_printed": 2
+        },
+        "qkv-attained-coq/Instance.v": {
+          "sha256": "f127912fa4d82f413fb15b1e016d02882b9562887d22a71f49e4be8dacee9b67",
+          "closed_statements_printed": 1
+        },
+        "qkv-polynomial-coq/Instance.v": {
+          "sha256": "1bd5b8089229bdcba11138c572b3f94e40188469c1ee06fc273bb11277d93a5e",
+          "closed_statements_printed": 1
+        },
+        "qkv-tight-coq/Instance.v": {
+          "sha256": "239014551b485f92be9caa7eabad3866c9760bc8d4fae165184ee74273a7cffc",
+          "closed_statements_printed": 3
+        },
+        "replicated-bit-coq/Instance.v": {
+          "sha256": "fe86e0483906d7b1739b45d5355b50719750bd980e0b48706ab78e848fcacdf3",
+          "closed_statements_printed": 3
+        },
+        "reshape-coq-degenerate/Instance.v": {
+          "sha256": "613508b14e5da0acfc043da2dd507d09f4a01b1c77885d093774fd5aef90c30e",
+          "closed_statements_printed": 1
+        },
+        "reshape-coq-impossible/Instance.v": {
+          "sha256": "125821bd8657665c822f527fed0e99eb7b96cf2dfd02f5d3b190f53b3bd22500",
+          "closed_statements_printed": 1
+        },
+        "reshape-coq-product/Instance.v": {
+          "sha256": "3e69670675eb4b9177d1e5d6e5a4315a00ff55ea5150953643545bbaf60dcfd0",
+          "closed_statements_printed": 1
+        },
+        "reshape-coq-qkv/Instance.v": {
+          "sha256": "35fd0f65e9c886e142809fd0e19877724a72957241cfb7fd943d276cd71d90c9",
+          "closed_statements_printed": 1
+        },
+        "residue-pitch-coq/Instance.v": {
+          "sha256": "692091df735a11cfe77b68048287890e3470bc47f1ffe48b86c347dd7cdddc7d",
+          "closed_statements_printed": 2
+        },
+        "route-lane-warp-coq/Instance.v": {
+          "sha256": "21f8324299e11fe26616631991840a910905f1aba9c731e8aa0271cb1cd262e1",
+          "closed_statements_printed": 3
+        },
+        "route-replica-selection-coq/Instance.v": {
+          "sha256": "03291e9069821f51d335a6de75701703be9d96336c8e2666d5b73114e007b9f3",
+          "closed_statements_printed": 1
+        },
+        "shared/ring/RingOpt/Instance.v": {
+          "sha256": "5290123d0c19748b52f2e0d8b13e95cd9d163660c7b3a0852e84d06208440443",
+          "closed_statements_printed": 5
+        },
+        "shared/ring/SharedRing/Instance.v": {
+          "sha256": "1b3b0bd92494154c958f7410c0532946e34599e4f1a19d24289e20c49bb53868",
+          "closed_statements_printed": 4
+        },
+        "two-pitches-coq/Instance.v": {
+          "sha256": "d4dc52d5896b3d92757ddf5d5b6d1e688913eca8ce28c89fc29544be4ae18589",
+          "closed_statements_printed": 1
+        }
+      }
+    },
+    "kernel_checked": {
+      "seconds": 38.232,
+      "result": {
+        "libraries": 21,
+        "archives": 46,
+        "coq": "The Coq Proof Assistant, version 8.20.1\ncompiled with OCaml 5.4.0"
+      }
+    }
+  },
+  "status": "passed",
+  "seconds": 119.948
+}

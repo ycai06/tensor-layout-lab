@@ -1,0 +1,38 @@
+{
+  "check": "affine_fit",
+  "layout": {
+    "shape": [
+      "N",
+      8
+    ],
+    "ops": [
+      {
+        "op": "swizzle",
+        "axis": 1,
+        "source": 0,
+        "bits": 2
+      },
+      {
+        "op": "mask",
+        "predicate": [
+          "=",
+          [
+            "mod",
+            [
+              "idx",
+              0
+            ],
+            4
+          ],
+          0
+        ]
+      }
+    ]
+  },
+  "parameters": {
+    "N": [
+      1,
+      null
+    ]
+  }
+}

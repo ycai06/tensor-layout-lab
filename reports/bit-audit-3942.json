@@ -1,0 +1,28 @@
+{
+  "seed": 3942,
+  "enumerated_cases": 1280,
+  "enumerated_offsets": 40800,
+  "warp_histograms": 160,
+  "large_certificate_checks": [
+    {
+      "input_bits": 64,
+      "output_bits": 128,
+      "rank": 64
+    },
+    {
+      "input_bits": 128,
+      "output_bits": 64,
+      "rank": 64
+    },
+    {
+      "input_bits": 128,
+      "output_bits": 128,
+      "rank": 127
+    },
+    {
+      "input_bits": 191,
+      "output_bits": 193,
+      "rank": 190
+    }
+  ]
+}

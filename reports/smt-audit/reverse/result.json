@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "z3_solver": "5.4.1.0",
+  "timeout_ms": 2000,
+  "status": "proved",
+  "reason": "in_bounds",
+  "witness": null,
+  "queries": [
+    {
+      "name": "well_formed",
+      "expected": "unsat"
+    },
+    {
+      "name": "in_bounds",
+      "expected": "unsat"
+    }
+  ]
+}

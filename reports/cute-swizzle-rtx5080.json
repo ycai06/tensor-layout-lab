@@ -1,0 +1,107 @@
+{
+  "cutlass_commit": "b18df7d206c53394bcdbd71dca917fed0842e684",
+  "header_sha256": "b2a7a78d24f812490cf728bbe33f5243790afe7695ec903d0177cc0d4237b2b8",
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "flags": [
+    "-std=c++17",
+    "-O2",
+    "-arch=sm_120",
+    "-ccbin",
+    "/usr/bin/g++",
+    "--expt-relaxed-constexpr"
+  ],
+  "checked_offsets": 6912,
+  "cases": [
+    {
+      "parameters": [
+        5,
+        0,
+        5
+      ],
+      "n": 2048,
+      "rank": 11,
+      "device_output_sha256": "6180306a6c0cf6c6d6606d7ab8389fe39eb170b401817f3682124cb11275b866",
+      "column_read": {
+        "word_rank": 5,
+        "bank_rank": 5,
+        "distinct_words": 32,
+        "active_banks": 32,
+        "distinct_words_per_active_bank": 1
+      }
+    },
+    {
+      "parameters": [
+        5,
+        0,
+        -5
+      ],
+      "n": 2048,
+      "rank": 11,
+      "device_output_sha256": "3f2b3b302861d0445007977e5baed766604f4d8fe3028337961a6cc94270affc",
+      "column_read": {
+        "word_rank": 5,
+        "bank_rank": 0,
+        "distinct_words": 32,
+        "active_banks": 1,
+        "distinct_words_per_active_bank": 32
+      }
+    },
+    {
+      "parameters": [
+        2,
+        1,
+        4
+      ],
+      "n": 512,
+      "rank": 9,
+      "device_output_sha256": "cb32287f586e70dcb3191fb013ba550dc9086c09104049796a963ccccd833582"
+    },
+    {
+      "parameters": [
+        2,
+        1,
+        -4
+      ],
+      "n": 512,
+      "rank": 9,
+      "device_output_sha256": "4899bf703765ff96728ddada1f763025cb4f34b97ace6d61e0d2374cbb3339b7"
+    },
+    {
+      "parameters": [
+        3,
+        2,
+        3
+      ],
+      "n": 1024,
+      "rank": 10,
+      "device_output_sha256": "aa703f331f9fa3e1bfea7b9dfb61844bd2c9527463c01eb2b4fc9c1db58812bf",
+      "column_read": {
+        "word_rank": 5,
+        "bank_rank": 3,
+        "distinct_words": 32,
+        "active_banks": 8,
+        "distinct_words_per_active_bank": 4
+      }
+    },
+    {
+      "parameters": [
+        1,
+        4,
+        -2
+      ],
+      "n": 512,
+      "rank": 9,
+      "device_output_sha256": "145625ee669b315c0e57bba638b2eb017c92926156004c3b4add5df12a2d7efb"
+    },
+    {
+      "parameters": [
+        0,
+        2,
+        0
+      ],
+      "n": 256,
+      "rank": 8,
+      "device_output_sha256": "8808405eec6fbe306fe3369f88daed79dd5613ddbb5e801f632b01d6218c5f08"
+    }
+  ]
+}

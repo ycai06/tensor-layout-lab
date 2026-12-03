@@ -1,0 +1,12 @@
+{
+  "ordered_coordinates": [
+    "p_N",
+    "p_Pitch",
+    "out0",
+    "left0",
+    "right0"
+  ],
+  "paired_domain": "{ [par_N, par_Pitch, c0, c0' = c0, c0'' = c0] : par_N > 0 and 2 + par_N <= par_Pitch <= 3 + par_N and 0 <= c0 < par_N }",
+  "obligations": 1,
+  "scope": "address equality on translated common live roots"
+}

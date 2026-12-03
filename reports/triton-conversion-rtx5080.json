@@ -1,0 +1,560 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "triton": "3.6.0",
+  "cases": [
+    {
+      "case": "same",
+      "shape": [
+        16,
+        64
+      ],
+      "slots_verified": 1024,
+      "source": {
+        "shape": [
+          16,
+          64
+        ],
+        "widths": [
+          3,
+          5,
+          2,
+          0
+        ],
+        "logical": {
+          "output_bits": 10,
+          "columns": [
+            1,
+            32,
+            512,
+            2,
+            4,
+            8,
+            64,
+            128,
+            16,
+            256
+          ],
+          "offset": 0
+        }
+      },
+      "destination": {
+        "shape": [
+          16,
+          64
+        ],
+        "widths": [
+          3,
+          5,
+          2,
+          0
+        ],
+        "logical": {
+          "output_bits": 10,
+          "columns": [
+            1,
+            32,
+            512,
+            2,
+            4,
+            8,
+            64,
+            128,
+            16,
+            256
+          ],
+          "offset": 0
+        }
+      },
+      "routing_certificate": {
+        "minimum_scope": "thread",
+        "attempts": [
+          {
+            "scope": "thread",
+            "route": {
+              "output_bits": 10,
+              "columns": [
+                1,
+                2,
+                4,
+                8,
+                16,
+                32,
+                64,
+                128,
+                256,
+                512
+              ],
+              "offset": 0
+            }
+          }
+        ]
+      },
+      "ptx_communication_opcodes": {},
+      "ptx_sha256": "1213ad206047f06b7a3c85c5a2b13b5fe454375793fcba63eb5c305340693071"
+    },
+    {
+      "case": "register-swap",
+      "shape": [
+        16,
+        64
+      ],
+      "slots_verified": 1024,
+      "source": {
+        "shape": [
+          16,
+          64
+        ],
+        "widths": [
+          3,
+          5,
+          2,
+          0
+        ],
+        "logical": {
+          "output_bits": 10,
+          "columns": [
+            1,
+            32,
+            512,
+            2,
+            4,
+            8,
+            64,
+            128,
+            16,
+            256
+          ],
+          "offset": 0
+        }
+      },
+      "destination": {
+        "shape": [
+          16,
+          64
+        ],
+        "widths": [
+          3,
+          5,
+          2,
+          0
+        ],
+        "logical": {
+          "output_bits": 10,
+          "columns": [
+            32,
+            1,
+            512,
+            2,
+            4,
+            8,
+            64,
+            128,
+            16,
+            256
+          ],
+          "offset": 0
+        }
+      },
+      "routing_certificate": {
+        "minimum_scope": "thread",
+        "attempts": [
+          {
+            "scope": "thread",
+            "route": {
+              "output_bits": 10,
+              "columns": [
+                2,
+                1,
+                4,
+                8,
+                16,
+                32,
+                64,
+                128,
+                256,
+                512
+              ],
+              "offset": 0
+            }
+          }
+        ]
+      },
+      "ptx_communication_opcodes": {},
+      "ptx_sha256": "b8f4edf013193951e5b919de6e9c643e2a6434bf2cc0ab5623b5f0b090bca218"
+    },
+    {
+      "case": "lane-swap",
+      "shape": [
+        16,
+        64
+      ],
+      "slots_verified": 1024,
+      "source": {
+        "shape": [
+          16,
+          64
+        ],
+        "widths": [
+          3,
+          5,
+          2,
+          0
+        ],
+        "logical": {
+          "output_bits": 10,
+          "columns": [
+            1,
+            32,
+            512,
+            2,
+            4,
+            8,
+            64,
+            128,
+            16,
+            256
+          ],
+          "offset": 0
+        }
+      },
+      "destination": {
+        "shape": [
+          16,
+          64
+        ],
+        "widths": [
+          3,
+          5,
+          2,
+          0
+        ],
+        "logical": {
+          "output_bits": 10,
+          "columns": [
+            1,
+            32,
+            512,
+            4,
+            2,
+            8,
+            64,
+            128,
+            16,
+            256
+          ],
+          "offset": 0
+        }
+      },
+      "routing_certificate": {
+        "minimum_scope": "warp",
+        "attempts": [
+          {
+            "scope": "thread",
+            "destination": 8,
+            "joint_target": 1028,
+            "annihilator": 1026
+          },
+          {
+            "scope": "warp",
+            "route": {
+              "output_bits": 10,
+              "columns": [
+                1,
+                2,
+                4,
+                16,
+                8,
+                32,
+                64,
+                128,
+                256,
+                512
+              ],
+              "offset": 0
+            }
+          }
+        ]
+      },
+      "ptx_communication_opcodes": {
+        "shfl.sync.idx.b32": 8
+      },
+      "ptx_sha256": "bfa539035940b22dc49ca2c60c08c713e555c1487a75bf077b204f8ec6146548"
+    },
+    {
+      "case": "lane-warp-swap",
+      "shape": [
+        16,
+        64
+      ],
+      "slots_verified": 1024,
+      "source": {
+        "shape": [
+          16,
+          64
+        ],
+        "widths": [
+          3,
+          5,
+          2,
+          0
+        ],
+        "logical": {
+          "output_bits": 10,
+          "columns": [
+            1,
+            32,
+            512,
+            2,
+            4,
+            8,
+            64,
+            128,
+            16,
+            256
+          ],
+          "offset": 0
+        }
+      },
+      "destination": {
+        "shape": [
+          16,
+          64
+        ],
+        "widths": [
+          3,
+          5,
+          2,
+          0
+        ],
+        "logical": {
+          "output_bits": 10,
+          "columns": [
+            1,
+            32,
+            512,
+            16,
+            4,
+            8,
+            64,
+            128,
+            2,
+            256
+          ],
+          "offset": 0
+        }
+      },
+      "routing_certificate": {
+        "minimum_scope": "cta",
+        "attempts": [
+          {
+            "scope": "thread",
+            "destination": 8,
+            "joint_target": 1040,
+            "annihilator": 1026
+          },
+          {
+            "scope": "warp",
+            "destination": 8,
+            "joint_target": 16,
+            "annihilator": 1040
+          },
+          {
+            "scope": "cta",
+            "route": {
+              "output_bits": 10,
+              "columns": [
+                1,
+                2,
+                4,
+                256,
+                16,
+                32,
+                64,
+                128,
+                8,
+                512
+              ],
+              "offset": 0
+            }
+          }
+        ]
+      },
+      "ptx_communication_opcodes": {
+        "bar.sync": 3,
+        "ld.shared.v4.b32": 2,
+        "st.shared.v4.b32": 2
+      },
+      "ptx_sha256": "43d80f95f29110dcf11e5b88d4bdea6d556c6f5dde6a6cddb9b936f8920a0881"
+    },
+    {
+      "case": "replicated-owners",
+      "shape": [
+        1,
+        2
+      ],
+      "slots_verified": 256,
+      "source": {
+        "shape": [
+          1,
+          2
+        ],
+        "widths": [
+          1,
+          5,
+          2,
+          0
+        ],
+        "logical": {
+          "output_bits": 1,
+          "columns": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "offset": 0
+        }
+      },
+      "destination": {
+        "shape": [
+          1,
+          2
+        ],
+        "widths": [
+          1,
+          5,
+          2,
+          0
+        ],
+        "logical": {
+          "output_bits": 1,
+          "columns": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "offset": 0
+        }
+      },
+      "routing_certificate": {
+        "minimum_scope": "thread",
+        "attempts": [
+          {
+            "scope": "thread",
+            "route": {
+              "output_bits": 8,
+              "columns": [
+                1,
+                2,
+                4,
+                8,
+                16,
+                32,
+                64,
+                128
+              ],
+              "offset": 0
+            }
+          }
+        ]
+      },
+      "ptx_communication_opcodes": {},
+      "ptx_sha256": "d154013bb965dfcb306c0ba1bd1e99a22cdfa9b4d5d982830b7c2ea4259d013e"
+    },
+    {
+      "case": "replica-selection",
+      "shape": [
+        1,
+        2
+      ],
+      "slots_verified": 256,
+      "source": {
+        "shape": [
+          1,
+          2
+        ],
+        "widths": [
+          1,
+          5,
+          2,
+          0
+        ],
+        "logical": {
+          "output_bits": 1,
+          "columns": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "offset": 0
+        }
+      },
+      "destination": {
+        "shape": [
+          1,
+          2
+        ],
+        "widths": [
+          1,
+          5,
+          2,
+          0
+        ],
+        "logical": {
+          "output_bits": 1,
+          "columns": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "offset": 0
+        }
+      },
+      "routing_certificate": {
+        "minimum_scope": "thread",
+        "attempts": [
+          {
+            "scope": "thread",
+            "route": {
+              "output_bits": 8,
+              "columns": [
+                0,
+                3,
+                4,
+                8,
+                16,
+                32,
+                64,
+                128
+              ],
+              "offset": 0
+            }
+          }
+        ]
+      },
+      "ptx_communication_opcodes": {
+        "shfl.sync.bfly.b32": 1
+      },
+      "ptx_sha256": "c6e5d579d8d67d4cd8ac615fc6fb83319c42ce81a88329c8d22f495c5aa06c36"
+    }
+  ]
+}

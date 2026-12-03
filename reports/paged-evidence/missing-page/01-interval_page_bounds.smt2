@@ -1,0 +1,18 @@
+; benchmark generated from python API
+(set-info :status unknown)
+(assert
+ (let (($x210 (or (< 2 0) (>= 2 5))))
+(let ((?x762 (- (* 0 4) 0)))
+(let ((?x52 (- 5 ?x762)))
+(let ((?x580 (ite (<= 4 ?x52) 4 ?x52)))
+(let ((?x50 (- 5 1)))
+(let ((?x35 (- ?x50 ?x762)))
+(let ((?x751 (ite (<= ?x35 0) 0 ?x35)))
+(let (($x393 (and (< ?x751 ?x580) $x210)))
+(let ((?x23 (ite (<= 4 ?x35) 4 ?x35)))
+(let ((?x81 (- 0 ?x762)))
+(let ((?x327 (ite (<= ?x81 0) 0 ?x81)))
+(let (($x601 (and (< ?x327 ?x23) $x210)))
+(let (($x506 (and (> 5 0) (> 5 (- (* 4 1) 0)))))
+(or $x506 $x601 $x393)))))))))))))))
+(check-sat)

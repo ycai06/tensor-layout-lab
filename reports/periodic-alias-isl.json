@@ -1,0 +1,28 @@
+{
+  "seed": 229457,
+  "cases": 360,
+  "islpy": "2026.2.2",
+  "isl_max_operations": 150000,
+  "huge_boundary_cases": {
+    "tight": {
+      "confirmed_alias": 1
+    },
+    "one_row_short": {
+      "confirmed_injective": 1
+    }
+  },
+  "families": {
+    "large_periods": {
+      "confirmed_alias": 95,
+      "confirmed_injective": 25
+    },
+    "large_strides": {
+      "confirmed_alias": 76,
+      "confirmed_injective": 44
+    },
+    "uneven_edges": {
+      "confirmed_injective": 111,
+      "confirmed_alias": 9
+    }
+  }
+}

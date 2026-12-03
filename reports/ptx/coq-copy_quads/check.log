@@ -1,0 +1,21 @@
+$ coqc -Q . LayoutLab Guarded.v
+Closed under the global context
+Closed under the global context
+Closed under the global context
+Closed under the global context
+Closed under the global context
+Closed under the global context
+Closed under the global context
+Closed under the global context
+Closed under the global context
+Closed under the global context
+Closed under the global context
+Closed under the global context
+
+$ coqc -Q . LayoutLab PtxTrace.v
+
+$ coqc -Q . LayoutLab Instance.v
+Closed under the global context
+Closed under the global context
+
+$ coqchk -silent -Q . LayoutLab LayoutLab.Instance

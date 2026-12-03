@@ -1,0 +1,268 @@
+{
+  "islpy": "2026.2.2",
+  "seed": 120303,
+  "random_chains": 500,
+  "concrete": [
+    {
+      "check": "equivalent",
+      "status": "proved",
+      "count": 53
+    },
+    {
+      "check": "equivalent",
+      "status": "refuted",
+      "count": 447
+    },
+    {
+      "check": "in_bounds",
+      "status": "proved",
+      "count": 185
+    },
+    {
+      "check": "in_bounds",
+      "status": "refuted",
+      "count": 315
+    },
+    {
+      "check": "injective",
+      "status": "proved",
+      "count": 342
+    },
+    {
+      "check": "injective",
+      "status": "refuted",
+      "count": 158
+    }
+  ],
+  "concrete_witnesses_replayed": 920,
+  "concrete_seconds": 3.4439123569991352,
+  "reverse_timeout_ms": 500,
+  "symbolic": [
+    {
+      "example": "causal-tiled",
+      "forward": {
+        "status": "proved",
+        "reason": "equivalent via common dense root",
+        "property": "equivalent"
+      },
+      "reverse": "proved",
+      "forward_seconds": 0.0038656930009892676
+    },
+    {
+      "example": "causal-top-left",
+      "forward": {
+        "status": "refuted",
+        "reason": "mask mismatch",
+        "witness": {
+          "parameters": {
+            "Q": 1,
+            "K": 16
+          },
+          "first": {
+            "index": [
+              0,
+              0,
+              0,
+              15
+            ],
+            "read": {
+              "storage": "scores",
+              "element": 15
+            }
+          },
+          "second": {
+            "index": [
+              0,
+              0,
+              0,
+              15
+            ],
+            "read": null
+          }
+        },
+        "property": "equivalent"
+      },
+      "reverse": "refuted",
+      "forward_seconds": 0.003786818000662606
+    },
+    {
+      "example": "dense-six",
+      "forward": {
+        "status": "proved",
+        "reason": "injective",
+        "property": "injective"
+      },
+      "reverse": "unknown",
+      "forward_seconds": 0.0013682409989996813
+    },
+    {
+      "example": "interleaved-strides",
+      "forward": {
+        "status": "proved",
+        "reason": "injective",
+        "property": "injective"
+      },
+      "reverse": "proved",
+      "forward_seconds": 0.0007536510001955321
+    },
+    {
+      "example": "padded-flipped",
+      "forward": {
+        "status": "proved",
+        "reason": "distinct root addresses",
+        "axis_order": [
+          0,
+          1,
+          2
+        ],
+        "pieces": {
+          "positive gap": 1,
+          "affine factors": 1
+        },
+        "property": "injective"
+      },
+      "reverse": "proved",
+      "forward_seconds": 0.004040578000058304
+    },
+    {
+      "example": "qkv-correct",
+      "forward": {
+        "status": "proved",
+        "reason": "address polynomial identity over live roots",
+        "property": "equivalent"
+      },
+      "reverse": "proved",
+      "forward_seconds": 0.0023394700001517776
+    },
+    {
+      "example": "qkv-missing-three",
+      "forward": {
+        "status": "refuted",
+        "reason": "address mismatch",
+        "witness": {
+          "parameters": {
+            "B": 1,
+            "T": 2
+          },
+          "first": {
+            "index": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "read": {
+              "storage": "packed",
+              "element": 512
+            }
+          },
+          "second": {
+            "index": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "read": {
+              "storage": "packed",
+              "element": 256
+            }
+          }
+        },
+        "property": "equivalent"
+      },
+      "reverse": "refuted",
+      "forward_seconds": 0.0024376250003115274
+    },
+    {
+      "example": "qkv-tight",
+      "forward": {
+        "status": "proved",
+        "reason": "polynomial bounds on live roots",
+        "property": "in_bounds"
+      },
+      "reverse": "proved",
+      "forward_seconds": 0.004129102000661078
+    },
+    {
+      "example": "qkv-unique",
+      "forward": {
+        "status": "proved",
+        "reason": "injective",
+        "property": "injective"
+      },
+      "reverse": "proved",
+      "forward_seconds": 0.00157785299961688
+    },
+    {
+      "example": "qkv-within-packed",
+      "forward": {
+        "status": "proved",
+        "reason": "polynomial bounds on live roots",
+        "property": "in_bounds"
+      },
+      "reverse": "proved",
+      "forward_seconds": 0.0040609239986224566
+    },
+    {
+      "example": "residue-pitch",
+      "forward": {
+        "status": "proved",
+        "reason": "distinct root addresses",
+        "axis_order": [
+          0,
+          1
+        ],
+        "pieces": {
+          "residues mod 4": 1,
+          "affine factors": 1
+        },
+        "property": "injective"
+      },
+      "reverse": "proved",
+      "forward_seconds": 0.000802708000264829
+    },
+    {
+      "example": "tail-lane",
+      "forward": {
+        "status": "refuted",
+        "reason": "mask mismatch",
+        "witness": {
+          "parameters": {
+            "N": 1
+          },
+          "first": {
+            "index": [
+              0,
+              0
+            ],
+            "read": {
+              "storage": "tensor",
+              "element": 0
+            }
+          },
+          "second": {
+            "index": [
+              0,
+              0
+            ],
+            "read": null
+          }
+        },
+        "property": "equivalent"
+      },
+      "reverse": "refuted",
+      "forward_seconds": 0.0012474989998736419
+    },
+    {
+      "example": "two-pitches",
+      "forward": {
+        "status": "proved",
+        "reason": "address polynomial identity over live roots",
+        "property": "equivalent"
+      },
+      "reverse": "proved",
+      "forward_seconds": 0.0009657110003900016
+    }
+  ]
+}

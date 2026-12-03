@@ -1,0 +1,53 @@
+{
+  "profile": "solvers",
+  "python": "3.14.4",
+  "z3_solver": "5.4.1.0",
+  "steps": {
+    "cvc5": {
+      "seconds": 0.011,
+      "result": "This is cvc5 version 1.3.2"
+    },
+    "generic_evidence": {
+      "seconds": 1.079,
+      "result": {
+        "archives": 29,
+        "verdicts": {
+          "refuted": 12,
+          "invalid": 3,
+          "proved": 14
+        },
+        "query_outcomes": {
+          "unsat": 67,
+          "sat": 18
+        }
+      }
+    },
+    "affine_evidence": {
+      "seconds": 0.436,
+      "result": {
+        "cases": {
+          "impossible": 3,
+          "proved": 5
+        },
+        "queries": {
+          "unsat": 13,
+          "sat": 24
+        }
+      }
+    },
+    "piecewise_evidence": {
+      "seconds": 2.336,
+      "result": {
+        "cases": {
+          "optimal": 9,
+          "impossible": 1
+        },
+        "queries": {
+          "unsat": 180
+        }
+      }
+    }
+  },
+  "status": "passed",
+  "seconds": 3.862
+}

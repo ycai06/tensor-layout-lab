@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "z3_solver": "5.4.1.0",
+  "timeout_ms": 2000,
+  "status": "invalid",
+  "reason": "parameter constraints admit no instance",
+  "witness": null,
+  "queries": [
+    {
+      "name": "domain_nonempty",
+      "expected": "unsat"
+    }
+  ]
+}

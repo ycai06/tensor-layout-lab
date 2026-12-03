@@ -1,0 +1,65 @@
+{
+  "capacity_words": 2,
+  "threads": [
+    [
+      [
+        "async",
+        0,
+        [
+          7
+        ]
+      ],
+      [
+        "commit"
+      ],
+      [
+        "barrier",
+        "ready"
+      ],
+      [
+        "read",
+        1,
+        [
+          9
+        ]
+      ],
+      [
+        "wait",
+        0
+      ]
+    ],
+    [
+      [
+        "async",
+        1,
+        [
+          9
+        ]
+      ],
+      [
+        "commit"
+      ],
+      [
+        "barrier",
+        "ready"
+      ],
+      [
+        "read",
+        0,
+        [
+          7
+        ]
+      ],
+      [
+        "wait",
+        0
+      ]
+    ]
+  ],
+  "barriers": {
+    "ready": [
+      0,
+      1
+    ]
+  }
+}

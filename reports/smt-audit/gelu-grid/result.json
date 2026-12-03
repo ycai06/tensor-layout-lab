@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "z3_solver": "5.4.1.0",
+  "timeout_ms": 2000,
+  "status": "proved",
+  "reason": "defined execution and matching live element offsets",
+  "witness": null,
+  "queries": [
+    {
+      "name": "well_formed",
+      "expected": "unsat"
+    },
+    {
+      "name": "defined_geometry",
+      "expected": "unsat"
+    },
+    {
+      "name": "iteration_shape",
+      "expected": "unsat"
+    },
+    {
+      "name": "defined_execution",
+      "expected": "unsat"
+    },
+    {
+      "name": "lowering",
+      "expected": "unsat"
+    }
+  ]
+}

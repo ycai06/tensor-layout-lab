@@ -1,0 +1,331 @@
+{
+  "profile": "regenerate",
+  "python": "3.14.4",
+  "z3_solver": "5.4.1.0",
+  "steps": {
+    "affine-coq-diagonal": {
+      "seconds": 9.205,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "affine-coq-half-rate": {
+      "seconds": 9.346,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "affine-coq-invisible": {
+      "seconds": 9.382,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "affine-coq-packed-k": {
+      "seconds": 9.553,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "affine-coq-packed-k-constant": {
+      "seconds": 9.443,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "affine-coq-singleton": {
+      "seconds": 9.176,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "affine-coq-suppressed-xor": {
+      "seconds": 9.537,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "affine-coq-unmasked-step": {
+      "seconds": 9.536,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "conditional-coq-square": {
+      "seconds": 41.324,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "cute-xor5-coq": {
+      "seconds": 9.47,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "dense-six-coq": {
+      "seconds": 8.696,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "guard-bounds-mask": {
+      "seconds": 10.193,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "guard-bounds-packed": {
+      "seconds": 9.572,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "guarded-causal-after": {
+      "seconds": 9.599,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "guarded-causal-before": {
+      "seconds": 9.859,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "guarded-chain-coq": {
+      "seconds": 10.149,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "guarded-chain-sampled": {
+      "seconds": 10.17,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "guarded-qkv": {
+      "seconds": 10.189,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "guarded-random": {
+      "seconds": 13.22,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "guardpair-causal": {
+      "seconds": 10.106,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "guardpair-qkv": {
+      "seconds": 9.961,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "interleaved-coq": {
+      "seconds": 9.971,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "modular-guard-bounds-coq": {
+      "seconds": 9.797,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "moments-coq-thirteen": {
+      "seconds": 12.441,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "packing-coq-fifteen": {
+      "seconds": 36.242,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "padded-flipped-coq": {
+      "seconds": 9.248,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "ptx/coq-column_halo": {
+      "seconds": 10.478,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "ptx/coq-copy_quads": {
+      "seconds": 10.683,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "ptx/coq-transpose_causal": {
+      "seconds": 10.067,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "ptx/coq-xor_gather": {
+      "seconds": 10.007,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "ptx/evidence/row-lemma": {
+      "seconds": 8.195,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "ptx/ownership/row-ownership": {
+      "seconds": 8.273,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "qkv-attained-coq": {
+      "seconds": 8.163,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "qkv-polynomial-coq": {
+      "seconds": 9.116,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "qkv-tight-coq": {
+      "seconds": 9.293,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "replicated-bit-coq": {
+      "seconds": 9.093,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "reshape-coq-degenerate": {
+      "seconds": 8.699,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "reshape-coq-impossible": {
+      "seconds": 8.912,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "reshape-coq-product": {
+      "seconds": 8.956,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "reshape-coq-qkv": {
+      "seconds": 9.466,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "residue-pitch-coq": {
+      "seconds": 9.84,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "route-lane-warp-coq": {
+      "seconds": 10.722,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "route-replica-selection-coq": {
+      "seconds": 10.266,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "shared/ring/RingOpt": {
+      "seconds": 9.11,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "shared/ring/SharedRing": {
+      "seconds": 10.854,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    },
+    "two-pitches-coq": {
+      "seconds": 9.325,
+      "result": {
+        "regenerated": true,
+        "kernel_checked": true
+      }
+    }
+  },
+  "status": "passed",
+  "seconds": 504.9
+}

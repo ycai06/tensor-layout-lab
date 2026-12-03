@@ -1,0 +1,27 @@
+{
+  "status": "optimal",
+  "formulas": [
+    []
+  ],
+  "assignment": [
+    0,
+    0
+  ],
+  "required": [
+    {
+      "bucket": 0,
+      "formula": []
+    }
+  ],
+  "samples": [
+    {
+      "parameters": {},
+      "index": [
+        0
+      ],
+      "address": 0,
+      "storage": "tensor",
+      "feature_values": []
+    }
+  ]
+}

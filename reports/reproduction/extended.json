@@ -1,0 +1,287 @@
+{
+  "profile": "extended",
+  "python": "3.14.4",
+  "z3_solver": "5.4.1.0",
+  "steps": {
+    "warp": {
+      "seconds": 0.075,
+      "result": {
+        "broadcast": {
+          "status": "optimal",
+          "lower": 1,
+          "upper": 1,
+          "verified": true,
+          "queries": []
+        },
+        "receiver-contention": {
+          "status": "optimal",
+          "lower": 3,
+          "upper": 3,
+          "verified": true,
+          "queries": [
+            {
+              "budget": 2,
+              "outcomes": [
+                "unsat",
+                "unsat",
+                "unsat"
+              ]
+            }
+          ]
+        },
+        "relayed-contention": {
+          "status": "optimal",
+          "lower": 2,
+          "upper": 2,
+          "verified": true,
+          "queries": [
+            {
+              "budget": 2,
+              "outcomes": [
+                "sat",
+                "sat",
+                "sat"
+              ]
+            }
+          ]
+        },
+        "replicated-choice": {
+          "status": "optimal",
+          "lower": 1,
+          "upper": 1,
+          "verified": true,
+          "queries": [
+            {
+              "budget": 1,
+              "outcomes": [
+                "sat",
+                "sat",
+                "sat"
+              ]
+            }
+          ]
+        },
+        "sender-deficit": {
+          "status": "optimal",
+          "lower": 2,
+          "upper": 2,
+          "verified": true,
+          "queries": []
+        },
+        "transpose2": {
+          "status": "optimal",
+          "lower": 1,
+          "upper": 1,
+          "verified": true,
+          "queries": []
+        },
+        "transpose4": {
+          "status": "optimal",
+          "lower": 3,
+          "upper": 3,
+          "verified": true,
+          "queries": []
+        },
+        "transpose8": {
+          "status": "optimal",
+          "lower": 7,
+          "upper": 7,
+          "verified": true,
+          "queries": []
+        },
+        "triton-lane-swap": {
+          "status": "optimal",
+          "lower": 8,
+          "upper": 8,
+          "verified": true,
+          "queries": []
+        },
+        "triton-replica-selection": {
+          "status": "optimal",
+          "lower": 0,
+          "upper": 0,
+          "verified": true,
+          "queries": []
+        }
+      }
+    },
+    "paged-repairs": {
+      "seconds": 0.079,
+      "result": {
+        "move-short-reader": {
+          "status": "optimal",
+          "verified": true,
+          "costs": [
+            1,
+            1,
+            1
+          ],
+          "lower_bound_answers": [
+            "unsat",
+            "unsat",
+            "unsat"
+          ]
+        },
+        "pack-independent-appends": {
+          "status": "optimal",
+          "verified": true,
+          "costs": [
+            1,
+            0,
+            2
+          ],
+          "lower_bound_answers": [
+            "unsat",
+            "unsat",
+            "unsat"
+          ]
+        },
+        "separate-page": {
+          "status": "optimal",
+          "verified": true,
+          "costs": [
+            0,
+            0,
+            0
+          ],
+          "lower_bound_answers": [
+            "unsat",
+            "unsat",
+            "unsat"
+          ]
+        },
+        "share-one-copy": {
+          "status": "optimal",
+          "verified": true,
+          "costs": [
+            1,
+            1,
+            2
+          ],
+          "lower_bound_answers": [
+            "unsat",
+            "unsat",
+            "unsat"
+          ]
+        },
+        "three-writers-one-lease": {
+          "status": "infeasible",
+          "verified": true,
+          "costs": null,
+          "lower_bound_answers": [
+            "unsat",
+            "unsat",
+            "unsat"
+          ]
+        },
+        "three-writers-two-leases": {
+          "status": "optimal",
+          "verified": true,
+          "costs": [
+            2,
+            0,
+            2
+          ],
+          "lower_bound_answers": [
+            "unsat",
+            "unsat",
+            "unsat"
+          ]
+        }
+      }
+    },
+    "ring": {
+      "seconds": 22.764,
+      "result": {
+        "optimal": 1380,
+        "infeasible": 1340,
+        "independent_smt_lower_bounds": 160
+      }
+    },
+    "ptx_trace": {
+      "seconds": 65.85,
+      "result": {
+        "queries": 60,
+        "controls": 4,
+        "results": {
+          "second_sat": 13,
+          "z3_sat": 13,
+          "second_unsat": 29,
+          "z3_unsat": 43,
+          "second_unknown": 18,
+          "z3_unknown": 4
+        },
+        "row_lemma": "Coq checked"
+      }
+    },
+    "ptx_ownership": {
+      "seconds": 34.235,
+      "result": {
+        "z3_unsat": 12,
+        "second_unsat": 10,
+        "z3_unknown": 4,
+        "second_unknown": 6
+      }
+    },
+    "symbolic_domains": {
+      "seconds": 3.938,
+      "result": {
+        "seed": 984631,
+        "specifications": 800,
+        "finite_oracle": {
+          "valuations": 7176,
+          "logical_cells": 88349,
+          "valid": 3192,
+          "counterexample": 2911,
+          "malformed": 1073
+        },
+        "smt": {
+          "proved/proved": 222,
+          "refuted/refuted": 259,
+          "invalid/invalid": 319
+        },
+        "isl": {
+          "proved/proved": 222,
+          "refuted/refuted": 259,
+          "invalid/invalid": 319
+        },
+        "transform_families": {
+          "0": 100,
+          "1": 100,
+          "2": 100,
+          "3": 100,
+          "4": 100,
+          "5": 100,
+          "6": 100,
+          "7": 100
+        },
+        "variation_counts": {
+          "4": 93,
+          "5": 105,
+          "1": 100,
+          "7": 102,
+          "6": 113,
+          "3": 93,
+          "2": 101,
+          "0": 93
+        },
+        "seconds": 3.9295783160014253
+      }
+    },
+    "guard_slacks": {
+      "seconds": 6.548,
+      "result": {
+        "reference_live_reads": 17213,
+        "direct": 103,
+        "forward_proved": 151,
+        "reverse_proved": 160,
+        "short_by_one_refuted": 160,
+        "face_split": 48,
+        "open": 9,
+        "forward_unknown": 9
+      }
+    }
+  },
+  "status": "passed",
+  "seconds": 133.488
+}

@@ -1,0 +1,26 @@
+{
+  "seed": 89021,
+  "random": {
+    "race": 321,
+    "proved": 65,
+    "wrong_value": 14
+  },
+  "group_grid": {
+    "race": 84,
+    "proved": 6,
+    "wrong_value": 6
+  },
+  "states_visited": 76655,
+  "pipelines": {
+    "original.proved": 192,
+    "warp.proved": 144,
+    "missing_ready.race": 192,
+    "stale.wrong_value": 96,
+    "no_release.proved": 128,
+    "stale.race": 96,
+    "no_release.race": 64,
+    "warp.race": 48
+  },
+  "verified_pipeline_read_words": 117360,
+  "barrier_cycle": "replayed"
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "file": "00-well_formed.smt2",
+    "z3": "unsat",
+    "cvc5": "unsat"
+  },
+  {
+    "file": "01-affine_family.smt2",
+    "z3": "sat",
+    "cvc5": "sat"
+  },
+  {
+    "file": "02-affine_family.smt2",
+    "z3": "sat",
+    "cvc5": "sat"
+  },
+  {
+    "file": "03-affine_family.smt2",
+    "z3": "sat",
+    "cvc5": "sat"
+  },
+  {
+    "file": "04-affine_family.smt2",
+    "z3": "unsat",
+    "cvc5": "unsat"
+  }
+]

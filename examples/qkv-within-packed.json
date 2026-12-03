@@ -1,0 +1,54 @@
+{
+  "check": "in_bounds",
+  "parameters": {
+    "B": [
+      1,
+      null
+    ],
+    "T": [
+      1,
+      null
+    ]
+  },
+  "layout": {
+    "storage": "packed",
+    "shape": [
+      "B",
+      "T",
+      3,
+      4,
+      32
+    ],
+    "ops": [
+      {
+        "op": "slice",
+        "axis": 2,
+        "start": 1,
+        "step": 1,
+        "count": 1
+      },
+      {
+        "op": "merge",
+        "axis": 2
+      },
+      {
+        "op": "permute",
+        "order": [
+          0,
+          2,
+          1,
+          3
+        ]
+      }
+    ]
+  },
+  "capacity": [
+    "*",
+    [
+      "*",
+      "B",
+      "T"
+    ],
+    384
+  ]
+}

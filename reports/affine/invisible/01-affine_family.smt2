@@ -1,0 +1,20 @@
+; benchmark generated from python API
+(set-info :status unknown)
+(declare-fun param_N () Int)
+(declare-fun index_1 () Int)
+(declare-fun index_0 () Int)
+(assert
+ (>= param_N 1))
+(assert
+ (let ((?x168 (* 1 index_0)))
+(let ((?x223 (* ?x168 0)))
+(let ((?x257 (+ 0 (* (* 1 1) 0))))
+(let ((?x470 (+ ?x257 ?x223)))
+(let (($x438 (and (distinct (+ (+ ?x257 (* ?x168 1)) (* (* 1 index_1) 0)) 0) true)))
+(let ((?x558 (* 1 index_1)))
+(let ((?x29 (* ?x558 0)))
+(let (($x238 (and (distinct (+ (+ (+ 0 (* (* 1 1) 1)) ?x223) ?x29) 0) true)))
+(let (($x619 (or (and (distinct (+ ?x470 ?x29) (+ (* 4 index_0) index_1)) true) $x238 $x438 (and (distinct (+ ?x470 (* ?x558 1)) 0) true))))
+(let (($x38 (and (and (>= index_0 0) (< index_0 param_N)) (and (>= index_1 0) (> 4 index_1)))))
+(and $x38 false $x619))))))))))))
+(check-sat)

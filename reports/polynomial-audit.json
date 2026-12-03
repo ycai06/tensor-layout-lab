@@ -1,0 +1,17 @@
+{
+  "seed": 42503,
+  "cases_per_family": 750,
+  "families": {
+    "bounded": {
+      "reference_evaluations": 15821,
+      "proved": 449,
+      "empty_domains": 229,
+      "refuted": 301
+    },
+    "generated": {
+      "reference_evaluations": 61494,
+      "proved": 337,
+      "refuted": 413
+    }
+  }
+}

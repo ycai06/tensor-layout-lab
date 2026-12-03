@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "z3_solver": "5.4.1.0",
+  "timeout_ms": 2000,
+  "status": "refuted",
+  "reason": "signed arithmetic overflow",
+  "witness": {
+    "parameters": {},
+    "site": "element",
+    "fault": "signed arithmetic overflow",
+    "details": {
+      "a": 2147483647,
+      "b": 1,
+      "mathematical": 2147483648
+    },
+    "index": [
+      1
+    ]
+  },
+  "queries": [
+    {
+      "name": "well_formed",
+      "expected": "unsat"
+    },
+    {
+      "name": "defined_execution",
+      "expected": "sat"
+    }
+  ]
+}

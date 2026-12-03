@@ -1,0 +1,37 @@
+$ coqc -Q . LayoutLab Guarded.v
+Closed under the global context
+Closed under the global context
+Closed under the global context
+Closed under the global context
+Closed under the global context
+Closed under the global context
+Closed under the global context
+Closed under the global context
+Closed under the global context
+Closed under the global context
+Closed under the global context
+Closed under the global context
+
+$ coqc -Q . LayoutLab Piecewise.v
+Closed under the global context
+Closed under the global context
+Closed under the global context
+Closed under the global context
+
+$ coqc -Q . LayoutLab PlanePacking.v
+Closed under the global context
+Closed under the global context
+
+$ coqc -Q . LayoutLab Instance.v
+Closed under the global context
+File "./Instance.v", line 145, characters 0-46:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Init.Nat.of_num_uint. [abstract-large-number,numbers,default]
+File "./Instance.v", line 159, characters 2-69:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Init.Nat.of_num_uint. [abstract-large-number,numbers,default]
+File "./Instance.v", line 159, characters 2-69:
+Warning: To avoid stack overflow, large numbers in nat are interpreted as
+applications of Init.Nat.of_num_uint. [abstract-large-number,numbers,default]
+
+$ coqchk -silent -Q . LayoutLab LayoutLab.Instance

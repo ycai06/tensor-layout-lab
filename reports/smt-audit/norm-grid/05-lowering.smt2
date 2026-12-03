@@ -1,0 +1,42 @@
+; benchmark generated from python API
+(set-info :status unknown)
+(declare-fun param_R () Int)
+(declare-fun param_W () Int)
+(declare-fun index_1 () Int)
+(declare-fun index_2 () Int)
+(declare-fun index_0 () Int)
+(assert
+ (>= param_R 1))
+(assert
+ (<= param_R 2147483647))
+(assert
+ (>= param_W 1))
+(assert
+ (<= param_W 2147483647))
+(assert
+ (let ((?x13 (* param_R param_W)))
+ (> 2147483393 ?x13)))
+(assert
+ (let ((?x41 (mod index_1 32)))
+(let ((?x56 (* 32 index_2)))
+(let ((?x40 (div index_1 32)))
+(let ((?x152 (* 4 index_0)))
+(let ((?x132 (+ ?x152 ?x40)))
+(let ((?x55 (* param_W ?x132)))
+(let ((?x125 (+ ?x55 ?x56 ?x41)))
+(let ((?x83 (* (- 32) ?x40)))
+(let ((?x172 (mod (+ (* 4 (mod index_0 1073741824)) ?x40) 4294967296)))
+(let ((?x64 (* param_W ?x172)))
+(let ((?x116 (+ ?x64 index_1 ?x83 ?x56)))
+(let (($x155 (not (<= param_R ?x132))))
+(let (($x99 (not (<= param_W (+ ?x56 ?x41)))))
+(let (($x150 (and $x99 $x155)))
+(let (($x108 (not (<= param_W (+ index_1 ?x83 ?x56)))))
+(let (($x197 (not (<= param_R ?x172))))
+(let (($x118 (and $x197 $x108)))
+(let (($x332 (or (and (distinct $x118 $x150) true) (and $x118 $x150 (and (distinct ?x116 ?x125) true)))))
+(let (($x49 (>= index_2 0)))
+(let (($x47 (>= index_0 0)))
+(let (($x46 (and (and $x47 (< index_0 (div (+ 3 param_R) 4))) (and (>= index_1 0) (> 128 index_1)) (and $x49 (< index_2 (div (+ 31 param_W) 32))))))
+(and $x46 $x332)))))))))))))))))))))))
+(check-sat)

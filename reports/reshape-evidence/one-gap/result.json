@@ -1,0 +1,50 @@
+{
+  "format": 1,
+  "z3_solver": "5.4.1.0",
+  "timeout_ms": 5000,
+  "status": "refuted",
+  "reason": "no affine target strides",
+  "witness": {
+    "parameters": {
+      "N": 2
+    },
+    "forced_strides": [
+      1
+    ],
+    "unit_probes": [
+      {
+        "axis": 0,
+        "flat": 1,
+        "source_coordinate": [
+          0,
+          1
+        ],
+        "address": 1
+      }
+    ],
+    "flat": 2,
+    "source_coordinate": [
+      1,
+      0
+    ],
+    "target_coordinate": [
+      2
+    ],
+    "source_address": 7,
+    "forced_target_address": 2
+  },
+  "queries": [
+    {
+      "name": "well_formed",
+      "expected": "unsat"
+    },
+    {
+      "name": "reshape_volume",
+      "expected": "unsat"
+    },
+    {
+      "name": "reshape_boundaries",
+      "expected": "sat"
+    }
+  ]
+}

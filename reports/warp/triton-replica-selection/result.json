@@ -1,0 +1,13 @@
+{
+  "status": "optimal",
+  "lower": 0,
+  "upper": 0,
+  "greedy_rounds": 0,
+  "initial_bound": {
+    "receiver": 0,
+    "values": []
+  },
+  "schedule": [],
+  "queries": [],
+  "timeout_ms": 3000
+}

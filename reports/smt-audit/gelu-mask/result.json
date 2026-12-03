@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "z3_solver": "5.4.1.0",
+  "timeout_ms": 2000,
+  "status": "refuted",
+  "reason": "lowered read mismatch",
+  "witness": {
+    "parameters": {
+      "N": 2147483391
+    },
+    "index": [
+      8388606,
+      255
+    ],
+    "expected": null,
+    "actual": 2147483391
+  },
+  "queries": [
+    {
+      "name": "well_formed",
+      "expected": "unsat"
+    },
+    {
+      "name": "defined_geometry",
+      "expected": "unsat"
+    },
+    {
+      "name": "iteration_shape",
+      "expected": "unsat"
+    },
+    {
+      "name": "defined_execution",
+      "expected": "unsat"
+    },
+    {
+      "name": "lowering",
+      "expected": "sat"
+    }
+  ]
+}

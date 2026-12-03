@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "z3_solver": "5.4.1.0",
+  "timeout_ms": 3000,
+  "status": "refuted",
+  "reason": "missing live page entry",
+  "witness": {
+    "parameters": {},
+    "first": {
+      "request": 0,
+      "token": 4,
+      "role": "append",
+      "logical_page": 1,
+      "page_offset": 0,
+      "frame": null,
+      "key_element": null
+    }
+  },
+  "queries": [
+    {
+      "name": "well_formed",
+      "expected": "unsat"
+    },
+    {
+      "name": "interval_page_bounds",
+      "expected": "sat"
+    }
+  ]
+}

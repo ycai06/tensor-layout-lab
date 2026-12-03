@@ -1,0 +1,23 @@
+{
+  "check": "equivalent",
+  "left": {
+    "shape": [
+      7,
+      16
+    ],
+    "ops": [
+      {
+        "op": "swizzle",
+        "axis": 1,
+        "source": 0,
+        "bits": 3
+      }
+    ]
+  },
+  "right": {
+    "shape": [
+      7,
+      16
+    ]
+  }
+}

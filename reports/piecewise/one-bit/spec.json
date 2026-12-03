@@ -1,0 +1,27 @@
+{
+  "check": "piecewise_affine",
+  "periods": [
+    2,
+    2
+  ],
+  "layout": {
+    "shape": [
+      "N",
+      4
+    ],
+    "ops": [
+      {
+        "op": "swizzle",
+        "axis": 1,
+        "source": 0,
+        "bits": 1
+      }
+    ]
+  },
+  "parameters": {
+    "N": [
+      1,
+      null
+    ]
+  }
+}

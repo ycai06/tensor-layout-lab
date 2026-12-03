@@ -1,0 +1,46 @@
+{
+  "seed": 5501,
+  "cases": 5760,
+  "outcomes": {
+    "defined": 5220,
+    "signed arithmetic overflow": 408,
+    "zero divisor": 128,
+    "unrepresentable quotient": 4
+  },
+  "outcomes_by_type": {
+    "i32": {
+      "defined": 1199,
+      "signed arithmetic overflow": 207,
+      "zero divisor": 32,
+      "unrepresentable quotient": 2
+    },
+    "u32": {
+      "defined": 1408,
+      "zero divisor": 32
+    },
+    "i64": {
+      "defined": 1205,
+      "signed arithmetic overflow": 201,
+      "zero divisor": 32,
+      "unrepresentable quotient": 2
+    },
+    "u64": {
+      "defined": 1408,
+      "zero divisor": 32
+    }
+  },
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "nvcc": [
+    "Cuda compilation tools, release 13.2, V13.2.86",
+    "Build cuda_13.2.r13.2/compiler.37953736_0"
+  ],
+  "compiler_flags": [
+    "-std=c++17",
+    "-arch=sm_120",
+    "-O2",
+    "-ccbin",
+    "/usr/bin/g++"
+  ],
+  "source_sha256": "d56dd9b50dd4b582c44d7aa4e9f8e3cdd4e31252aedca97b2a4a520a6470beb6",
+  "input_sha256": "75de8e7c2d0f36339f9291978494784aa570e183aa372e0e156a26cc3e7f3541"
+}

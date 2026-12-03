@@ -1,0 +1,53 @@
+{
+  "status": "optimal",
+  "lower": 2,
+  "upper": 2,
+  "greedy_rounds": 2,
+  "initial_bound": {
+    "sender_set": [
+      0,
+      1
+    ],
+    "values": [
+      0,
+      1,
+      2
+    ]
+  },
+  "schedule": [
+    {
+      "offers": [
+        0,
+        1,
+        null,
+        null,
+        null
+      ],
+      "reads": [
+        null,
+        null,
+        0,
+        1,
+        null
+      ]
+    },
+    {
+      "offers": [
+        2,
+        null,
+        null,
+        null,
+        null
+      ],
+      "reads": [
+        null,
+        null,
+        null,
+        null,
+        0
+      ]
+    }
+  ],
+  "queries": [],
+  "timeout_ms": 3000
+}

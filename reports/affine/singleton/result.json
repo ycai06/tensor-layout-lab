@@ -1,0 +1,100 @@
+{
+  "status": "proved",
+  "features": [
+    {
+      "axis": null,
+      "scale": 1
+    },
+    {
+      "axis": 0,
+      "scale": 1
+    },
+    {
+      "axis": 1,
+      "scale": 1
+    }
+  ],
+  "samples": [
+    {
+      "parameters": {},
+      "index": [
+        0,
+        0
+      ],
+      "address": 17,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {},
+      "index": [
+        0,
+        1
+      ],
+      "address": 15,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        0,
+        1
+      ]
+    }
+  ],
+  "coordinates": {
+    "V": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "W": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        -1,
+        0
+      ]
+    ],
+    "fixed": [
+      17,
+      -2
+    ],
+    "obstruction": null
+  },
+  "base": [
+    17,
+    0,
+    -2
+  ],
+  "free_directions": [
+    [
+      0,
+      -1,
+      0
+    ]
+  ]
+}

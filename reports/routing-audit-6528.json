@@ -1,0 +1,11 @@
+{
+  "seed": 6528,
+  "pairs": 3000,
+  "minimum_scope_counts": {
+    "impossible": 1515,
+    "thread": 417,
+    "cta": 457,
+    "warp": 387,
+    "unrestricted": 224
+  }
+}

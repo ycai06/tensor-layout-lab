@@ -1,0 +1,21 @@
+{
+  "check": "affine_fit",
+  "layout": {
+    "shape": [
+      "N",
+      4
+    ],
+    "ops": [
+      {
+        "op": "mask",
+        "predicate": false
+      }
+    ]
+  },
+  "parameters": {
+    "N": [
+      1,
+      null
+    ]
+  }
+}

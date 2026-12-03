@@ -1,0 +1,75 @@
+{
+  "file_links": {
+    "REPORT.md": 58,
+    "README.md": 3
+  },
+  "libraries": 21,
+  "regenerated_theorems": 46,
+  "smt_queries": {
+    "general": 85,
+    "affine": 37,
+    "piecewise": 180,
+    "ptx": 76,
+    "shared": 10,
+    "warp": 3,
+    "paged-repairs": 6
+  },
+  "total_smt_queries": 397,
+  "query_manifest_sha256": "954b47218e857acc548725b0670d3f6df4029ae955fb59b57b499b5ad0e225f5",
+  "unit_tests": 111,
+  "full_unit_result": "OK",
+  "minimal_unit_result": "OK (skipped=21)",
+  "native_records": 10,
+  "byte_identical_ptx": 4,
+  "device_reports": 5,
+  "periodic_checks": {
+    "numpy_arrays": 1000,
+    "finite_alias_layouts": 11200,
+    "large_isl_layouts": 360,
+    "sample_alias": {
+      "status": "alias",
+      "first": [
+        0,
+        2
+      ],
+      "second": [
+        3,
+        0
+      ],
+      "address": 6,
+      "pairs_examined": 1
+    }
+  },
+  "cli_acceptance": {
+    "packed": {
+      "status": "proved",
+      "exit_code": 0,
+      "queries": 3
+    },
+    "stride": {
+      "status": "refuted",
+      "exit_code": 1,
+      "queries": 3
+    },
+    "alias": {
+      "status": "refuted",
+      "exit_code": 1,
+      "queries": 2
+    },
+    "capacity": {
+      "status": "proved",
+      "exit_code": 0,
+      "queries": 2
+    },
+    "invalid": {
+      "status": "invalid",
+      "exit_code": 2,
+      "queries": 1
+    },
+    "changed_witness_rejected": true,
+    "periodic_pair_limit": {
+      "status": "unknown",
+      "exit_code": 3
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "snapshot": {
+    "check": "paged_append",
+    "pool": {
+      "frames": 5,
+      "page_size": 4,
+      "heads": 3,
+      "dim": 8,
+      "layout": "NHD",
+      "storage": "combined"
+    },
+    "requests": [
+      {
+        "length": 5,
+        "append": 1,
+        "pages": [
+          2,
+          3
+        ],
+        "first": 0
+      },
+      {
+        "length": 6,
+        "append": 2,
+        "pages": [
+          2,
+          1
+        ],
+        "first": 0
+      }
+    ]
+  },
+  "parameters": {},
+  "fresh": [
+    0
+  ]
+}

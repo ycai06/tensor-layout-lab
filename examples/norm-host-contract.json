@@ -1,0 +1,72 @@
+{
+  "check": "lowering",
+  "parameters": {
+    "R": [
+      1,
+      2147483647
+    ],
+    "W": [
+      1,
+      2147483647
+    ]
+  },
+  "where": [
+    [
+      "<",
+      [
+        "*",
+        "R",
+        "W"
+      ],
+      2147483393
+    ]
+  ],
+  "layout": {
+    "shape": [
+      "R",
+      "W"
+    ]
+  },
+  "program": {
+    "instructions": [
+      {
+        "id": "row",
+        "op": "coord",
+        "axis": 0,
+        "type": "i32"
+      },
+      {
+        "id": "column",
+        "op": "coord",
+        "axis": 1,
+        "type": "i32"
+      },
+      {
+        "id": "width",
+        "op": "param",
+        "parameter": "W",
+        "type": "i32"
+      },
+      {
+        "id": "base",
+        "op": "mul",
+        "a": "row",
+        "b": "width"
+      },
+      {
+        "id": "element",
+        "op": "add",
+        "a": "base",
+        "b": "column"
+      },
+      {
+        "id": "live",
+        "op": "const",
+        "type": "bool",
+        "value": true
+      }
+    ],
+    "live": "live",
+    "element": "element"
+  }
+}

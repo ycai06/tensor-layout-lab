@@ -1,0 +1,15 @@
+{
+  "seed": 735821,
+  "fixtures_sha256": "49cf88000749df86cff72a8fa8403bb3b6185d9c4dbb4309b5e8590627de6d80",
+  "numpy": "2.5.5",
+  "counts": {
+    "arrays": 1000,
+    "logical_cells": 115096,
+    "occupied_cells": 38715,
+    "signed_addresses_below_zero": 19249,
+    "arrays_with_aliasing": 404,
+    "arrays_with_no_live_cells": 105,
+    "period_mismatch": 202,
+    "exact": 798
+  }
+}

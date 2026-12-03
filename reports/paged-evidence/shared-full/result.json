@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "z3_solver": "5.4.1.0",
+  "timeout_ms": 3000,
+  "status": "proved",
+  "reason": "all live pages valid and append slots exclusively owned",
+  "witness": null,
+  "queries": [
+    {
+      "name": "well_formed",
+      "expected": "unsat"
+    },
+    {
+      "name": "paged_bounds",
+      "expected": "unsat"
+    },
+    {
+      "name": "paged_write_ownership",
+      "expected": "unsat"
+    }
+  ]
+}

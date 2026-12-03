@@ -1,0 +1,55 @@
+test_concrete_two_permutations_and_offset (test_certificate.CertificateChecks.test_concrete_two_permutations_and_offset) ... ok
+test_invalid_symbolic_extent_cannot_pass_vacuously (test_certificate.CertificateChecks.test_invalid_symbolic_extent_cannot_pass_vacuously) ... ok
+test_kernel_rejects_false_statement_even_with_matching_shape (test_certificate.CertificateChecks.test_kernel_rejects_false_statement_even_with_matching_shape) ... ok
+test_overlapping_rows_fail_stride_separation (test_certificate.CertificateChecks.test_overlapping_rows_fail_stride_separation) ... ok
+test_reject_unhandled_aliasing_constructions (test_certificate.CertificateChecks.test_reject_unhandled_aliasing_constructions) ... ok
+test_replay_rejects_theorem_replacement (test_certificate.CertificateChecks.test_replay_rejects_theorem_replacement) ... ok
+test_signed_strides_and_singleton_generate_replayable_proof (test_certificate.CertificateChecks.test_signed_strides_and_singleton_generate_replayable_proof) ... ok
+test_archived_indeterminate_answer_remains_inconclusive (test_evidence.EvidenceChecks.test_archived_indeterminate_answer_remains_inconclusive) ... ok
+test_corrupted_model_status_and_reason_are_rejected (test_evidence.EvidenceChecks.test_corrupted_model_status_and_reason_are_rejected) ... ok
+test_existing_bundle_preserved (test_evidence.EvidenceChecks.test_existing_bundle_preserved) ... ok
+test_let_sharing_and_binding_scopes (test_evidence.EvidenceChecks.test_let_sharing_and_binding_scopes) ... ok
+test_mutated_smt_and_orphan_queries_are_rejected (test_evidence.EvidenceChecks.test_mutated_smt_and_orphan_queries_are_rejected) ... ok
+test_alignment_residue_and_symbolic_invalid_instance (test_footprint.FootprintChecks.test_alignment_residue_and_symbolic_invalid_instance) ... ok
+test_half_open_boundaries_and_mixed_element_sizes (test_footprint.FootprintChecks.test_half_open_boundaries_and_mixed_element_sizes) ... ok
+test_negative_stride_offset_and_all_masked_views (test_footprint.FootprintChecks.test_negative_stride_offset_and_all_masked_views) ... ok
+test_overlapping_packed_projection_mutation (test_footprint.FootprintChecks.test_overlapping_packed_projection_mutation) ... ok
+test_vector_body_and_alignment_are_distinct (test_footprint.FootprintChecks.test_vector_body_and_alignment_are_distinct) ... ok
+test_axis_permutations_reflections_and_singletons (test_lattice.LatticeChecks.test_axis_permutations_reflections_and_singletons) ... ok
+test_kernel_checks_joint_interval_and_residue_proof (test_lattice.LatticeChecks.test_kernel_checks_joint_interval_and_residue_proof) ... ok
+test_strict_gain_and_unresolved_case (test_lattice.LatticeChecks.test_strict_gain_and_unresolved_case) ... ok
+test_geometry_is_parameter_only_and_must_produce_each_axis (test_launch.LaunchChecks.test_geometry_is_parameter_only_and_must_produce_each_axis) ... ok
+test_grid_and_tail_at_the_abi_boundary (test_launch.LaunchChecks.test_grid_and_tail_at_the_abi_boundary) ... ok
+test_intermediate_shape_bigger_than_oracle_limit (test_launch.LaunchChecks.test_intermediate_shape_bigger_than_oracle_limit) ... ok
+test_large_pointwise_replay_and_partial_preimages (test_launch.LaunchChecks.test_large_pointwise_replay_and_partial_preimages) ... ok
+test_missing_threads_and_added_reads (test_launch.LaunchChecks.test_missing_threads_and_added_reads) ... ok
+test_all_masked_buffers_and_offsets_unobservable (test_layout.LayoutProperties.test_all_masked_buffers_and_offsets_unobservable) ... ok
+test_broadcast_writes_collide (test_layout.LayoutProperties.test_broadcast_writes_collide) ... ok
+test_empty_interval_rejected (test_layout.LayoutProperties.test_empty_interval_rejected) ... ok
+test_merge_and_permute (test_layout.LayoutProperties.test_merge_and_permute) ... ok
+test_source_offsets_and_aliases (test_layout.LayoutProperties.test_source_offsets_and_aliases) ... ok
+test_split_tail_differs_from_live_padding (test_layout.LayoutProperties.test_split_tail_differs_from_live_padding) ... ok
+test_swizzle_twice (test_layout.LayoutProperties.test_swizzle_twice) ... ok
+test_symbolic_invalid_instance_is_not_assumed_away (test_layout.LayoutProperties.test_symbolic_invalid_instance_is_not_assumed_away) ... ok
+test_symbolic_negative_stride (test_layout.LayoutProperties.test_symbolic_negative_stride) ... ok
+test_symbolic_shape_diff (test_layout.LayoutProperties.test_symbolic_shape_diff) ... ok
+test_casts_and_typed_inputs (test_machine.MachineChecks.test_casts_and_typed_inputs) ... ok
+test_defined_unsigned_wrap_observable_only_at_output (test_machine.MachineChecks.test_defined_unsigned_wrap_observable_only_at_output) ... ok
+test_eager_vs_guarded_masked_arithmetic (test_machine.MachineChecks.test_eager_vs_guarded_masked_arithmetic) ... ok
+test_invalid_programs_rejected_even_in_unreached_code (test_machine.MachineChecks.test_invalid_programs_rejected_even_in_unreached_code) ... ok
+test_parameter_relations_and_rank_witnesses (test_machine.MachineChecks.test_parameter_relations_and_rank_witnesses) ... ok
+test_products_and_host_contract (test_machine.MachineChecks.test_products_and_host_contract) ... ok
+test_refutations_cannot_move_outside_domain (test_machine.MachineChecks.test_refutations_cannot_move_outside_domain) ... ok
+test_signed_intermediate_cannot_be_cancelled (test_machine.MachineChecks.test_signed_intermediate_cannot_be_cancelled) ... ok
+test_truncation_and_remainders (test_machine.MachineChecks.test_truncation_and_remainders) ... ok
+test_unavailable_registers_and_lazy_select (test_machine.MachineChecks.test_unavailable_registers_and_lazy_select) ... ok
+test_all_partition_failure_modes (test_masks.MaskChecks.test_all_partition_failure_modes) ... ok
+test_causal_move_across_non_square_tiles (test_masks.MaskChecks.test_causal_move_across_non_square_tiles) ... ok
+test_mask_numeric_grammar_and_stage_coordinates (test_masks.MaskChecks.test_mask_numeric_grammar_and_stage_coordinates) ... ok
+test_vector_ownership_for_unbounded_sizes (test_masks.MaskChecks.test_vector_ownership_for_unbounded_sizes) ... ok
+test_zero_owners_is_allowed_for_all_masked_target (test_masks.MaskChecks.test_zero_owners_is_allowed_for_all_masked_target) ... ok
+
+----------------------------------------------------------------------
+Ran 50 tests in 30.057s
+
+OK

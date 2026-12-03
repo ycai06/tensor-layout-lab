@@ -1,0 +1,70 @@
+{
+  "status": "impossible",
+  "bucket": 0,
+  "samples": [
+    {
+      "parameters": {
+        "N": 1
+      },
+      "index": [
+        0,
+        0
+      ],
+      "address": 0,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "N": 3
+      },
+      "index": [
+        2,
+        2
+      ],
+      "address": 16,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "parameters": {
+        "N": 1
+      },
+      "index": [
+        0,
+        4
+      ],
+      "address": 4,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        0,
+        4
+      ]
+    },
+    {
+      "parameters": {
+        "N": 18735
+      },
+      "index": [
+        18734,
+        0
+      ],
+      "address": 149874,
+      "storage": "tensor",
+      "feature_values": [
+        1,
+        18734,
+        0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.tools/
+*.vo
+*.vos
+*.vok
+*.glob
+.*.aux
+.lia.cache
+.nia.cache
+/dist/

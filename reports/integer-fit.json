@@ -1,0 +1,10 @@
+{
+  "seed": 19721,
+  "cases": 1200,
+  "sympy": "Hermite column normal form",
+  "outcomes": {
+    "inconsistent": 219,
+    "feasible": 629,
+    "nonintegral": 352
+  }
+}

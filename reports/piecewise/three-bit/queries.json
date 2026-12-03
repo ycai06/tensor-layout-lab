@@ -1,0 +1,322 @@
+[
+  {
+    "file": "000-well_formed.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "001-upper_0.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "002-upper_1.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "003-upper_2.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "004-upper_3.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "005-upper_4.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "006-upper_5.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "007-upper_6.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "008-upper_7.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "009-upper_8.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "010-upper_9.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "011-upper_10.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "012-upper_11.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "013-upper_12.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "014-upper_13.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "015-upper_14.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "016-upper_15.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "017-upper_16.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "018-upper_17.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "019-upper_18.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "020-upper_19.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "021-upper_20.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "022-upper_21.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "023-upper_22.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "024-upper_23.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "025-upper_24.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "026-upper_25.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "027-upper_26.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "028-upper_27.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "029-upper_28.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "030-upper_29.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "031-upper_30.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "032-upper_31.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "033-upper_32.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "034-upper_33.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "035-upper_34.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "036-upper_35.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "037-upper_36.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "038-upper_37.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "039-upper_38.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "040-upper_39.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "041-upper_40.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "042-upper_41.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "043-upper_42.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "044-upper_43.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "045-upper_44.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "046-upper_45.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "047-upper_46.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "048-upper_47.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "049-upper_48.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "050-upper_49.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "051-upper_50.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "052-upper_51.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "053-upper_52.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "054-upper_53.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "055-upper_54.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "056-upper_55.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "057-upper_56.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "058-upper_57.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "059-upper_58.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "060-upper_59.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "061-upper_60.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "062-upper_61.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "063-upper_62.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "064-upper_63.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "065-mandatory_0.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "066-mandatory_8.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "067-mandatory_9.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "068-mandatory_16.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "069-mandatory_18.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "070-mandatory_24.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "071-mandatory_27.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "072-mandatory_32.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "073-mandatory_36.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "074-mandatory_40.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "075-mandatory_45.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "076-mandatory_48.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "077-mandatory_54.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "078-mandatory_56.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "079-mandatory_63.smt2",
+    "expected": "unsat"
+  }
+]

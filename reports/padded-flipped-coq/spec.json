@@ -1,0 +1,48 @@
+{
+  "check": "injective",
+  "parameters": {
+    "W": [
+      1,
+      null
+    ],
+    "H": [
+      1,
+      null
+    ],
+    "P": [
+      0,
+      null
+    ]
+  },
+  "layout": {
+    "shape": [
+      "H",
+      "W",
+      1
+    ],
+    "strides": [
+      [
+        "+",
+        "W",
+        "P"
+      ],
+      -1,
+      0
+    ],
+    "offset": [
+      "-",
+      "W",
+      1
+    ],
+    "ops": [
+      {
+        "op": "permute",
+        "order": [
+          1,
+          2,
+          0
+        ]
+      }
+    ]
+  }
+}

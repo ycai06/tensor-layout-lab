@@ -1,0 +1,502 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "torch": "2.11.0+cu130",
+  "upstream_commit": "ebf047a43bf84a2d0a635d25c697b51f4addded9",
+  "flags": [
+    "-std=c++17",
+    "-O2",
+    "-arch=sm_120",
+    "-ccbin",
+    "/usr/bin/g++",
+    "-shared",
+    "-Xcompiler=-fPIC"
+  ],
+  "probe_sha256": "86c2cb8babea220aae0ffe5fa39b01006708e8f6d4746014eab0dca1cc284074",
+  "runs": [
+    {
+      "workload": "published",
+      "layout": "NHD",
+      "storage": "separate",
+      "padded_input": false,
+      "append_tokens": 100,
+      "written_scalars": 819200,
+      "unchanged_cache_scalars": 360448,
+      "guard_scalars": 64
+    },
+    {
+      "workload": "published",
+      "layout": "NHD",
+      "storage": "separate",
+      "padded_input": true,
+      "append_tokens": 100,
+      "written_scalars": 819200,
+      "unchanged_cache_scalars": 360448,
+      "guard_scalars": 64
+    },
+    {
+      "workload": "published",
+      "layout": "NHD",
+      "storage": "combined",
+      "padded_input": false,
+      "append_tokens": 100,
+      "written_scalars": 819200,
+      "unchanged_cache_scalars": 360448,
+      "guard_scalars": 32
+    },
+    {
+      "workload": "published",
+      "layout": "NHD",
+      "storage": "combined",
+      "padded_input": true,
+      "append_tokens": 100,
+      "written_scalars": 819200,
+      "unchanged_cache_scalars": 360448,
+      "guard_scalars": 32
+    },
+    {
+      "workload": "published",
+      "layout": "HND",
+      "storage": "separate",
+      "padded_input": false,
+      "append_tokens": 100,
+      "written_scalars": 819200,
+      "unchanged_cache_scalars": 360448,
+      "guard_scalars": 64
+    },
+    {
+      "workload": "published",
+      "layout": "HND",
+      "storage": "separate",
+      "padded_input": true,
+      "append_tokens": 100,
+      "written_scalars": 819200,
+      "unchanged_cache_scalars": 360448,
+      "guard_scalars": 64
+    },
+    {
+      "workload": "published",
+      "layout": "HND",
+      "storage": "combined",
+      "padded_input": false,
+      "append_tokens": 100,
+      "written_scalars": 819200,
+      "unchanged_cache_scalars": 360448,
+      "guard_scalars": 32
+    },
+    {
+      "workload": "published",
+      "layout": "HND",
+      "storage": "combined",
+      "padded_input": true,
+      "append_tokens": 100,
+      "written_scalars": 819200,
+      "unchanged_cache_scalars": 360448,
+      "guard_scalars": 32
+    },
+    {
+      "workload": "shared-full",
+      "layout": "NHD",
+      "storage": "separate",
+      "padded_input": false,
+      "append_tokens": 5,
+      "written_scalars": 1920,
+      "unchanged_cache_scalars": 8832,
+      "guard_scalars": 64
+    },
+    {
+      "workload": "shared-full",
+      "layout": "NHD",
+      "storage": "separate",
+      "padded_input": true,
+      "append_tokens": 5,
+      "written_scalars": 1920,
+      "unchanged_cache_scalars": 8832,
+      "guard_scalars": 64
+    },
+    {
+      "workload": "shared-full",
+      "layout": "NHD",
+      "storage": "combined",
+      "padded_input": false,
+      "append_tokens": 5,
+      "written_scalars": 1920,
+      "unchanged_cache_scalars": 8832,
+      "guard_scalars": 32
+    },
+    {
+      "workload": "shared-full",
+      "layout": "NHD",
+      "storage": "combined",
+      "padded_input": true,
+      "append_tokens": 5,
+      "written_scalars": 1920,
+      "unchanged_cache_scalars": 8832,
+      "guard_scalars": 32
+    },
+    {
+      "workload": "shared-full",
+      "layout": "HND",
+      "storage": "separate",
+      "padded_input": false,
+      "append_tokens": 5,
+      "written_scalars": 1920,
+      "unchanged_cache_scalars": 8832,
+      "guard_scalars": 64
+    },
+    {
+      "workload": "shared-full",
+      "layout": "HND",
+      "storage": "separate",
+      "padded_input": true,
+      "append_tokens": 5,
+      "written_scalars": 1920,
+      "unchanged_cache_scalars": 8832,
+      "guard_scalars": 64
+    },
+    {
+      "workload": "shared-full",
+      "layout": "HND",
+      "storage": "combined",
+      "padded_input": false,
+      "append_tokens": 5,
+      "written_scalars": 1920,
+      "unchanged_cache_scalars": 8832,
+      "guard_scalars": 32
+    },
+    {
+      "workload": "shared-full",
+      "layout": "HND",
+      "storage": "combined",
+      "padded_input": true,
+      "append_tokens": 5,
+      "written_scalars": 1920,
+      "unchanged_cache_scalars": 8832,
+      "guard_scalars": 32
+    },
+    {
+      "workload": "shared-partial",
+      "layout": "NHD",
+      "storage": "separate",
+      "padded_input": false,
+      "append_tokens": 3,
+      "written_scalars": 3072,
+      "unchanged_cache_scalars": 54272,
+      "guard_scalars": 64
+    },
+    {
+      "workload": "shared-partial",
+      "layout": "NHD",
+      "storage": "separate",
+      "padded_input": true,
+      "append_tokens": 3,
+      "written_scalars": 3072,
+      "unchanged_cache_scalars": 54272,
+      "guard_scalars": 64
+    },
+    {
+      "workload": "shared-partial",
+      "layout": "NHD",
+      "storage": "combined",
+      "padded_input": false,
+      "append_tokens": 3,
+      "written_scalars": 3072,
+      "unchanged_cache_scalars": 54272,
+      "guard_scalars": 32
+    },
+    {
+      "workload": "shared-partial",
+      "layout": "NHD",
+      "storage": "combined",
+      "padded_input": true,
+      "append_tokens": 3,
+      "written_scalars": 3072,
+      "unchanged_cache_scalars": 54272,
+      "guard_scalars": 32
+    },
+    {
+      "workload": "shared-partial",
+      "layout": "HND",
+      "storage": "separate",
+      "padded_input": false,
+      "append_tokens": 3,
+      "written_scalars": 3072,
+      "unchanged_cache_scalars": 54272,
+      "guard_scalars": 64
+    },
+    {
+      "workload": "shared-partial",
+      "layout": "HND",
+      "storage": "separate",
+      "padded_input": true,
+      "append_tokens": 3,
+      "written_scalars": 3072,
+      "unchanged_cache_scalars": 54272,
+      "guard_scalars": 64
+    },
+    {
+      "workload": "shared-partial",
+      "layout": "HND",
+      "storage": "combined",
+      "padded_input": false,
+      "append_tokens": 3,
+      "written_scalars": 3072,
+      "unchanged_cache_scalars": 54272,
+      "guard_scalars": 32
+    },
+    {
+      "workload": "shared-partial",
+      "layout": "HND",
+      "storage": "combined",
+      "padded_input": true,
+      "append_tokens": 3,
+      "written_scalars": 3072,
+      "unchanged_cache_scalars": 54272,
+      "guard_scalars": 32
+    },
+    {
+      "workload": "reordered",
+      "layout": "NHD",
+      "storage": "separate",
+      "padded_input": false,
+      "append_tokens": 11,
+      "written_scalars": 11264,
+      "unchanged_cache_scalars": 16384,
+      "guard_scalars": 64
+    },
+    {
+      "workload": "reordered",
+      "layout": "NHD",
+      "storage": "separate",
+      "padded_input": true,
+      "append_tokens": 11,
+      "written_scalars": 11264,
+      "unchanged_cache_scalars": 16384,
+      "guard_scalars": 64
+    },
+    {
+      "workload": "reordered",
+      "layout": "NHD",
+      "storage": "combined",
+      "padded_input": false,
+      "append_tokens": 11,
+      "written_scalars": 11264,
+      "unchanged_cache_scalars": 16384,
+      "guard_scalars": 32
+    },
+    {
+      "workload": "reordered",
+      "layout": "NHD",
+      "storage": "combined",
+      "padded_input": true,
+      "append_tokens": 11,
+      "written_scalars": 11264,
+      "unchanged_cache_scalars": 16384,
+      "guard_scalars": 32
+    },
+    {
+      "workload": "reordered",
+      "layout": "HND",
+      "storage": "separate",
+      "padded_input": false,
+      "append_tokens": 11,
+      "written_scalars": 11264,
+      "unchanged_cache_scalars": 16384,
+      "guard_scalars": 64
+    },
+    {
+      "workload": "reordered",
+      "layout": "HND",
+      "storage": "separate",
+      "padded_input": true,
+      "append_tokens": 11,
+      "written_scalars": 11264,
+      "unchanged_cache_scalars": 16384,
+      "guard_scalars": 64
+    },
+    {
+      "workload": "reordered",
+      "layout": "HND",
+      "storage": "combined",
+      "padded_input": false,
+      "append_tokens": 11,
+      "written_scalars": 11264,
+      "unchanged_cache_scalars": 16384,
+      "guard_scalars": 32
+    },
+    {
+      "workload": "reordered",
+      "layout": "HND",
+      "storage": "combined",
+      "padded_input": true,
+      "append_tokens": 11,
+      "written_scalars": 11264,
+      "unchanged_cache_scalars": 16384,
+      "guard_scalars": 32
+    },
+    {
+      "workload": "page-size-one",
+      "layout": "NHD",
+      "storage": "separate",
+      "padded_input": false,
+      "append_tokens": 3,
+      "written_scalars": 384,
+      "unchanged_cache_scalars": 512,
+      "guard_scalars": 64
+    },
+    {
+      "workload": "page-size-one",
+      "layout": "NHD",
+      "storage": "separate",
+      "padded_input": true,
+      "append_tokens": 3,
+      "written_scalars": 384,
+      "unchanged_cache_scalars": 512,
+      "guard_scalars": 64
+    },
+    {
+      "workload": "page-size-one",
+      "layout": "NHD",
+      "storage": "combined",
+      "padded_input": false,
+      "append_tokens": 3,
+      "written_scalars": 384,
+      "unchanged_cache_scalars": 512,
+      "guard_scalars": 32
+    },
+    {
+      "workload": "page-size-one",
+      "layout": "NHD",
+      "storage": "combined",
+      "padded_input": true,
+      "append_tokens": 3,
+      "written_scalars": 384,
+      "unchanged_cache_scalars": 512,
+      "guard_scalars": 32
+    },
+    {
+      "workload": "page-size-one",
+      "layout": "HND",
+      "storage": "separate",
+      "padded_input": false,
+      "append_tokens": 3,
+      "written_scalars": 384,
+      "unchanged_cache_scalars": 512,
+      "guard_scalars": 64
+    },
+    {
+      "workload": "page-size-one",
+      "layout": "HND",
+      "storage": "separate",
+      "padded_input": true,
+      "append_tokens": 3,
+      "written_scalars": 384,
+      "unchanged_cache_scalars": 512,
+      "guard_scalars": 64
+    },
+    {
+      "workload": "page-size-one",
+      "layout": "HND",
+      "storage": "combined",
+      "padded_input": false,
+      "append_tokens": 3,
+      "written_scalars": 384,
+      "unchanged_cache_scalars": 512,
+      "guard_scalars": 32
+    },
+    {
+      "workload": "page-size-one",
+      "layout": "HND",
+      "storage": "combined",
+      "padded_input": true,
+      "append_tokens": 3,
+      "written_scalars": 384,
+      "unchanged_cache_scalars": 512,
+      "guard_scalars": 32
+    },
+    {
+      "workload": "mixed-lengths",
+      "layout": "NHD",
+      "storage": "separate",
+      "padded_input": false,
+      "append_tokens": 19,
+      "written_scalars": 77824,
+      "unchanged_cache_scalars": 577536,
+      "guard_scalars": 64
+    },
+    {
+      "workload": "mixed-lengths",
+      "layout": "NHD",
+      "storage": "separate",
+      "padded_input": true,
+      "append_tokens": 19,
+      "written_scalars": 77824,
+      "unchanged_cache_scalars": 577536,
+      "guard_scalars": 64
+    },
+    {
+      "workload": "mixed-lengths",
+      "layout": "NHD",
+      "storage": "combined",
+      "padded_input": false,
+      "append_tokens": 19,
+      "written_scalars": 77824,
+      "unchanged_cache_scalars": 577536,
+      "guard_scalars": 32
+    },
+    {
+      "workload": "mixed-lengths",
+      "layout": "NHD",
+      "storage": "combined",
+      "padded_input": true,
+      "append_tokens": 19,
+      "written_scalars": 77824,
+      "unchanged_cache_scalars": 577536,
+      "guard_scalars": 32
+    },
+    {
+      "workload": "mixed-lengths",
+      "layout": "HND",
+      "storage": "separate",
+      "padded_input": false,
+      "append_tokens": 19,
+      "written_scalars": 77824,
+      "unchanged_cache_scalars": 577536,
+      "guard_scalars": 64
+    },
+    {
+      "workload": "mixed-lengths",
+      "layout": "HND",
+      "storage": "separate",
+      "padded_input": true,
+      "append_tokens": 19,
+      "written_scalars": 77824,
+      "unchanged_cache_scalars": 577536,
+      "guard_scalars": 64
+    },
+    {
+      "workload": "mixed-lengths",
+      "layout": "HND",
+      "storage": "combined",
+      "padded_input": false,
+      "append_tokens": 19,
+      "written_scalars": 77824,
+      "unchanged_cache_scalars": 577536,
+      "guard_scalars": 32
+    },
+    {
+      "workload": "mixed-lengths",
+      "layout": "HND",
+      "storage": "combined",
+      "padded_input": true,
+      "append_tokens": 19,
+      "written_scalars": 77824,
+      "unchanged_cache_scalars": 577536,
+      "guard_scalars": 32
+    }
+  ],
+  "totals": {
+    "written_scalars": 7309312,
+    "unchanged_cache_scalars": 8143872,
+    "guard_scalars": 2304
+  }
+}

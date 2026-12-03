@@ -1,0 +1,205 @@
+[
+  {
+    "entry": "transpose_causal",
+    "variant": "top_left",
+    "check": "event_sequence",
+    "witness": {
+      "inputs": {
+        "rows": 9,
+        "cols": 30,
+        "pitch": 36,
+        "bx": 0,
+        "by": 2,
+        "tx": 28,
+        "ty": 0
+      },
+      "ptx": [
+        [
+          {
+            "kind": "read",
+            "base": "src",
+            "byte": 1264,
+            "words": [
+              16842752
+            ]
+          },
+          {
+            "kind": "write",
+            "base": "dst",
+            "byte": 1040,
+            "words": [
+              16842752
+            ]
+          }
+        ]
+      ],
+      "contract": [
+        []
+      ]
+    }
+  },
+  {
+    "entry": "xor_gather",
+    "variant": "plain_column",
+    "check": "byte_offsets",
+    "witness": {
+      "inputs": {
+        "rows": 2,
+        "cols": 10,
+        "pitch": 24,
+        "bx": 0,
+        "by": 0,
+        "tx": 1,
+        "ty": 1
+      },
+      "ptx": [
+        [
+          {
+            "kind": "read",
+            "base": "src",
+            "byte": 96,
+            "words": [
+              16843009
+            ]
+          },
+          {
+            "kind": "write",
+            "base": "dst",
+            "byte": 44,
+            "words": [
+              16843009
+            ]
+          }
+        ]
+      ],
+      "contract": [
+        [
+          {
+            "kind": "read",
+            "base": "src",
+            "byte": 100,
+            "words": [
+              0
+            ]
+          },
+          {
+            "kind": "write",
+            "base": "dst",
+            "byte": 44,
+            "words": [
+              0
+            ]
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "entry": "column_halo",
+    "variant": "zero_halo",
+    "check": "stored_values",
+    "witness": {
+      "inputs": {
+        "rows": 6,
+        "cols": 31,
+        "pitch": 48,
+        "bx": 1,
+        "by": 0,
+        "tx": 0,
+        "ty": 3
+      },
+      "ptx": [
+        [
+          {
+            "kind": "write",
+            "base": "dst",
+            "byte": 524,
+            "words": [
+              2779096485
+            ]
+          }
+        ]
+      ],
+      "contract": [
+        [
+          {
+            "kind": "write",
+            "base": "dst",
+            "byte": 524,
+            "words": [
+              0
+            ]
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "entry": "copy_quads",
+    "variant": "reversed_words",
+    "check": "stored_values",
+    "witness": {
+      "inputs": {
+        "rows": 3,
+        "cols": 20,
+        "pitch": 24,
+        "bx": 0,
+        "by": 0,
+        "tx": 3,
+        "ty": 2
+      },
+      "ptx": [
+        [
+          {
+            "kind": "read",
+            "base": "src",
+            "byte": 240,
+            "words": [
+              67584,
+              16777473,
+              65536,
+              16777217
+            ]
+          },
+          {
+            "kind": "write",
+            "base": "dst",
+            "byte": 208,
+            "words": [
+              67584,
+              16777473,
+              65536,
+              16777217
+            ]
+          }
+        ]
+      ],
+      "contract": [
+        [
+          {
+            "kind": "read",
+            "base": "src",
+            "byte": 240,
+            "words": [
+              67584,
+              16777473,
+              65536,
+              16777217
+            ]
+          },
+          {
+            "kind": "write",
+            "base": "dst",
+            "byte": 208,
+            "words": [
+              16777217,
+              65536,
+              16777473,
+              67584
+            ]
+          }
+        ]
+      ]
+    }
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "steps": {
+    "compiler": [
+      "Cuda compilation tools, release 13.2, V13.2.86",
+      "Build cuda_13.2.r13.2/compiler.37953736_0"
+    ],
+    "compiled_layout": "32bff5f79e6354255fbcd8002a91a2e43694d15789f289eae37c7a85a4e2ffc7",
+    "compiled_pipeline": "80624966f7ede10a9ad07382c8524ea728e0aca8e104d70c51e0610c60d2fede",
+    "compiled_optimized": "8c3f88326d44ea2eaa1a942bc120dd2a67a0a00932fab0a84e9a3ff7e3015509",
+    "compiled_piecewise": "120b90409dcd141ab7b1cf373ca96353cba9e0948f16ec58e47227f9b74bfca1",
+    "qkv-rtx5080": {
+      "matched_reference": true,
+      "sha256": "08a7ca5e825e10a38c7f1b6f299aef1f86b41e4a6cdc5d52da2f57eaf7ed2aea"
+    },
+    "reshape-native": {
+      "matched_reference": true,
+      "sha256": "0a1daca1b48244f5f70f5d4d41143e109a1047323dc5bcf7882d741cdfbf4466"
+    },
+    "triton-ownership-rtx5080": {
+      "matched_reference": true,
+      "sha256": "d0418fac6aa1d51bd1425e304bdbe9b7d880864650bf593c1faf7af66cdb3a6c"
+    },
+    "triton-conversion-rtx5080": {
+      "matched_reference": true,
+      "sha256": "f379b93bd4b142bb1b59f5e95a26ca54156352b3a3c0ada372c9c3975bf6e527"
+    },
+    "cute-swizzle-rtx5080": {
+      "matched_reference": true,
+      "sha256": "6f3963ab1155791e95ced71bcb6affb8c32c08adc33883caf69daa0478201a36"
+    },
+    "vector-copy-rtx5080": {
+      "matched_reference": true,
+      "sha256": "f30ef3287a65be2312617009b0e06a10ca7a5202b6b39d831be78602486364db"
+    },
+    "kernel-trace-rtx5080": {
+      "matched_reference": true,
+      "sha256": "d6fb7c4dc4d008f745b5951bfc0702bf6a7bf7ecaaa9c83a209aa462fc32b724"
+    },
+    "warp-shuffles-rtx5080": {
+      "matched_reference": true,
+      "sha256": "3efcd7550b9a88b4e8da379804d16293df26370d1a2debc32f400db352478094"
+    },
+    "flashinfer-append-rtx5080": {
+      "matched_reference": true,
+      "sha256": "4f9b59570611aaeef50663ec2639cd36f5ff3709447bce670fa0bbee76329f7c"
+    },
+    "paged-repair-rtx5080": {
+      "matched_reference": true,
+      "sha256": "83b6075b77879222e359c179f0fca9fb75ca06e0eea65e1ac19875000ba599b3"
+    }
+  },
+  "status": "passed",
+  "seconds": 20.47870899500049
+}

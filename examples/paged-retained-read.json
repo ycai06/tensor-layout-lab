@@ -1,0 +1,29 @@
+{
+  "check": "paged_append",
+  "pool": {
+    "frames": 5,
+    "page_size": 4,
+    "heads": 3,
+    "dim": 8,
+    "layout": "NHD",
+    "storage": "combined"
+  },
+  "requests": [
+    {
+      "length": 3,
+      "append": 1,
+      "pages": [
+        2
+      ],
+      "first": 0
+    },
+    {
+      "length": 4,
+      "append": 0,
+      "pages": [
+        2
+      ],
+      "first": 0
+    }
+  ]
+}

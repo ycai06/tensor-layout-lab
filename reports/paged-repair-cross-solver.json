@@ -1,0 +1,82 @@
+{
+  "move-short-reader": {
+    "status": "optimal",
+    "verified": true,
+    "costs": [
+      1,
+      1,
+      1
+    ],
+    "lower_bound_answers": [
+      "unsat",
+      "unsat",
+      "unsat"
+    ]
+  },
+  "share-one-copy": {
+    "status": "optimal",
+    "verified": true,
+    "costs": [
+      1,
+      1,
+      2
+    ],
+    "lower_bound_answers": [
+      "unsat",
+      "unsat",
+      "unsat"
+    ]
+  },
+  "pack-independent-appends": {
+    "status": "optimal",
+    "verified": true,
+    "costs": [
+      1,
+      0,
+      2
+    ],
+    "lower_bound_answers": [
+      "unsat",
+      "unsat",
+      "unsat"
+    ]
+  },
+  "three-writers-one-lease": {
+    "status": "infeasible",
+    "verified": true,
+    "costs": null,
+    "lower_bound_answers": [
+      "unsat",
+      "unsat",
+      "unsat"
+    ]
+  },
+  "three-writers-two-leases": {
+    "status": "optimal",
+    "verified": true,
+    "costs": [
+      2,
+      0,
+      2
+    ],
+    "lower_bound_answers": [
+      "unsat",
+      "unsat",
+      "unsat"
+    ]
+  },
+  "separate-page": {
+    "status": "optimal",
+    "verified": true,
+    "costs": [
+      0,
+      0,
+      0
+    ],
+    "lower_bound_answers": [
+      "unsat",
+      "unsat",
+      "unsat"
+    ]
+  }
+}

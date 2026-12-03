@@ -1,0 +1,62 @@
+{
+  "exact": {
+    "status": "proved",
+    "reason": "partition",
+    "witness": null
+  },
+  "overlapping-peels": {
+    "status": "refuted",
+    "reason": "target read has multiple owners",
+    "witness": {
+      "parameters": {
+        "R": 1,
+        "W": 1,
+        "S": 2
+      },
+      "index": [
+        0,
+        0
+      ],
+      "target": {
+        "storage": "allocation",
+        "element": 2
+      },
+      "pieces": [
+        {
+          "storage": "allocation",
+          "element": 2
+        },
+        null,
+        {
+          "storage": "allocation",
+          "element": 2
+        }
+      ]
+    }
+  },
+  "aligned": {
+    "status": "proved",
+    "reason": "byte_aligned",
+    "witness": null
+  },
+  "bounded": {
+    "status": "proved",
+    "reason": "byte_bounds",
+    "witness": null
+  },
+  "unique": {
+    "status": "proved",
+    "reason": "byte_unique",
+    "witness": null
+  },
+  "prefix-disjoint": {
+    "status": "proved",
+    "reason": "byte_disjoint",
+    "witness": null
+  },
+  "tail-disjoint": {
+    "status": "unknown",
+    "reason": "byte_disjoint: timeout",
+    "witness": null
+  }
+}

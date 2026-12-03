@@ -1,0 +1,58 @@
+{
+  "device": "cuda",
+  "torch": "2.11.0+cu130",
+  "cases": [
+    {
+      "batch": 1,
+      "sequence": 1,
+      "cells": 128,
+      "offset": 128,
+      "strides": [
+        128,
+        32,
+        128,
+        1
+      ],
+      "contiguous_made_copy": false
+    },
+    {
+      "batch": 1,
+      "sequence": 2,
+      "cells": 256,
+      "offset": 128,
+      "strides": [
+        768,
+        32,
+        384,
+        1
+      ],
+      "contiguous_made_copy": true
+    },
+    {
+      "batch": 2,
+      "sequence": 17,
+      "cells": 4352,
+      "offset": 128,
+      "strides": [
+        6528,
+        32,
+        384,
+        1
+      ],
+      "contiguous_made_copy": true
+    },
+    {
+      "batch": 3,
+      "sequence": 127,
+      "cells": 48768,
+      "offset": 128,
+      "strides": [
+        48768,
+        32,
+        384,
+        1
+      ],
+      "contiguous_made_copy": true
+    }
+  ]
+}

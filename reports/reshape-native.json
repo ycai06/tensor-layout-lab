@@ -1,0 +1,18 @@
+{
+  "seed": 10319,
+  "cases": 5000,
+  "numpy": "2.5.5",
+  "torch": "2.11.0+cu130",
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "counts": {
+    "numpy_views": 3758,
+    "numpy_values": 43211,
+    "cpu_views": 1347,
+    "cpu_values": 11947,
+    "cuda_views": 1347,
+    "cuda_values": 11947,
+    "numpy_rejections": 1242,
+    "cpu_rejections": 200,
+    "cuda_rejections": 200
+  }
+}

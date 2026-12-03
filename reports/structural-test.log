@@ -1,0 +1,22 @@
+test_concrete_two_permutations_and_offset (test_certificate.CertificateChecks.test_concrete_two_permutations_and_offset) ... ok
+test_invalid_symbolic_extent_cannot_pass_vacuously (test_certificate.CertificateChecks.test_invalid_symbolic_extent_cannot_pass_vacuously) ... ok
+test_kernel_rejects_false_statement_even_with_matching_shape (test_certificate.CertificateChecks.test_kernel_rejects_false_statement_even_with_matching_shape) ... ok
+test_overlapping_rows_fail_stride_separation (test_certificate.CertificateChecks.test_overlapping_rows_fail_stride_separation) ... ok
+test_reject_unhandled_aliasing_constructions (test_certificate.CertificateChecks.test_reject_unhandled_aliasing_constructions) ... ok
+test_replay_rejects_theorem_replacement (test_certificate.CertificateChecks.test_replay_rejects_theorem_replacement) ... ok
+test_signed_strides_and_singleton_generate_replayable_proof (test_certificate.CertificateChecks.test_signed_strides_and_singleton_generate_replayable_proof) ... ok
+test_all_masked_buffers_and_offsets_unobservable (test_layout.LayoutProperties.test_all_masked_buffers_and_offsets_unobservable) ... ok
+test_broadcast_writes_collide (test_layout.LayoutProperties.test_broadcast_writes_collide) ... ok
+test_empty_interval_rejected (test_layout.LayoutProperties.test_empty_interval_rejected) ... ok
+test_merge_and_permute (test_layout.LayoutProperties.test_merge_and_permute) ... ok
+test_source_offsets_and_aliases (test_layout.LayoutProperties.test_source_offsets_and_aliases) ... ok
+test_split_tail_differs_from_live_padding (test_layout.LayoutProperties.test_split_tail_differs_from_live_padding) ... ok
+test_swizzle_twice (test_layout.LayoutProperties.test_swizzle_twice) ... ok
+test_symbolic_invalid_instance_is_not_assumed_away (test_layout.LayoutProperties.test_symbolic_invalid_instance_is_not_assumed_away) ... ok
+test_symbolic_negative_stride (test_layout.LayoutProperties.test_symbolic_negative_stride) ... ok
+test_symbolic_shape_diff (test_layout.LayoutProperties.test_symbolic_shape_diff) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 20.338s
+
+OK

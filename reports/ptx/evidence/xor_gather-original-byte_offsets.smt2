@@ -1,0 +1,62 @@
+; benchmark generated from python API
+(set-info :status unknown)
+(declare-fun rows () (_ BitVec 13))
+(declare-fun cols () (_ BitVec 13))
+(declare-fun pitch () (_ BitVec 14))
+(declare-fun by () (_ BitVec 10))
+(declare-fun bx () (_ BitVec 8))
+(declare-fun ty () (_ BitVec 2))
+(declare-fun tx () (_ BitVec 5))
+(assert
+ (let ((?x8 ((_ zero_extend 51) rows)))
+ (bvuge ?x8 (_ bv1 64))))
+(assert
+ (let ((?x8 ((_ zero_extend 51) rows)))
+ (bvule ?x8 (_ bv4096 64))))
+(assert
+ (let ((?x10 ((_ zero_extend 51) cols)))
+ (bvuge ?x10 (_ bv1 64))))
+(assert
+ (let ((?x10 ((_ zero_extend 51) cols)))
+ (bvule ?x10 (_ bv4096 64))))
+(assert
+ (let ((?x10 ((_ zero_extend 51) cols)))
+ (let ((?x17 ((_ zero_extend 50) pitch)))
+ (bvuge ?x17 ?x10))))
+(assert
+ (let ((?x17 ((_ zero_extend 50) pitch)))
+ (bvule ?x17 (_ bv8192 64))))
+(assert
+ (let ((?x8 ((_ zero_extend 51) rows)))
+ (bvult (bvmul ((_ zero_extend 54) by) (_ bv4 64)) ?x8)))
+(assert
+ (let ((?x10 ((_ zero_extend 51) cols)))
+ (bvult (bvmul ((_ zero_extend 56) bx) (_ bv32 64)) ?x10)))
+(assert
+ (= (bvand ((_ zero_extend 50) pitch) (_ bv7 64)) (_ bv0 64)))
+(assert
+ (let ((?x13162 (bvadd (bvmul (_ bv4 64) (concat (_ bv0 51) bx tx)) (bvmul (_ bv4 64) (bvmul (concat (_ bv0 51) cols) (concat (_ bv0 52) by ty))))))
+(let ((?x133 (bvmul (_ bv4 32) (concat (_ bv0 22) by))))
+(let ((?x106 (concat (_ bv0 30) ty)))
+(let ((?x134 (bvadd ?x106 ?x133)))
+(let ((?x339 (concat (_ bv0 30) ?x134)))
+(let ((?x15792 (concat (_ bv0 49) cols)))
+(let ((?x102 (bvmul (_ bv32 32) (concat (_ bv0 24) bx))))
+(let ((?x97 (concat (_ bv0 27) tx)))
+(let ((?x125 (bvadd ?x97 ?x102)))
+(let ((?x15852 (concat (bvadd (concat (_ bv0 30) ?x125) (bvmul ?x15792 ?x339)) (_ bv0 2))))
+(let ((?x12450 (concat (_ bv0 51) bx ((_ extract 4 3) tx) (bvxor ((_ extract 0 0) by) ((_ extract 2 2) tx)) (bvxor ty ((_ extract 1 0) tx)))))
+(let ((?x99 (bvmul (_ bv4 64) ?x12450)))
+(let ((?x18543 (bvmul (_ bv4 64) (bvmul (concat (_ bv0 50) pitch) (concat (_ bv0 52) by ty)))))
+(let ((?x252 (bvxor ((_ extract 2 0) tx) (bvadd (concat (_ bv0 1) ty) (bvmul (_ bv4 3) ((_ extract 2 0) by))))))
+(let ((?x15804 (bvadd (bvmul (concat (_ bv0 48) pitch) ?x339) (concat (_ bv0 30) ((_ extract 31 3) ?x125) ?x252))))
+(let ((?x15784 (concat ?x15804 (_ bv0 2))))
+(let (($x165 (not (bvule cols (concat bx tx)))))
+(let (($x15972 (and (= ((_ extract 12 12) rows) (_ bv0 1)) (bvule ((_ extract 11 0) rows) (concat by ty)))))
+(let (($x2930 (not $x15972)))
+(let (($x208 (bvule cols (bvadd (concat (_ bv0 8) tx) (bvmul (_ bv32 13) (concat (_ bv0 5) bx))))))
+(let (($x162 (bvule rows (bvadd (concat (_ bv0 11) ty) (bvmul (_ bv4 13) (concat (_ bv0 3) by))))))
+(let (($x132 (or (not (= ((_ extract 31 13) ?x134) (_ bv0 19))) $x162 (not (= ((_ extract 31 13) ?x125) (_ bv0 19))) $x208)))
+(let (($x129 (not $x132)))
+(and $x129 $x2930 $x165 (not (and (= ?x15784 (bvadd ?x18543 ?x99)) (= ?x15852 ?x13162))))))))))))))))))))))))))))
+(check-sat)

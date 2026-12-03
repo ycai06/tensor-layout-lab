@@ -1,0 +1,53 @@
+{
+  "check": "lowering",
+  "layout": {
+    "shape": [
+      1
+    ],
+    "offset": 2147483647,
+    "ops": [
+      {
+        "op": "pad",
+        "axis": 0,
+        "left": 0,
+        "right": 1
+      }
+    ]
+  },
+  "program": {
+    "instructions": [
+      {
+        "id": "base",
+        "op": "const",
+        "type": "i32",
+        "value": 2147483647
+      },
+      {
+        "id": "lane",
+        "op": "coord",
+        "type": "i32",
+        "axis": 0
+      },
+      {
+        "id": "zero",
+        "op": "const",
+        "type": "i32",
+        "value": 0
+      },
+      {
+        "id": "live",
+        "op": "eq",
+        "a": "lane",
+        "b": "zero"
+      },
+      {
+        "id": "element",
+        "op": "add",
+        "a": "base",
+        "b": "lane"
+      }
+    ],
+    "live": "live",
+    "element": "element"
+  }
+}

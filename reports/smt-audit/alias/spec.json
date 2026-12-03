@@ -1,0 +1,13 @@
+{
+  "check": "injective",
+  "layout": {
+    "shape": [
+      2,
+      3
+    ],
+    "strides": [
+      2,
+      1
+    ]
+  }
+}

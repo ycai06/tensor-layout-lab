@@ -1,0 +1,22 @@
+{
+  "ordered_coordinates": [
+    "p_B",
+    "p_T",
+    "out0",
+    "out1",
+    "out2",
+    "out3",
+    "left0",
+    "left1",
+    "left2",
+    "left3",
+    "left4",
+    "right0",
+    "right1",
+    "right2",
+    "right3"
+  ],
+  "paired_domain": "{ [par_B, par_T, y0, y1, y2, y3, c0 = y0, c1 = y2, c2 = 1, c3 = y1, c4 = y3, c0' = y0, c1' = y1, c2' = y2, c3' = y3] : par_B > 0 and par_T > 0 and 0 <= y0 < par_B and 0 <= y1 <= 3 and 0 <= y2 < par_T and 0 <= y3 <= 31 }",
+  "obligations": 1,
+  "scope": "address equality on translated common live roots"
+}

@@ -1,0 +1,37 @@
+{
+  "seed": 53481,
+  "specifications": 700,
+  "parameter_instances": 1720,
+  "interval_witnesses_replayed": 1108,
+  "interval_smt_witnesses": 451,
+  "smt_outcomes": {
+    "live frame outside allocation": 197,
+    "all live pages valid and append slots exclusively owned": 249,
+    "two appends share a slot": 94,
+    "append overlaps retained token": 139,
+    "missing live page entry": 21
+  },
+  "large_page_size": 1000000000000000000000000000000,
+  "large_safe_segments": 3,
+  "large_overlap": {
+    "parameters": {},
+    "first": {
+      "request": 0,
+      "token": 999999999999999999999999999999,
+      "role": "append",
+      "logical_page": 0,
+      "page_offset": 999999999999999999999999999999,
+      "frame": 4,
+      "key_element": 215999999999999999999999999999976
+    },
+    "second": {
+      "request": 1,
+      "token": 999999999999999999999999999999,
+      "role": "retained",
+      "logical_page": 0,
+      "page_offset": 999999999999999999999999999999,
+      "frame": 4,
+      "key_element": 215999999999999999999999999999976
+    }
+  }
+}

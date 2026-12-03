@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "z3_solver": "5.4.1.0",
+  "timeout_ms": 5000,
+  "status": "proved",
+  "reason": "a strided target view exists at every parameter assignment",
+  "witness": null,
+  "queries": [
+    {
+      "name": "domain_nonempty",
+      "expected": "sat"
+    },
+    {
+      "name": "well_formed",
+      "expected": "unsat"
+    },
+    {
+      "name": "reshape_volume",
+      "expected": "unsat"
+    },
+    {
+      "name": "reshape_boundaries",
+      "expected": "unsat"
+    }
+  ]
+}

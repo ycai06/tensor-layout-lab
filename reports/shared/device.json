@@ -1,0 +1,44 @@
+{
+  "device": "NVIDIA GeForce RTX 5080",
+  "ptx_sha256": "80624966f7ede10a9ad07382c8524ea728e0aca8e104d70c51e0610c60d2fede",
+  "entries": {
+    "split_scalar": {
+      "launches": 36,
+      "ctas": 108,
+      "copied": 18798,
+      "zero_filled": 13458,
+      "guard_words": 2304,
+      "verified_read_words": 10752
+    },
+    "deferred_scalar": {
+      "launches": 36,
+      "ctas": 108,
+      "copied": 18798,
+      "zero_filled": 13458,
+      "guard_words": 2304,
+      "verified_read_words": 10752
+    },
+    "split_vector": {
+      "launches": 42,
+      "ctas": 126,
+      "copied": 150528,
+      "zero_filled": 150528,
+      "guard_words": 2688,
+      "verified_read_words": 100352
+    },
+    "deferred_vector": {
+      "launches": 42,
+      "ctas": 126,
+      "copied": 150528,
+      "zero_filled": 150528,
+      "guard_words": 2688,
+      "verified_read_words": 100352
+    }
+  },
+  "static_ptx": {
+    "copies": 20,
+    "commits": 20,
+    "waits": 52,
+    "barriers": 24
+  }
+}

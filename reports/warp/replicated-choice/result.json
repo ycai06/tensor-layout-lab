@@ -1,0 +1,33 @@
+{
+  "status": "optimal",
+  "lower": 1,
+  "upper": 1,
+  "greedy_rounds": 2,
+  "initial_bound": {
+    "receiver": 1,
+    "values": [
+      2
+    ]
+  },
+  "schedule": [
+    {
+      "offers": [
+        3,
+        null,
+        2
+      ],
+      "reads": [
+        null,
+        2,
+        0
+      ]
+    }
+  ],
+  "queries": [
+    {
+      "budget": 1,
+      "answer": "sat"
+    }
+  ],
+  "timeout_ms": 3000
+}

@@ -1,0 +1,51 @@
+{
+  "snapshot": {
+    "check": "paged_append",
+    "pool": {
+      "frames": 8,
+      "page_size": 4,
+      "heads": 2,
+      "dim": 3,
+      "layout": "HND",
+      "storage": "combined"
+    },
+    "requests": [
+      {
+        "pages": [
+          0
+        ],
+        "first": 0,
+        "length": 1,
+        "append": 1
+      },
+      {
+        "pages": [
+          0
+        ],
+        "first": 0,
+        "length": 1,
+        "append": 0
+      },
+      {
+        "pages": [
+          1
+        ],
+        "first": 1,
+        "length": 1,
+        "append": 1
+      },
+      {
+        "pages": [
+          1
+        ],
+        "first": 1,
+        "length": 1,
+        "append": 0
+      }
+    ]
+  },
+  "parameters": {},
+  "fresh": [
+    6
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "seed": 9071,
+  "count": 24,
+  "counts": {
+    "cases": 24,
+    "cells": 608,
+    "live": 97,
+    "masked": 511
+  },
+  "operations": {
+    "pad": 21,
+    "slice": 24,
+    "tile": 23,
+    "swizzle": 5,
+    "mask": 16,
+    "permute": 20,
+    "merge": 8,
+    "broadcast": 7
+  }
+}

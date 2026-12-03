@@ -1,0 +1,35 @@
+{
+  "check": "reshape_view",
+  "source": {
+    "shape": [
+      [
+        "-",
+        "N",
+        1
+      ],
+      2
+    ],
+    "strides": [
+      2,
+      1
+    ]
+  },
+  "target_shape": [
+    [
+      "*",
+      2,
+      [
+        "-",
+        "N",
+        1
+      ]
+    ]
+  ],
+  "parameters": {
+    "N": [
+      0,
+      null
+    ]
+  },
+  "order": "C"
+}

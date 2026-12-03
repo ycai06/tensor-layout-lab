@@ -1,0 +1,36 @@
+{
+  "original_sha256": "32bff5f79e6354255fbcd8002a91a2e43694d15789f289eae37c7a85a4e2ffc7",
+  "instrumented_sha256": "cccc3c0600f0c6457ec7120608d17303e60af8ad0b6b8b347ade5f02f5d274ed",
+  "observed_store_sites": {
+    "transpose_causal": 1,
+    "xor_gather": 1,
+    "column_halo": 1,
+    "copy_quads": 1
+  },
+  "results": {
+    "transpose_causal": {
+      "launches": 60,
+      "one_writer": 22358,
+      "no_writer": 5226,
+      "guards": 1920
+    },
+    "xor_gather": {
+      "launches": 60,
+      "one_writer": 27584,
+      "no_writer": 0,
+      "guards": 1920
+    },
+    "column_halo": {
+      "launches": 60,
+      "one_writer": 28864,
+      "no_writer": 0,
+      "guards": 1920
+    },
+    "copy_quads": {
+      "launches": 60,
+      "one_writer": 28416,
+      "no_writer": 0,
+      "guards": 1920
+    }
+  }
+}

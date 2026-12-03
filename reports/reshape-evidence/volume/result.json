@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "z3_solver": "5.4.1.0",
+  "timeout_ms": 5000,
+  "status": "refuted",
+  "reason": "element count differs",
+  "witness": {
+    "parameters": {
+      "N": 1
+    },
+    "source_elements": 2,
+    "target_elements": 3
+  },
+  "queries": [
+    {
+      "name": "well_formed",
+      "expected": "unsat"
+    },
+    {
+      "name": "reshape_volume",
+      "expected": "sat"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "extent_range": [
+    1,
+    8
+  ],
+  "signed_stride_range": [
+    -12,
+    12
+  ],
+  "coordinates": 810000,
+  "injective": 28057,
+  "colliding": 11943,
+  "large_integer_digits": 101
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "file": "000-well_formed.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "001-upper_0.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "002-upper_1.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "003-upper_2.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "004-fewer_formulas.smt2",
+    "expected": "unsat"
+  }
+]

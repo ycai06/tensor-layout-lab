@@ -1,0 +1,14 @@
+{
+  "entry": "column_halo",
+  "ptx_sha256": "32bff5f79e6354255fbcd8002a91a2e43694d15789f289eae37c7a85a4e2ffc7",
+  "negative_variant": "zero_halo",
+  "negative_inputs": {
+    "rows": 6,
+    "cols": 31,
+    "pitch": 48,
+    "bx": 1,
+    "by": 0,
+    "tx": 0,
+    "ty": 3
+  }
+}

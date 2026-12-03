@@ -1,0 +1,34 @@
+[
+  {
+    "file": "000-well_formed.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "001-upper_0.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "002-upper_1.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "003-upper_2.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "004-upper_3.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "005-mandatory_0.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "006-mandatory_2.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "007-mandatory_3.smt2",
+    "expected": "unsat"
+  }
+]

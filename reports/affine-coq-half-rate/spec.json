@@ -1,0 +1,40 @@
+{
+  "check": "affine_fit",
+  "layout": {
+    "shape": [
+      "N",
+      2
+    ],
+    "strides": [
+      1,
+      0
+    ],
+    "ops": [
+      {
+        "op": "merge",
+        "axis": 0
+      },
+      {
+        "op": "mask",
+        "predicate": [
+          "=",
+          [
+            "mod",
+            [
+              "idx",
+              0
+            ],
+            2
+          ],
+          0
+        ]
+      }
+    ]
+  },
+  "parameters": {
+    "N": [
+      1,
+      null
+    ]
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "profile": "device",
+  "python": "3.14.4",
+  "z3_solver": "5.4.1.0",
+  "steps": {
+    "piecewise-device/device": {
+      "seconds": 0.61,
+      "result": {
+        "device": "NVIDIA GeForce RTX 5080",
+        "ptx_sha256": "120b90409dcd141ab7b1cf373ca96353cba9e0948f16ec58e47227f9b74bfca1",
+        "total": {
+          "launches": 132,
+          "compared_output_words": 29728,
+          "compared_output_guards": 4224
+        },
+        "cases": {
+          "one-bit": {
+            "formulas": 3,
+            "launches": 40,
+            "compared_output_words": 4192,
+            "compared_output_guards": 1280
+          },
+          "two-bit": {
+            "formulas": 7,
+            "launches": 40,
+            "compared_output_words": 8384,
+            "compared_output_guards": 1280
+          },
+          "three-bit": {
+            "formulas": 15,
+            "launches": 40,
+            "compared_output_words": 16768,
+            "compared_output_guards": 1280
+          },
+          "three-rows": {
+            "formulas": 2,
+            "launches": 4,
+            "compared_output_words": 96,
+            "compared_output_guards": 128
+          },
+          "four-rows": {
+            "formulas": 4,
+            "launches": 4,
+            "compared_output_words": 128,
+            "compared_output_guards": 128
+          },
+          "five-rows": {
+            "formulas": 5,
+            "launches": 4,
+            "compared_output_words": 160,
+            "compared_output_guards": 128
+          }
+        }
+      }
+    },
+    "ptx/device": {
+      "seconds": 0.218,
+      "result": {
+        "device": "NVIDIA GeForce RTX 5080",
+        "driver_version": 13020,
+        "ptx_sha256": "32bff5f79e6354255fbcd8002a91a2e43694d15789f289eae37c7a85a4e2ffc7",
+        "work": {
+          "transpose_causal": {
+            "stored_words": 55704,
+            "launches": 70,
+            "source_words_inspected": 69231,
+            "output_words_inspected": 63307,
+            "guard_words": 4480
+          },
+          "xor_gather": {
+            "stored_words": 63307,
+            "launches": 70,
+            "source_words_inspected": 72280,
+            "output_words_inspected": 63307,
+            "guard_words": 4480
+          },
+          "column_halo": {
+            "stored_words": 64865,
+            "launches": 70,
+            "source_words_inspected": 69231,
+            "output_words_inspected": 64865,
+            "guard_words": 4480
+          },
+          "copy_quads": {
+            "stored_words": 64472,
+            "launches": 70,
+            "source_words_inspected": 71432,
+            "output_words_inspected": 64472,
+            "guard_words": 4480
+          }
+        },
+        "hardware_replayed_controls": [
+          "top_left",
+          "plain_column",
+          "zero_halo",
+          "reversed_words"
+        ]
+      }
+    },
+    "ptx/store-counts": {
+      "seconds": 0.163,
+      "result": {
+        "original_sha256": "32bff5f79e6354255fbcd8002a91a2e43694d15789f289eae37c7a85a4e2ffc7",
+        "instrumented_sha256": "cccc3c0600f0c6457ec7120608d17303e60af8ad0b6b8b347ade5f02f5d274ed",
+        "observed_store_sites": {
+          "transpose_causal": 1,
+          "xor_gather": 1,
+          "column_halo": 1,
+          "copy_quads": 1
+        },
+        "results": {
+          "transpose_causal": {
+            "launches": 60,
+            "one_writer": 22358,
+            "no_writer": 5226,
+            "guards": 1920
+          },
+          "xor_gather": {
+            "launches": 60,
+            "one_writer": 27584,
+            "no_writer": 0,
+            "guards": 1920
+          },
+          "column_halo": {
+            "launches": 60,
+            "one_writer": 28864,
+            "no_writer": 0,
+            "guards": 1920
+          },
+          "copy_quads": {
+            "launches": 60,
+            "one_writer": 28416,
+            "no_writer": 0,
+            "guards": 1920
+          }
+        }
+      }
+    },
+    "shared/device": {
+      "seconds": 1.031,
+      "result": {
+        "device": "NVIDIA GeForce RTX 5080",
+        "ptx_sha256": "80624966f7ede10a9ad07382c8524ea728e0aca8e104d70c51e0610c60d2fede",
+        "entries": {
+          "split_scalar": {
+            "launches": 36,
+            "ctas": 108,
+            "copied": 18798,
+            "zero_filled": 13458,
+            "guard_words": 2304,
+            "verified_read_words": 10752
+          },
+          "deferred_scalar": {
+            "launches": 36,
+            "ctas": 108,
+            "copied": 18798,
+            "zero_filled": 13458,
+            "guard_words": 2304,
+            "verified_read_words": 10752
+          },
+          "split_vector": {
+            "launches": 42,
+            "ctas": 126,
+            "copied": 150528,
+            "zero_filled": 150528,
+            "guard_words": 2688,
+            "verified_read_words": 100352
+          },
+          "deferred_vector": {
+            "launches": 42,
+            "ctas": 126,
+            "copied": 150528,
+            "zero_filled": 150528,
+            "guard_words": 2688,
+            "verified_read_words": 100352
+          }
+        },
+        "static_ptx": {
+          "copies": 20,
+          "commits": 20,
+          "waits": 52,
+          "barriers": 24
+        }
+      }
+    },
+    "shared/optimized-device": {
+      "seconds": 0.284,
+      "result": {
+        "ptx_sha256": "8c3f88326d44ea2eaa1a942bc120dd2a67a0a00932fab0a84e9a3ff7e3015509",
+        "schedules": {
+          "optimal_t8_s4_l0": {
+            "barriers": 3,
+            "launches": 8,
+            "ctas": 40,
+            "copied": 25660,
+            "zero_filled": 56260,
+            "guards": 512
+          },
+          "optimal_t8_s4_l1": {
+            "barriers": 4,
+            "launches": 8,
+            "ctas": 40,
+            "copied": 25660,
+            "zero_filled": 56260,
+            "guards": 512
+          },
+          "optimal_t8_s4_l2": {
+            "barriers": 4,
+            "launches": 8,
+            "ctas": 40,
+            "copied": 25660,
+            "zero_filled": 56260,
+            "guards": 512
+          },
+          "optimal_t8_s4_l3": {
+            "barriers": 6,
+            "launches": 8,
+            "ctas": 40,
+            "copied": 25660,
+            "zero_filled": 56260,
+            "guards": 512
+          },
+          "optimal_t11_s3_l0": {
+            "barriers": 7,
+            "launches": 8,
+            "ctas": 40,
+            "copied": 35260,
+            "zero_filled": 77380,
+            "guards": 512
+          },
+          "optimal_t11_s3_l2": {
+            "barriers": 10,
+            "launches": 8,
+            "ctas": 40,
+            "copied": 35260,
+            "zero_filled": 77380,
+            "guards": 512
+          },
+          "optimal_t16_s4_l0": {
+            "barriers": 7,
+            "launches": 8,
+            "ctas": 40,
+            "copied": 51260,
+            "zero_filled": 112580,
+            "guards": 512
+          },
+          "optimal_t16_s4_l3": {
+            "barriers": 14,
+            "launches": 8,
+            "ctas": 40,
+            "copied": 51260,
+            "zero_filled": 112580,
+            "guards": 512
+          },
+          "optimal_t2_s4_l4": {
+            "barriers": 1,
+            "launches": 8,
+            "ctas": 40,
+            "copied": 6460,
+            "zero_filled": 14020,
+            "guards": 512
+          }
+        }
+      }
+    }
+  },
+  "status": "passed",
+  "seconds": 2.306
+}

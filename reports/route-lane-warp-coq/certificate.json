@@ -1,0 +1,36 @@
+{
+  "minimum_scope": "cta",
+  "attempts": [
+    {
+      "scope": "thread",
+      "destination": 8,
+      "joint_target": 1040,
+      "annihilator": 1026
+    },
+    {
+      "scope": "warp",
+      "destination": 8,
+      "joint_target": 16,
+      "annihilator": 1040
+    },
+    {
+      "scope": "cta",
+      "route": {
+        "output_bits": 10,
+        "columns": [
+          1,
+          2,
+          4,
+          256,
+          16,
+          32,
+          64,
+          128,
+          8,
+          512
+        ],
+        "offset": 0
+      }
+    }
+  ]
+}

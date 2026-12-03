@@ -1,0 +1,16 @@
+; benchmark generated from python API
+(set-info :status unknown)
+(declare-fun index_1 () Int)
+(declare-fun index_0 () Int)
+(assert
+ (let ((?x437 (ubv_to_int (bvxor ((_ int_to_bv 2) index_0) ((_ int_to_bv 2) index_1)))))
+(let ((?x1186 (mod index_1 4)))
+(let ((?x31 (* (- 1) ?x1186)))
+(let ((?x272 (* 8 index_0)))
+(let ((?x723 (+ ?x272 index_1 ?x31 ?x437)))
+(let ((?x447 (+ (+ 0 (* (* 1 1) 0)) (* (* 1 index_0) 9))))
+(let (($x63 (= ?x1186 0)))
+(let (($x667 (= (mod index_0 4) 3)))
+(let (($x910 (and (and (>= index_0 0) (> 5 index_0)) (and (>= index_1 0) (> 8 index_1)))))
+(and $x910 true $x667 $x63 (and (distinct (+ ?x447 (* (* 1 index_1) 1)) ?x723) true))))))))))))
+(check-sat)

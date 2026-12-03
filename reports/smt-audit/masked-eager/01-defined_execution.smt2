@@ -1,0 +1,15 @@
+; benchmark generated from python API
+(set-info :status unknown)
+(declare-fun index_0 () Int)
+(assert
+ (let (($x109 (not true)))
+(let (($x202 (= 0 index_0)))
+(let (($x92 (and true $x202 $x109)))
+(let (($x84 (and true (or (< (+ 2147483647 index_0) (- 2147483648)) (> (+ 2147483647 index_0) 2147483647)))))
+(let (($x171 (and true $x109)))
+(let (($x54 (and true (or (< 0 (- 2147483648)) (> 0 2147483647)))))
+(let (($x50 (and true (or (< index_0 (- 2147483648)) (> index_0 2147483647)))))
+(let (($x36 (and true (or (< 2147483647 (- 2147483648)) (> 2147483647 2147483647)))))
+(let (($x61 (and (and (>= index_0 0) (> 2 index_0)))))
+(and $x61 (or $x36 $x50 $x54 $x171 $x171 $x171 $x171 $x84 $x109 $x92))))))))))))
+(check-sat)

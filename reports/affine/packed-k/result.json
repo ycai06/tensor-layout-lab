@@ -1,0 +1,224 @@
+{
+  "status": "proved",
+  "features": [
+    {
+      "axis": null,
+      "scale": 1
+    },
+    {
+      "axis": 0,
+      "scale": "T"
+    },
+    {
+      "axis": 1,
+      "scale": 1
+    },
+    {
+      "axis": 2,
+      "scale": 1
+    },
+    {
+      "axis": 3,
+      "scale": 1
+    }
+  ],
+  "samples": [
+    {
+      "parameters": {
+        "B": 1,
+        "T": 1
+      },
+      "index": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "address": 128,
+      "storage": "packed",
+      "feature_values": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "B": 3,
+        "T": 64
+      },
+      "index": [
+        0,
+        0,
+        62,
+        0
+      ],
+      "address": 23936,
+      "storage": "packed",
+      "feature_values": [
+        1,
+        0,
+        0,
+        62,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "B": 51,
+        "T": 64
+      },
+      "index": [
+        32,
+        0,
+        62,
+        0
+      ],
+      "address": 810368,
+      "storage": "packed",
+      "feature_values": [
+        1,
+        2048,
+        0,
+        62,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "B": 1,
+        "T": 1
+      },
+      "index": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "address": 161,
+      "storage": "packed",
+      "feature_values": [
+        1,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "parameters": {
+        "B": 1,
+        "T": 1
+      },
+      "index": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "address": 129,
+      "storage": "packed",
+      "feature_values": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "coordinates": {
+    "V": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "W": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        -1,
+        0,
+        0
+      ]
+    ],
+    "fixed": [
+      128,
+      384,
+      384,
+      33,
+      -32
+    ],
+    "obstruction": null
+  },
+  "base": [
+    128,
+    384,
+    32,
+    384,
+    1
+  ],
+  "free_directions": []
+}

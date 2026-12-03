@@ -1,0 +1,10 @@
+[
+  {
+    "file": "000-well_formed.smt2",
+    "expected": "unsat"
+  },
+  {
+    "file": "001-empty_view.smt2",
+    "expected": "unsat"
+  }
+]

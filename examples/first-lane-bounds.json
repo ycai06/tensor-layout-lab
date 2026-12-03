@@ -1,0 +1,57 @@
+{
+  "parameters": {
+    "R": [
+      1,
+      null
+    ],
+    "W": [
+      1,
+      null
+    ]
+  },
+  "where": [],
+  "access": {
+    "view": {
+      "shape": [
+        "R",
+        "W"
+      ],
+      "storage": "rows",
+      "strides": [
+        "W",
+        1
+      ],
+      "offset": 0,
+      "ops": [
+        {
+          "op": "tile",
+          "axis": 1,
+          "size": 4
+        },
+        {
+          "op": "slice",
+          "axis": 2,
+          "start": 0,
+          "step": 1,
+          "count": 1
+        },
+        {
+          "op": "merge",
+          "axis": 1
+        }
+      ]
+    },
+    "element_bytes": 4,
+    "access_bytes": 16
+  },
+  "check": "byte_bounds",
+  "capacity_bytes": [
+    "*",
+    4,
+    [
+      "*",
+      "R",
+      "W"
+    ]
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "first-lane-bounds": {
+    "status": "refuted",
+    "reason": "byte interval outside allocation",
+    "witness": {
+      "parameters": {
+        "R": 1,
+        "W": 1
+      },
+      "first": {
+        "index": [
+          0,
+          0
+        ],
+        "read": {
+          "storage": "rows",
+          "element": 0
+        },
+        "bytes": [
+          0,
+          16
+        ]
+      },
+      "capacity_bytes": 4
+    }
+  },
+  "first-lane-unique": {
+    "status": "refuted",
+    "reason": "live byte intervals intersect",
+    "witness": {
+      "parameters": {
+        "R": 4,
+        "W": 6
+      },
+      "first": {
+        "index": [
+          2,
+          0
+        ],
+        "read": {
+          "storage": "rows",
+          "element": 12
+        },
+        "bytes": [
+          48,
+          64
+        ]
+      },
+      "second": {
+        "index": [
+          1,
+          1
+        ],
+        "read": {
+          "storage": "rows",
+          "element": 10
+        },
+        "bytes": [
+          40,
+          56
+        ]
+      },
+      "intersection": [
+        48,
+        56
+      ]
+    }
+  },
+  "first-lane-aligned": {
+    "status": "refuted",
+    "reason": "misaligned byte access",
+    "witness": {
+      "parameters": {
+        "R": 2,
+        "W": 1
+      },
+      "first": {
+        "index": [
+          1,
+          0
+        ],
+        "read": {
+          "storage": "rows",
+          "element": 1
+        },
+        "bytes": [
+          4,
+          20
+        ]
+      },
+      "alignment": 16,
+      "base_residue": 0,
+      "remainder": 4
+    }
+  },
+  "full-vector-bounds": {
+    "status": "proved",
+    "reason": "byte_bounds",
+    "witness": null
+  },
+  "full-vector-unique": {
+    "status": "proved",
+    "reason": "byte_unique",
+    "witness": null
+  },
+  "full-vector-aligned": {
+    "status": "refuted",
+    "reason": "misaligned byte access",
+    "witness": {
+      "parameters": {
+        "R": 6,
+        "W": 10
+      },
+      "first": {
+        "index": [
+          1,
+          0
+        ],
+        "read": {
+          "storage": "rows",
+          "element": 10
+        },
+        "bytes": [
+          40,
+          56
+        ]
+      },
+      "alignment": 16,
+      "base_residue": 0,
+      "remainder": 8
+    }
+  },
+  "pitched-bounds": {
+    "status": "proved",
+    "reason": "byte_bounds",
+    "witness": null
+  },
+  "pitched-unique": {
+    "status": "proved",
+    "reason": "byte_unique",
+    "witness": null
+  },
+  "pitched-aligned": {
+    "status": "proved",
+    "reason": "byte_aligned",
+    "witness": null
+  },
+  "packed-qk": {
+    "status": "proved",
+    "reason": "byte_disjoint",
+    "witness": null
+  },
+  "shifted-qk": {
+    "status": "refuted",
+    "reason": "live byte intervals intersect",
+    "witness": {
+      "parameters": {
+        "B": 1,
+        "T": 1
+      },
+      "first": {
+        "index": [
+          0,
+          3,
+          0,
+          31
+        ],
+        "read": {
+          "storage": "packed",
+          "element": 127
+        },
+        "bytes": [
+          508,
+          512
+        ]
+      },
+      "second": {
+        "index": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "read": {
+          "storage": "packed",
+          "element": 127
+        },
+        "bytes": [
+          508,
+          512
+        ]
+      },
+      "intersection": [
+        508,
+        512
+      ]
+    }
+  }
+}

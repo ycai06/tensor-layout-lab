@@ -1,0 +1,48 @@
+{
+  "status": "race",
+  "word": 0,
+  "pair": [
+    9,
+    2
+  ],
+  "schedules": [
+    {
+      "order": [
+        1,
+        6,
+        3,
+        7,
+        8,
+        0,
+        4,
+        9,
+        10,
+        2,
+        5
+      ],
+      "first_mismatch": {
+        "read": 9,
+        "word": 0,
+        "expected": 7,
+        "actual": null,
+        "writer": null
+      }
+    },
+    {
+      "order": [
+        1,
+        6,
+        2,
+        3,
+        7,
+        8,
+        0,
+        4,
+        9,
+        5,
+        10
+      ],
+      "first_mismatch": null
+    }
+  ]
+}

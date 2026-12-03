@@ -1,0 +1,30 @@
+{
+  "specifications": 250,
+  "seed": 41942,
+  "parameter_instances": 3399,
+  "concrete_live_reads": 19494,
+  "replayed": 66,
+  "separation_methods": {
+    "positive gap": 48,
+    "affine factors": 170,
+    "negative gap": 47,
+    "residues mod 2": 1
+  },
+  "decisions": [
+    {
+      "oracle": "proved",
+      "checker": "proved",
+      "count": 172
+    },
+    {
+      "oracle": "proved",
+      "checker": "unknown",
+      "count": 12
+    },
+    {
+      "oracle": "refuted",
+      "checker": "refuted",
+      "count": 66
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+# Use a system installation or the locally extracted Ubuntu packages.
+set -euo pipefail
+root=$(cd "$(dirname "$0")/.." && pwd)
+tool=${1:?provide coqc or coqchk}
+shift
+case "$tool" in coqc|coqchk|coqtop) ;; *) exit 2 ;; esac
+if command -v "$tool" >/dev/null; then exec "$tool" "$@"; fi
+shopt -s nullglob
+dirs=("$root"/.tools/coq/usr/lib/*/ocaml/*/coq)
+if [[ ${#dirs[@]} != 1 ]]; then echo 'Install Coq 8.20 or extract its packages under .tools/coq.' >&2; exit 2; fi
+export COQLIB=${dirs[0]}
+export OCAMLPATH=${COQLIB%/*}
+export COQCORELIB="$OCAMLPATH/coq-core"
+export OCAMLFIND_CONF="$root/.tools/findlib.conf"
+if [[ ! -f "$OCAMLFIND_CONF" ]]; then
+    printf 'path="%s"\n' "$OCAMLPATH" > "$OCAMLFIND_CONF"
+fi
+exec "$root/.tools/coq/usr/bin/$tool" "$@"

@@ -1,0 +1,45 @@
+{
+  "attained_for_all_positive_B_T": true,
+  "max_element": "384*B*T-129",
+  "minimum_capacity_in_elements": "384*B*T-128",
+  "coordinate": [
+    [
+      "-",
+      "B",
+      1
+    ],
+    3,
+    [
+      "-",
+      "T",
+      1
+    ],
+    31
+  ],
+  "one_element_short": {
+    "status": "refuted",
+    "reason": "out-of-bounds element",
+    "witness": {
+      "parameters": {
+        "B": 2,
+        "T": 1
+      },
+      "first": {
+        "index": [
+          1,
+          3,
+          0,
+          31
+        ],
+        "read": {
+          "storage": "packed",
+          "element": 639
+        }
+      },
+      "capacity": 639
+    },
+    "property": "in_bounds"
+  },
+  "concrete_shapes": 54,
+  "concrete_live_reads": 120960
+}

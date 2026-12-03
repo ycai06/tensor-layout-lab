@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "z3_solver": "5.4.1.0",
+  "timeout_ms": 2000,
+  "status": "proved",
+  "reason": "equivalent",
+  "witness": null,
+  "queries": [
+    {
+      "name": "well_formed",
+      "expected": "unsat"
+    },
+    {
+      "name": "shape",
+      "expected": "unsat"
+    },
+    {
+      "name": "equivalent",
+      "expected": "unsat"
+    }
+  ]
+}

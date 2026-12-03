@@ -1,0 +1,40 @@
+{
+  "check": "equivalent",
+  "parameters": {
+    "N": [
+      1,
+      null
+    ]
+  },
+  "left": {
+    "shape": [
+      "N"
+    ],
+    "ops": [
+      {
+        "op": "tile",
+        "axis": 0,
+        "size": 8
+      }
+    ]
+  },
+  "right": {
+    "shape": [
+      "N"
+    ],
+    "ops": [
+      {
+        "op": "tile",
+        "axis": 0,
+        "size": 8
+      },
+      {
+        "op": "slice",
+        "axis": 1,
+        "start": 7,
+        "step": -1,
+        "count": 8
+      }
+    ]
+  }
+}

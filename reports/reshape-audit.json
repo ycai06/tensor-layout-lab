@@ -1,0 +1,313 @@
+{
+  "seed": 50471,
+  "counts": {
+    "cases": 8802,
+    "possible": 3178,
+    "impossible": 5624,
+    "cells": 147998,
+    "solver": 200
+  },
+  "huge_witness": {
+    "parameters": {},
+    "forced_strides": [
+      1
+    ],
+    "unit_probes": [
+      {
+        "axis": 0,
+        "flat": 1,
+        "source_coordinate": [
+          0,
+          1
+        ],
+        "address": 1
+      }
+    ],
+    "flat": 1000000000000000000000000000000,
+    "source_coordinate": [
+      1,
+      0
+    ],
+    "target_coordinate": [
+      1000000000000000000000000000000
+    ],
+    "source_address": 1000000000000000000000000000001,
+    "forced_target_address": 1000000000000000000000000000000
+  },
+  "symbolic": {
+    "qkv-merge": {
+      "replay": "verified",
+      "archived_status": "proved",
+      "current_status": "proved",
+      "witness_replayed": false,
+      "queries": [
+        {
+          "name": "well_formed",
+          "archived": "unsat",
+          "regenerated": "unsat",
+          "cvc5": "unsat"
+        },
+        {
+          "name": "reshape_volume",
+          "archived": "unsat",
+          "regenerated": "unsat",
+          "cvc5": "unsat"
+        },
+        {
+          "name": "reshape_boundaries",
+          "archived": "unsat",
+          "regenerated": "unsat",
+          "cvc5": "unsat"
+        }
+      ]
+    },
+    "qkv-flatten": {
+      "replay": "verified",
+      "archived_status": "refuted",
+      "current_status": "refuted",
+      "witness_replayed": true,
+      "queries": [
+        {
+          "name": "well_formed",
+          "archived": "unsat",
+          "regenerated": "unsat",
+          "cvc5": "unsat"
+        },
+        {
+          "name": "reshape_volume",
+          "archived": "unsat",
+          "regenerated": "unsat",
+          "cvc5": "unsat"
+        },
+        {
+          "name": "reshape_boundaries",
+          "archived": "sat",
+          "regenerated": "sat",
+          "cvc5": "sat"
+        }
+      ]
+    },
+    "symbolic-singleton": {
+      "replay": "verified",
+      "archived_status": "proved",
+      "current_status": "proved",
+      "witness_replayed": false,
+      "queries": [
+        {
+          "name": "well_formed",
+          "archived": "unsat",
+          "regenerated": "unsat",
+          "cvc5": "unsat"
+        },
+        {
+          "name": "reshape_volume",
+          "archived": "unsat",
+          "regenerated": "unsat",
+          "cvc5": "unsat"
+        },
+        {
+          "name": "reshape_boundaries",
+          "archived": "unsat",
+          "regenerated": "unsat",
+          "cvc5": "unsat"
+        }
+      ]
+    },
+    "reversed": {
+      "replay": "verified",
+      "archived_status": "proved",
+      "current_status": "proved",
+      "witness_replayed": false,
+      "queries": [
+        {
+          "name": "well_formed",
+          "archived": "unsat",
+          "regenerated": "unsat",
+          "cvc5": "unsat"
+        },
+        {
+          "name": "reshape_volume",
+          "archived": "unsat",
+          "regenerated": "unsat",
+          "cvc5": "unsat"
+        },
+        {
+          "name": "reshape_boundaries",
+          "archived": "unsat",
+          "regenerated": "unsat",
+          "cvc5": "unsat"
+        }
+      ]
+    },
+    "broadcast-chunk": {
+      "replay": "verified",
+      "archived_status": "proved",
+      "current_status": "proved",
+      "witness_replayed": false,
+      "queries": [
+        {
+          "name": "well_formed",
+          "archived": "unsat",
+          "regenerated": "unsat",
+          "cvc5": "unsat"
+        },
+        {
+          "name": "reshape_volume",
+          "archived": "unsat",
+          "regenerated": "unsat",
+          "cvc5": "unsat"
+        },
+        {
+          "name": "reshape_boundaries",
+          "archived": "unsat",
+          "regenerated": "unsat",
+          "cvc5": "unsat"
+        }
+      ]
+    },
+    "size-one-conditional": {
+      "replay": "verified",
+      "archived_status": "proved",
+      "current_status": "proved",
+      "witness_replayed": false,
+      "queries": [
+        {
+          "name": "well_formed",
+          "archived": "unsat",
+          "regenerated": "unsat",
+          "cvc5": "unsat"
+        },
+        {
+          "name": "reshape_volume",
+          "archived": "unsat",
+          "regenerated": "unsat",
+          "cvc5": "unsat"
+        },
+        {
+          "name": "reshape_boundaries",
+          "archived": "unsat",
+          "regenerated": "unsat",
+          "cvc5": "unsat"
+        }
+      ]
+    },
+    "one-gap": {
+      "replay": "verified",
+      "archived_status": "refuted",
+      "current_status": "refuted",
+      "witness_replayed": true,
+      "queries": [
+        {
+          "name": "well_formed",
+          "archived": "unsat",
+          "regenerated": "unsat",
+          "cvc5": "unsat"
+        },
+        {
+          "name": "reshape_volume",
+          "archived": "unsat",
+          "regenerated": "unsat",
+          "cvc5": "unsat"
+        },
+        {
+          "name": "reshape_boundaries",
+          "archived": "sat",
+          "regenerated": "sat",
+          "cvc5": "sat"
+        }
+      ]
+    },
+    "fortran-pitched": {
+      "replay": "verified",
+      "archived_status": "proved",
+      "current_status": "proved",
+      "witness_replayed": false,
+      "queries": [
+        {
+          "name": "well_formed",
+          "archived": "unsat",
+          "regenerated": "unsat",
+          "cvc5": "unsat"
+        },
+        {
+          "name": "reshape_volume",
+          "archived": "unsat",
+          "regenerated": "unsat",
+          "cvc5": "unsat"
+        },
+        {
+          "name": "reshape_boundaries",
+          "archived": "unsat",
+          "regenerated": "unsat",
+          "cvc5": "unsat"
+        }
+      ]
+    },
+    "volume": {
+      "replay": "verified",
+      "archived_status": "refuted",
+      "current_status": "refuted",
+      "witness_replayed": true,
+      "queries": [
+        {
+          "name": "well_formed",
+          "archived": "unsat",
+          "regenerated": "unsat",
+          "cvc5": "unsat"
+        },
+        {
+          "name": "reshape_volume",
+          "archived": "sat",
+          "regenerated": "sat",
+          "cvc5": "sat"
+        }
+      ]
+    },
+    "product-condition": {
+      "replay": "verified",
+      "archived_status": "proved",
+      "current_status": "proved",
+      "witness_replayed": false,
+      "queries": [
+        {
+          "name": "domain_nonempty",
+          "archived": "sat",
+          "regenerated": "sat",
+          "cvc5": "sat"
+        },
+        {
+          "name": "well_formed",
+          "archived": "unsat",
+          "regenerated": "unsat",
+          "cvc5": "unsat"
+        },
+        {
+          "name": "reshape_volume",
+          "archived": "unsat",
+          "regenerated": "unsat",
+          "cvc5": "unsat"
+        },
+        {
+          "name": "reshape_boundaries",
+          "archived": "unsat",
+          "regenerated": "unsat",
+          "cvc5": "unsat"
+        }
+      ]
+    },
+    "invalid": {
+      "replay": "verified",
+      "archived_status": "invalid",
+      "current_status": "invalid",
+      "witness_replayed": true,
+      "queries": [
+        {
+          "name": "well_formed",
+          "archived": "sat",
+          "regenerated": "sat",
+          "cvc5": "sat"
+        }
+      ]
+    }
+  }
+}

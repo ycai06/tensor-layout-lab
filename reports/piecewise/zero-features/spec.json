@@ -1,0 +1,15 @@
+{
+  "check": "piecewise_affine",
+  "periods": [
+    2
+  ],
+  "features": [],
+  "layout": {
+    "shape": [
+      4
+    ],
+    "strides": [
+      0
+    ]
+  }
+}

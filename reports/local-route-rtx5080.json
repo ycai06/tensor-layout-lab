@@ -1,0 +1,26 @@
+[
+  {
+    "case": "same",
+    "slots_verified": 1024,
+    "communication_opcodes": [],
+    "lane_dependent_selection": false
+  },
+  {
+    "case": "register-swap",
+    "slots_verified": 1024,
+    "communication_opcodes": [],
+    "lane_dependent_selection": false
+  },
+  {
+    "case": "replicated-owners",
+    "slots_verified": 256,
+    "communication_opcodes": [],
+    "lane_dependent_selection": false
+  },
+  {
+    "case": "replica-selection",
+    "slots_verified": 256,
+    "communication_opcodes": [],
+    "lane_dependent_selection": true
+  }
+]

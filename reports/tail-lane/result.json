@@ -1,0 +1,40 @@
+{
+  "status": "refuted",
+  "reason": "mask mismatch",
+  "witness": {
+    "parameters": {
+      "N": 1
+    },
+    "first": {
+      "index": [
+        0,
+        7
+      ],
+      "read": null
+    },
+    "second": {
+      "index": [
+        0,
+        7
+      ],
+      "read": {
+        "storage": "tensor",
+        "element": 0
+      }
+    }
+  },
+  "queries": [
+    {
+      "name": "well_formed",
+      "expected": "unsat"
+    },
+    {
+      "name": "shape",
+      "expected": "unsat"
+    },
+    {
+      "name": "equivalent",
+      "expected": "sat"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "z3_solver": "5.4.1.0",
+  "timeout_ms": 2000,
+  "status": "refuted",
+  "reason": "two live indices alias",
+  "witness": {
+    "parameters": {},
+    "first": {
+      "index": [
+        1,
+        0
+      ],
+      "read": {
+        "storage": "tensor",
+        "element": 2
+      }
+    },
+    "second": {
+      "index": [
+        0,
+        2
+      ],
+      "read": {
+        "storage": "tensor",
+        "element": 2
+      }
+    }
+  },
+  "queries": [
+    {
+      "name": "well_formed",
+      "expected": "unsat"
+    },
+    {
+      "name": "injective",
+      "expected": "sat"
+    }
+  ]
+}
