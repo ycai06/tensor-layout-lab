@@ -1,23 +1,27 @@
-# Tensor layout lab
+# Tensor Layout Lab
 
-This research project checks what a GPU tensor view reads. A view maps an output index either to a pair of buffer name and element address, or to a suppressed read. The first verifier compares output shapes and these maps over declared integer parameter ranges.
+A tensor can have the expected shape and stay inside its allocation while reading the wrong data. This verifier checks which element each logical index reads, including whether a mask suppresses the read. It supports symbolic dimensions, signed strides, bounds and alias checks. A refutation includes coordinates you can replay.
 
-Run from this directory with Python 3.14 and the Z3 version in requirements.txt.
+The research report follows a packed-attention example where changing one stride makes a key read return a value from the previous token. It also shows why a two-bit XOR swizzle fits six affine formulas on an 11×11 square and needs seven on 12×12. [Read the research report](REPORT.md)
+
+## Quick start
+
+Run these commands from the repository root with Python 3.14.
 
 ```sh
-.venv/bin/python -m unittest discover -s tests -v
-.venv/bin/python -m layoutlab examples/qkv-correct.json --evidence /tmp/qkv-proof
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python -m layoutlab examples/qkv-correct.json
 .venv/bin/python -m layoutlab examples/qkv-missing-three.json
-.venv/bin/python -m research.differential --count 300
 ```
 
-Exit codes are 0 for a proved property, 1 for a counterexample, 2 for an invalid specification or command error, and 3 for an inconclusive solver result. Each evidence directory contains the source specification, expected answers and solver queries in SMT-LIB format. Run an individual query with `.venv/bin/z3 path/to/query.smt2`. An UNSAT result depends on Z3 and the correctness of the encoder. The forward materializer provides a separate small-domain check.
+The first check prints `proved`. The second prints `refuted` and exits with code 1. On the second token, the expected element is 512 and the faulty view reads 256. To see how the verifier obtained the result, pass `--evidence NEW_DIRECTORY`, then run `.venv/bin/python -m layoutlab.replay NEW_DIRECTORY`. The directory contains the specification, the solver queries and the expected results. Exit codes 2 and 3 mean invalid input and inconclusive, respectively.
 
-**Example.** A packed K tensor shares storage with Q and V. For four heads and head width 32, the token stride of K is 384 elements. Using a stride of 128 reads element 256 for token 1 in the first head, while the correct address is 512. The symbolic check covers positive batch and sequence lengths with these fixed head dimensions. The RTX 5080 probe also reads every K value on four concrete shapes, including a sequence of 127 tokens. It compares observable values across the contiguous copy while inspecting storage identity separately. A singleton axis can legally have different concrete strides for the same address map.
+If your Python installation lacks the venv bootstrap package, the tested setup is `python3 -m venv --without-pip .venv` followed by `pip --python .venv/bin/python install -r requirements.txt`.
 
-The current model uses mathematical integers, positive extents, unique named buffers and element units. It checks allocation bounds and aliasing separately from equivalence. Inter-thread synchronization, physical GPU caches, arithmetic overflow and compiler lowering need separate arguments. All-masked views have no observable address, but their output shapes still matter.
+## Verification methods
 
-The [research report](REPORT.md) gives the results, measured limits and reproduction commands. The [work ledger](WORKLOG.md) records the investigation in chronological order.
+The core model uses mathematical integers, positive extents and element addresses in named allocations. It checks the shape, mask and address of a view. Extensions below introduce byte widths, machine overflow, thread ownership and synchronization where those enter the claim. The forward materializer gives an independent reference for small tensors. The investigation log records how the models and counterexamples developed. [Work ledger](WORKLOG.md)
 
 The optional Coq backend certifies injectivity for dense and explicitly strided permutation chains. It proves positive extents throughout the declared parameter domain. An inductive theorem recovers a packed index one digit at a time. A second theorem handles signed strides if each nonsingleton axis separates the full span of inner addresses. Failure of a sufficient condition leaves the property undecided.
 
