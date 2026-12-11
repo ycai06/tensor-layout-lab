@@ -6,6 +6,18 @@ The research report follows a packed-attention example where changing one stride
 
 ![Packed attention memory map. From element 128, advancing 128 reaches V for token 0 and advancing 384 reaches K for token 1.](docs/figures/packed-attention.png)
 
+## See a silent training error
+
+A one-token input hides the bug. With two tokens, the faulty view reads the previous value vector in place of the next key. The shapes still match. Both the prediction inside attention and the gradient flowing back to the packed tensor change.
+
+| Tokens | Wrong stride, max output error | Wrong stride, max gradient error | Correct stride, both errors |
+|---:|---:|---:|---:|
+| 1 | 0 | 0 | 0 |
+| 2 | 0.78905 | 0.00933 | 0 |
+| 17 | 2.43587 | 0.00167 | 0 |
+
+Run `python -m research.attention_gradients` in a PyTorch environment, adding `--device cuda` for GPU. The experiment reads the example strides and compares PyTorch causal attention to a direct split of the same seeded FP64 tensor. Autograd differentiates mean squared output with respect to the packed input. These are maximum absolute errors from one fixture, not downstream model accuracy. See `reports/attention-cpu.json` and `reports/attention-cuda.json` for the two runs.
+
 ## Quick start
 
 Run these commands from the repository root with Python 3.14.

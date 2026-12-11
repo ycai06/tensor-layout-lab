@@ -1,0 +1,43 @@
+{
+  "device": "cuda",
+  "torch": "2.11.0+cu130",
+  "seed": 47,
+  "rows": [
+    {
+      "tokens": 1,
+      "view": "qkv-correct.json",
+      "max_output_error": 0.0,
+      "max_gradient_error": 0.0
+    },
+    {
+      "tokens": 1,
+      "view": "qkv-missing-three.json",
+      "max_output_error": 0.0,
+      "max_gradient_error": 0.0
+    },
+    {
+      "tokens": 2,
+      "view": "qkv-correct.json",
+      "max_output_error": 0.0,
+      "max_gradient_error": 0.0
+    },
+    {
+      "tokens": 2,
+      "view": "qkv-missing-three.json",
+      "max_output_error": 0.7890480269396903,
+      "max_gradient_error": 0.009332897472651841
+    },
+    {
+      "tokens": 17,
+      "view": "qkv-correct.json",
+      "max_output_error": 0.0,
+      "max_gradient_error": 0.0
+    },
+    {
+      "tokens": 17,
+      "view": "qkv-missing-three.json",
+      "max_output_error": 2.4358685666384567,
+      "max_gradient_error": 0.0016662318047123044
+    }
+  ]
+}
