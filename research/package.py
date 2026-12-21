@@ -11,7 +11,7 @@ TOP = "tensor-layout-lab"
 
 
 def files():
-    selected = [ROOT / name for name in ("README.md", "REPORT.md", "WORKLOG.md", "requirements.txt")]
+    selected = [ROOT / name for name in ("LICENSE", "README.md", "REPORT.md", "WORKLOG.md", "requirements.txt")]
     suffixes = {"docs": {".md", ".png", ".py"}, "examples": {".json", ".md"}, "layoutlab": {".py"}, "proofs": {".v"},
                 "research": {".py", ".cu", ".cuh", ".json"}, "tests": {".py"},
                 "reports": {".md", ".json", ".log", ".ptx", ".smt2", ".v"}}

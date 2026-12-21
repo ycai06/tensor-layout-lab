@@ -46,4 +46,4 @@ If your Python installation lacks the venv bootstrap package, the tested setup i
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
+Original verifier code, proofs and examples are licensed under [MIT](LICENSE). Libraries and headers the probes build against (CUDA, Triton, CUTLASS, FlashInfer) are not vendored here and keep their own licenses, including in PTX compiled from them.
