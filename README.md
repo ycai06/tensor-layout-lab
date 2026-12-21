@@ -43,3 +43,7 @@ If your Python installation lacks the venv bootstrap package, the tested setup i
 | Inspect a witness, theorem or GPU measurement | [Evidence index](reports/README.md) |
 | Change the verifier or a kernel | [Verifier](layoutlab/) · [CUDA sources](research/cuda/) · [Experiments](research/) |
 | Check the implementation | [Tests](tests/) · [Coq proof libraries](proofs/) · [Reproduction guide](docs/guides/reproduction.md) |
+
+## License
+
+Original verifier code, proofs and examples are licensed under [MIT](LICENSE). Libraries and headers the probes build against (CUDA, Triton, CUTLASS, FlashInfer) are not vendored here and keep their own licenses, including in PTX compiled from them.
